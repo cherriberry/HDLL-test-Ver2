@@ -1,0 +1,2752 @@
+0.0500	1
+0.2029	888	{"type": "FEC", "strategy": "C", "seed": 2457558832, "degree": 1, "min_id": 1, "max_id": 1, "buffer_size": 1}
+0.2991	888	{"type": "FEC", "strategy": "C", "seed": 179555621, "degree": 1, "min_id": 1, "max_id": 1, "buffer_size": 1}
+0.3016	1
+0.3502	888	{"type": "FEC", "strategy": "C", "seed": 1063275749, "degree": 1, "min_id": 1, "max_id": 2, "buffer_size": 2}
+0.4898	888	{"type": "FEC", "strategy": "C", "seed": 3521509763, "degree": 2, "min_id": 1, "max_id": 2, "buffer_size": 2}
+0.4983	888	{"type": "FEC", "strategy": "C", "seed": 478902447, "degree": 1, "min_id": 1, "max_id": 2, "buffer_size": 2}
+0.5054	888	{"type": "FEC", "strategy": "C", "seed": 2128377145, "degree": 1, "min_id": 1, "max_id": 2, "buffer_size": 2}
+0.5067	888	{"type": "FEC", "strategy": "C", "seed": 660464072, "degree": 1, "min_id": 1, "max_id": 2, "buffer_size": 2}
+0.5078	888	{"type": "FEC", "strategy": "C", "seed": 157078823, "degree": 2, "min_id": 1, "max_id": 2, "buffer_size": 2}
+0.5898	888	{"type": "FEC", "strategy": "C", "seed": 93647256, "degree": 2, "min_id": 1, "max_id": 2, "buffer_size": 2}
+0.5983	1
+0.6054	1
+0.6067	888	{"type": "FEC", "strategy": "C", "seed": 1298068418, "degree": 2, "min_id": 1, "max_id": 4, "buffer_size": 4}
+0.6078	888	{"type": "FEC", "strategy": "C", "seed": 4269103360, "degree": 3, "min_id": 1, "max_id": 4, "buffer_size": 4}
+0.6898	888	{"type": "FEC", "strategy": "C", "seed": 3695371611, "degree": 4, "min_id": 1, "max_id": 4, "buffer_size": 4}
+0.6983	888	{"type": "FEC", "strategy": "C", "seed": 2711643614, "degree": 4, "min_id": 1, "max_id": 4, "buffer_size": 4}
+0.7054	888	{"type": "FEC", "strategy": "C", "seed": 568564628, "degree": 3, "min_id": 1, "max_id": 4, "buffer_size": 4}
+0.7067	888	{"type": "FEC", "strategy": "C", "seed": 36575010, "degree": 4, "min_id": 1, "max_id": 4, "buffer_size": 4}
+0.7078	888	{"type": "FEC", "strategy": "C", "seed": 3617187600, "degree": 1, "min_id": 1, "max_id": 4, "buffer_size": 4}
+0.7398	-1
+0.7898	888	{"type": "FEC", "strategy": "C", "seed": 1084177531, "degree": 2, "min_id": 1, "max_id": 4, "buffer_size": 4}
+0.7983	888	{"type": "FEC", "strategy": "C", "seed": 672806642, "degree": 2, "min_id": 1, "max_id": 4, "buffer_size": 4}
+0.7983	-1
+0.8054	1
+0.8078	888	{"type": "FEC", "strategy": "C", "seed": 1744944198, "degree": 2, "min_id": 1, "max_id": 6, "buffer_size": 6}
+0.8898	888	{"type": "FEC", "strategy": "C", "seed": 372481836, "degree": 3, "min_id": 1, "max_id": 6, "buffer_size": 6}
+0.8898	1
+0.8983	888	{"type": "FEC", "strategy": "C", "seed": 1370988362, "degree": 4, "min_id": 1, "max_id": 6, "buffer_size": 6}
+0.9054	888	{"type": "FEC", "strategy": "C", "seed": 245341288, "degree": 3, "min_id": 1, "max_id": 6, "buffer_size": 6}
+0.9121	888	{"type": "FEC", "strategy": "C", "seed": 241246710, "degree": 6, "min_id": 1, "max_id": 6, "buffer_size": 6}
+0.9898	888	{"type": "FEC", "strategy": "C", "seed": 1547153622, "degree": 5, "min_id": 1, "max_id": 6, "buffer_size": 6}
+0.9898	888	{"type": "FEC", "strategy": "C", "seed": 288016083, "degree": 5, "min_id": 1, "max_id": 6, "buffer_size": 6}
+1.0092	-888	{"type": "FEC", "strategy": "C", "seed": 1448404915, "degree": 2, "min_id": 1, "max_id": 2, "buffer_size": 2}
+1.0123	888	{"type": "FEC", "strategy": "C", "seed": 4152369939, "degree": 5, "min_id": 1, "max_id": 6, "buffer_size": 6}
+1.0250	-1
+1.0251	-1
+1.0251	-1
+1.0251	-1
+1.1092	-1
+1.1250	-1
+1.1251	-1
+1.1251	888	{"type": "FEC", "strategy": "C", "seed": 4031066420, "degree": 4, "min_id": 1, "max_id": 6, "buffer_size": 6}
+1.1251	-888	{"type": "FEC", "strategy": "C", "seed": 3760123073, "degree": 8, "min_id": 1, "max_id": 9, "buffer_size": 9}
+1.1251	-888	{"type": "FEC", "strategy": "C", "seed": 515810122, "degree": 9, "min_id": 1, "max_id": 9, "buffer_size": 9}
+1.1251	888	{"type": "FEC", "strategy": "C", "seed": 4015658819, "degree": 2, "min_id": 1, "max_id": 6, "buffer_size": 6}
+1.1251	888	{"type": "FEC", "strategy": "C", "seed": 3356038891, "degree": 2, "min_id": 1, "max_id": 6, "buffer_size": 6}
+1.1251	888	{"type": "FEC", "strategy": "C", "seed": 1167507195, "degree": 2, "min_id": 1, "max_id": 6, "buffer_size": 6}
+1.2092	-888	{"type": "FEC", "strategy": "C", "seed": 982198232, "degree": 2, "min_id": 1, "max_id": 9, "buffer_size": 9}
+1.2092	888	{"type": "FEC", "strategy": "C", "seed": 3049205244, "degree": 6, "min_id": 1, "max_id": 6, "buffer_size": 6}
+1.2251	888	{"type": "FEC", "strategy": "C", "seed": 2508453729, "degree": 1, "min_id": 1, "max_id": 6, "buffer_size": 6}
+1.2251	888	{"type": "FEC", "strategy": "C", "seed": 2128513624, "degree": 6, "min_id": 1, "max_id": 6, "buffer_size": 6}
+1.2251	-888	{"type": "FEC", "strategy": "C", "seed": 1899460299, "degree": 5, "min_id": 1, "max_id": 9, "buffer_size": 9}
+1.2251	888	{"type": "FEC", "strategy": "C", "seed": 4206952411, "degree": 1, "min_id": 1, "max_id": 6, "buffer_size": 6}
+1.2251	888	{"type": "FEC", "strategy": "C", "seed": 2991775892, "degree": 4, "min_id": 1, "max_id": 6, "buffer_size": 6}
+1.3092	888	{"type": "FEC", "strategy": "C", "seed": 690758607, "degree": 1, "min_id": 1, "max_id": 6, "buffer_size": 6}
+1.3251	888	{"type": "FEC", "strategy": "C", "seed": 740505336, "degree": 4, "min_id": 1, "max_id": 6, "buffer_size": 6}
+1.3251	-1
+1.3251	1
+1.3251	1
+1.3251	888	{"type": "FEC", "strategy": "C", "seed": 532799434, "degree": 8, "min_id": 1, "max_id": 8, "buffer_size": 8}
+1.4092	888	{"type": "FEC", "strategy": "C", "seed": 2655550413, "degree": 7, "min_id": 1, "max_id": 8, "buffer_size": 8}
+1.4092	-888	{"type": "FEC", "strategy": "C", "seed": 1027842640, "degree": 6, "min_id": 1, "max_id": 10, "buffer_size": 10}
+1.4251	888	{"type": "FEC", "strategy": "C", "seed": 971909095, "degree": 2, "min_id": 1, "max_id": 8, "buffer_size": 8}
+1.4251	888	{"type": "FEC", "strategy": "C", "seed": 2028228085, "degree": 1, "min_id": 1, "max_id": 8, "buffer_size": 8}
+1.4251	-888	{"type": "FEC", "strategy": "C", "seed": 19557965, "degree": 2, "min_id": 1, "max_id": 10, "buffer_size": 10}
+1.4251	888	{"type": "FEC", "strategy": "C", "seed": 3486893855, "degree": 3, "min_id": 1, "max_id": 8, "buffer_size": 8}
+1.4251	-888	{"type": "FEC", "strategy": "C", "seed": 1032900896, "degree": 1, "min_id": 1, "max_id": 10, "buffer_size": 10}
+1.4251	888	{"type": "FEC", "strategy": "C", "seed": 4125319774, "degree": 1, "min_id": 1, "max_id": 8, "buffer_size": 8}
+1.5092	888	{"type": "FEC", "strategy": "C", "seed": 2793330853, "degree": 5, "min_id": 1, "max_id": 8, "buffer_size": 8}
+1.5092	-888	{"type": "FEC", "strategy": "C", "seed": 3750322813, "degree": 8, "min_id": 1, "max_id": 10, "buffer_size": 10}
+1.5251	888	{"type": "FEC", "strategy": "C", "seed": 2132175293, "degree": 7, "min_id": 1, "max_id": 8, "buffer_size": 8}
+1.5251	-888	{"type": "FEC", "strategy": "C", "seed": 670946385, "degree": 8, "min_id": 1, "max_id": 10, "buffer_size": 10}
+1.5251	-888	{"type": "FEC", "strategy": "C", "seed": 1353819082, "degree": 1, "min_id": 1, "max_id": 10, "buffer_size": 10}
+1.5251	-888	{"type": "FEC", "strategy": "C", "seed": 2005432881, "degree": 6, "min_id": 1, "max_id": 10, "buffer_size": 10}
+1.5251	888	{"type": "FEC", "strategy": "C", "seed": 3135041252, "degree": 8, "min_id": 1, "max_id": 8, "buffer_size": 8}
+1.5251	-888	{"type": "FEC", "strategy": "C", "seed": 2912945163, "degree": 8, "min_id": 1, "max_id": 10, "buffer_size": 10}
+1.5251	888	{"type": "FEC", "strategy": "C", "seed": 3565598123, "degree": 4, "min_id": 1, "max_id": 8, "buffer_size": 8}
+1.5251	888	{"type": "FEC", "strategy": "C", "seed": 1962356151, "degree": 3, "min_id": 1, "max_id": 8, "buffer_size": 8}
+1.6092	888	{"type": "FEC", "strategy": "C", "seed": 2020826048, "degree": 1, "min_id": 1, "max_id": 8, "buffer_size": 8}
+1.6251	888	{"type": "FEC", "strategy": "C", "seed": 45198317, "degree": 1, "min_id": 1, "max_id": 8, "buffer_size": 8}
+1.6251	888	{"type": "FEC", "strategy": "C", "seed": 2879860824, "degree": 3, "min_id": 1, "max_id": 8, "buffer_size": 8}
+1.6251	888	{"type": "FEC", "strategy": "C", "seed": 58436123, "degree": 6, "min_id": 1, "max_id": 8, "buffer_size": 8}
+1.6251	888	{"type": "FEC", "strategy": "C", "seed": 511851545, "degree": 3, "min_id": 1, "max_id": 8, "buffer_size": 8}
+1.7092	888	{"type": "FEC", "strategy": "C", "seed": 2234457623, "degree": 8, "min_id": 1, "max_id": 8, "buffer_size": 8}
+1.7092	-1
+1.7092	-1
+1.7092	-1
+1.7092	-1
+1.8092	-1
+1.8092	888	{"type": "FEC", "strategy": "C", "seed": 3462456549, "degree": 4, "min_id": 1, "max_id": 8, "buffer_size": 8}
+1.8092	1
+1.8092	1
+1.8092	888	{"type": "FEC", "strategy": "C", "seed": 1388068479, "degree": 7, "min_id": 1, "max_id": 10, "buffer_size": 10}
+1.8092	888	{"type": "FEC", "strategy": "C", "seed": 2505014043, "degree": 6, "min_id": 1, "max_id": 10, "buffer_size": 10}
+1.8092	-888	{"type": "FEC", "strategy": "C", "seed": 1991109255, "degree": 12, "min_id": 1, "max_id": 17, "buffer_size": 17}
+1.8092	-1
+1.8592	-1
+1.9092	888	{"type": "FEC", "strategy": "C", "seed": 974653698, "degree": 9, "min_id": 1, "max_id": 10, "buffer_size": 10}
+1.9092	-888	{"type": "FEC", "strategy": "C", "seed": 3230141217, "degree": 13, "min_id": 1, "max_id": 17, "buffer_size": 17}
+1.9092	-1
+1.9092	-888	{"type": "FEC", "strategy": "C", "seed": 4122920133, "degree": 9, "min_id": 1, "max_id": 17, "buffer_size": 17}
+1.9092	888	{"type": "FEC", "strategy": "C", "seed": 3200115695, "degree": 8, "min_id": 1, "max_id": 10, "buffer_size": 10}
+1.9092	-888	{"type": "FEC", "strategy": "C", "seed": 2273379227, "degree": 4, "min_id": 1, "max_id": 17, "buffer_size": 17}
+1.9092	-888	{"type": "FEC", "strategy": "C", "seed": 2343121657, "degree": 10, "min_id": 1, "max_id": 17, "buffer_size": 17}
+1.9092	888	{"type": "FEC", "strategy": "C", "seed": 1792348944, "degree": 7, "min_id": 1, "max_id": 10, "buffer_size": 10}
+1.9092	888	{"type": "FEC", "strategy": "C", "seed": 1270838019, "degree": 8, "min_id": 1, "max_id": 10, "buffer_size": 10}
+1.9092	888	{"type": "FEC", "strategy": "C", "seed": 879906835, "degree": 10, "min_id": 1, "max_id": 10, "buffer_size": 10}
+1.9592	-1
+2.0092	888	{"type": "FEC", "strategy": "C", "seed": 1617242179, "degree": 2, "min_id": 1, "max_id": 10, "buffer_size": 10}
+2.0092	888	{"type": "FEC", "strategy": "C", "seed": 2082634510, "degree": 7, "min_id": 1, "max_id": 10, "buffer_size": 10}
+2.0092	888	{"type": "FEC", "strategy": "C", "seed": 888021986, "degree": 5, "min_id": 1, "max_id": 10, "buffer_size": 10}
+2.0092	888	{"type": "FEC", "strategy": "C", "seed": 3505940010, "degree": 8, "min_id": 1, "max_id": 10, "buffer_size": 10}
+2.0092	-888	{"type": "FEC", "strategy": "C", "seed": 4178251766, "degree": 17, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.0092	-888	{"type": "FEC", "strategy": "C", "seed": 1926565707, "degree": 9, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.0092	888	{"type": "FEC", "strategy": "C", "seed": 1286097033, "degree": 7, "min_id": 1, "max_id": 10, "buffer_size": 10}
+2.1092	888	{"type": "FEC", "strategy": "C", "seed": 2715211906, "degree": 2, "min_id": 1, "max_id": 10, "buffer_size": 10}
+2.1092	888	{"type": "FEC", "strategy": "C", "seed": 2234123195, "degree": 8, "min_id": 1, "max_id": 10, "buffer_size": 10}
+2.1092	888	{"type": "FEC", "strategy": "C", "seed": 135826432, "degree": 8, "min_id": 1, "max_id": 10, "buffer_size": 10}
+2.1092	-888	{"type": "FEC", "strategy": "C", "seed": 849709819, "degree": 11, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.1092	888	{"type": "FEC", "strategy": "C", "seed": 3771414312, "degree": 4, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.1092	1
+2.1092	-888	{"type": "FEC", "strategy": "C", "seed": 137235564, "degree": 11, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.2092	888	{"type": "FEC", "strategy": "C", "seed": 2805344079, "degree": 1, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.2092	-888	{"type": "FEC", "strategy": "C", "seed": 1191798555, "degree": 12, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.2092	888	{"type": "FEC", "strategy": "C", "seed": 2313887119, "degree": 2, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.2092	888	{"type": "FEC", "strategy": "C", "seed": 680104271, "degree": 1, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.3092	888	{"type": "FEC", "strategy": "C", "seed": 107970459, "degree": 8, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.3092	-888	{"type": "FEC", "strategy": "C", "seed": 3468288768, "degree": 7, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.3092	888	{"type": "FEC", "strategy": "C", "seed": 1906079027, "degree": 10, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.3092	888	{"type": "FEC", "strategy": "C", "seed": 976118877, "degree": 4, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.3092	-888	{"type": "FEC", "strategy": "C", "seed": 105613264, "degree": 8, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.3092	-888	{"type": "FEC", "strategy": "C", "seed": 1536557431, "degree": 7, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.3092	-888	{"type": "FEC", "strategy": "C", "seed": 4205144781, "degree": 16, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.4092	-888	{"type": "FEC", "strategy": "C", "seed": 2274001761, "degree": 7, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.4092	888	{"type": "FEC", "strategy": "C", "seed": 808338021, "degree": 9, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.4092	888	{"type": "FEC", "strategy": "C", "seed": 3498182745, "degree": 9, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.4092	-888	{"type": "FEC", "strategy": "C", "seed": 1604471191, "degree": 2, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.4092	-888	{"type": "FEC", "strategy": "C", "seed": 3496620449, "degree": 10, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.4092	-888	{"type": "FEC", "strategy": "C", "seed": 3640431570, "degree": 7, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.4092	888	{"type": "FEC", "strategy": "C", "seed": 1151650100, "degree": 3, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.4092	888	{"type": "FEC", "strategy": "C", "seed": 868474614, "degree": 7, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.4092	-888	{"type": "FEC", "strategy": "C", "seed": 1772774257, "degree": 3, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.4092	888	{"type": "FEC", "strategy": "C", "seed": 2286312210, "degree": 10, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.5092	-888	{"type": "FEC", "strategy": "C", "seed": 3538315431, "degree": 13, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.5092	888	{"type": "FEC", "strategy": "C", "seed": 2163645175, "degree": 4, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.5092	-888	{"type": "FEC", "strategy": "C", "seed": 4248281541, "degree": 15, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.5092	-888	{"type": "FEC", "strategy": "C", "seed": 4108679610, "degree": 16, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.5092	-888	{"type": "FEC", "strategy": "C", "seed": 2694120463, "degree": 8, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.5092	-888	{"type": "FEC", "strategy": "C", "seed": 3682236059, "degree": 7, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.6092	-888	{"type": "FEC", "strategy": "C", "seed": 2536932966, "degree": 3, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.6092	888	{"type": "FEC", "strategy": "C", "seed": 3430158708, "degree": 3, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.6092	-888	{"type": "FEC", "strategy": "C", "seed": 212394319, "degree": 16, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.6092	888	{"type": "FEC", "strategy": "C", "seed": 1901678749, "degree": 3, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.6092	888	{"type": "FEC", "strategy": "C", "seed": 768270179, "degree": 9, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.6092	888	{"type": "FEC", "strategy": "C", "seed": 3250115766, "degree": 7, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.6092	888	{"type": "FEC", "strategy": "C", "seed": 3821519653, "degree": 5, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.6092	-888	{"type": "FEC", "strategy": "C", "seed": 1642731426, "degree": 16, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.6092	-888	{"type": "FEC", "strategy": "C", "seed": 3385829020, "degree": 10, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.7092	-888	{"type": "FEC", "strategy": "C", "seed": 2345136920, "degree": 12, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.7092	888	{"type": "FEC", "strategy": "C", "seed": 4002980943, "degree": 2, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.7092	888	{"type": "FEC", "strategy": "C", "seed": 2896515475, "degree": 3, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.7092	888	{"type": "FEC", "strategy": "C", "seed": 3753278452, "degree": 10, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.7092	-888	{"type": "FEC", "strategy": "C", "seed": 2073859988, "degree": 13, "min_id": 1, "max_id": 17, "buffer_size": 17}
+2.8092	888	{"type": "FEC", "strategy": "C", "seed": 2527436303, "degree": 1, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.8092	888	{"type": "FEC", "strategy": "C", "seed": 810742948, "degree": 7, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.8092	-1
+2.8092	-888	{"type": "FEC", "strategy": "C", "seed": 1536861273, "degree": 2, "min_id": 1, "max_id": 18, "buffer_size": 18}
+2.8092	888	{"type": "FEC", "strategy": "C", "seed": 1658369955, "degree": 1, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.8092	888	{"type": "FEC", "strategy": "C", "seed": 820567145, "degree": 1, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.8092	-888	{"type": "FEC", "strategy": "C", "seed": 3292701902, "degree": 5, "min_id": 1, "max_id": 18, "buffer_size": 18}
+2.8092	-888	{"type": "FEC", "strategy": "C", "seed": 2951865015, "degree": 2, "min_id": 1, "max_id": 18, "buffer_size": 18}
+2.8092	888	{"type": "FEC", "strategy": "C", "seed": 3463924944, "degree": 10, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.9092	888	{"type": "FEC", "strategy": "C", "seed": 1592742813, "degree": 6, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.9092	-888	{"type": "FEC", "strategy": "C", "seed": 1454682425, "degree": 16, "min_id": 1, "max_id": 18, "buffer_size": 18}
+2.9092	888	{"type": "FEC", "strategy": "C", "seed": 2812282182, "degree": 2, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.9092	888	{"type": "FEC", "strategy": "C", "seed": 3958627757, "degree": 5, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.9092	-888	{"type": "FEC", "strategy": "C", "seed": 1859195184, "degree": 14, "min_id": 1, "max_id": 18, "buffer_size": 18}
+2.9092	888	{"type": "FEC", "strategy": "C", "seed": 2779016668, "degree": 1, "min_id": 1, "max_id": 11, "buffer_size": 11}
+2.9092	-888	{"type": "FEC", "strategy": "C", "seed": 4279595571, "degree": 4, "min_id": 1, "max_id": 18, "buffer_size": 18}
+2.9092	888	{"type": "FEC", "strategy": "C", "seed": 927967891, "degree": 6, "min_id": 1, "max_id": 11, "buffer_size": 11}
+3.0092	888	{"type": "FEC", "strategy": "C", "seed": 256434298, "degree": 6, "min_id": 1, "max_id": 11, "buffer_size": 11}
+3.0092	888	{"type": "FEC", "strategy": "C", "seed": 4016098193, "degree": 6, "min_id": 1, "max_id": 11, "buffer_size": 11}
+3.0092	888	{"type": "FEC", "strategy": "C", "seed": 2233335632, "degree": 9, "min_id": 1, "max_id": 11, "buffer_size": 11}
+3.0092	888	{"type": "FEC", "strategy": "C", "seed": 2769869930, "degree": 10, "min_id": 1, "max_id": 11, "buffer_size": 11}
+3.0092	-888	{"type": "FEC", "strategy": "C", "seed": 3229382904, "degree": 3, "min_id": 1, "max_id": 18, "buffer_size": 18}
+3.0092	-888	{"type": "FEC", "strategy": "C", "seed": 824181360, "degree": 3, "min_id": 1, "max_id": 18, "buffer_size": 18}
+3.0092	888	{"type": "FEC", "strategy": "C", "seed": 2111482713, "degree": 6, "min_id": 1, "max_id": 11, "buffer_size": 11}
+3.1092	888	{"type": "FEC", "strategy": "C", "seed": 3250437400, "degree": 7, "min_id": 1, "max_id": 11, "buffer_size": 11}
+3.1092	888	{"type": "FEC", "strategy": "C", "seed": 691912750, "degree": 9, "min_id": 1, "max_id": 11, "buffer_size": 11}
+3.1092	888	{"type": "FEC", "strategy": "C", "seed": 3086766891, "degree": 3, "min_id": 1, "max_id": 11, "buffer_size": 11}
+3.1092	-1
+3.1092	-1
+3.1092	-1
+3.1092	-1
+3.1092	-1
+3.1092	888	{"type": "FEC", "strategy": "C", "seed": 73620371, "degree": 2, "min_id": 1, "max_id": 11, "buffer_size": 11}
+3.2092	-888	{"type": "FEC", "strategy": "C", "seed": 2389770563, "degree": 10, "min_id": 1, "max_id": 23, "buffer_size": 23}
+3.2092	-888	{"type": "FEC", "strategy": "C", "seed": 641205835, "degree": 12, "min_id": 1, "max_id": 23, "buffer_size": 23}
+3.2092	-1
+3.2092	1
+3.2092	888	{"type": "FEC", "strategy": "C", "seed": 335275659, "degree": 3, "min_id": 1, "max_id": 12, "buffer_size": 12}
+3.2092	-888	{"type": "FEC", "strategy": "C", "seed": 2903385497, "degree": 11, "min_id": 1, "max_id": 24, "buffer_size": 24}
+3.2092	-888	{"type": "FEC", "strategy": "C", "seed": 3803342952, "degree": 13, "min_id": 1, "max_id": 24, "buffer_size": 24}
+3.2092	888	{"type": "FEC", "strategy": "C", "seed": 2392025085, "degree": 3, "min_id": 1, "max_id": 12, "buffer_size": 12}
+3.2092	888	{"type": "FEC", "strategy": "C", "seed": 807940358, "degree": 7, "min_id": 1, "max_id": 12, "buffer_size": 12}
+3.3092	888	{"type": "FEC", "strategy": "C", "seed": 4060545417, "degree": 3, "min_id": 1, "max_id": 12, "buffer_size": 12}
+3.3092	888	{"type": "FEC", "strategy": "C", "seed": 1997278404, "degree": 6, "min_id": 1, "max_id": 12, "buffer_size": 12}
+3.3092	888	{"type": "FEC", "strategy": "C", "seed": 3035779808, "degree": 7, "min_id": 1, "max_id": 12, "buffer_size": 12}
+3.3092	-888	{"type": "FEC", "strategy": "C", "seed": 1475393335, "degree": 7, "min_id": 1, "max_id": 24, "buffer_size": 24}
+3.3092	-888	{"type": "FEC", "strategy": "C", "seed": 3225390711, "degree": 21, "min_id": 1, "max_id": 24, "buffer_size": 24}
+3.3092	-888	{"type": "FEC", "strategy": "C", "seed": 3269407389, "degree": 5, "min_id": 1, "max_id": 24, "buffer_size": 24}
+3.3092	-888	{"type": "FEC", "strategy": "C", "seed": 882791677, "degree": 22, "min_id": 1, "max_id": 24, "buffer_size": 24}
+3.4092	-888	{"type": "FEC", "strategy": "C", "seed": 2599890525, "degree": 14, "min_id": 1, "max_id": 24, "buffer_size": 24}
+3.4092	-888	{"type": "FEC", "strategy": "C", "seed": 1033436675, "degree": 3, "min_id": 1, "max_id": 24, "buffer_size": 24}
+3.4092	888	{"type": "FEC", "strategy": "C", "seed": 995408633, "degree": 7, "min_id": 1, "max_id": 12, "buffer_size": 12}
+3.4092	-888	{"type": "FEC", "strategy": "C", "seed": 2517750977, "degree": 1, "min_id": 1, "max_id": 24, "buffer_size": 24}
+3.4092	-888	{"type": "FEC", "strategy": "C", "seed": 1838220949, "degree": 14, "min_id": 1, "max_id": 24, "buffer_size": 24}
+3.4092	-888	{"type": "FEC", "strategy": "C", "seed": 2028902725, "degree": 5, "min_id": 1, "max_id": 24, "buffer_size": 24}
+3.5092	-1
+3.5092	-888	{"type": "FEC", "strategy": "C", "seed": 3101864796, "degree": 6, "min_id": 1, "max_id": 25, "buffer_size": 25}
+3.5092	888	{"type": "FEC", "strategy": "C", "seed": 3050479310, "degree": 9, "min_id": 1, "max_id": 12, "buffer_size": 12}
+3.5092	-888	{"type": "FEC", "strategy": "C", "seed": 3946189805, "degree": 1, "min_id": 1, "max_id": 25, "buffer_size": 25}
+3.5092	-888	{"type": "FEC", "strategy": "C", "seed": 1927541388, "degree": 20, "min_id": 1, "max_id": 25, "buffer_size": 25}
+3.5092	888	{"type": "FEC", "strategy": "C", "seed": 4265461928, "degree": 7, "min_id": 1, "max_id": 12, "buffer_size": 12}
+3.5092	888	{"type": "FEC", "strategy": "C", "seed": 2862353766, "degree": 4, "min_id": 1, "max_id": 12, "buffer_size": 12}
+3.5092	-888	{"type": "FEC", "strategy": "C", "seed": 3911883477, "degree": 22, "min_id": 1, "max_id": 25, "buffer_size": 25}
+3.5092	888	{"type": "FEC", "strategy": "C", "seed": 2984872026, "degree": 10, "min_id": 1, "max_id": 12, "buffer_size": 12}
+3.6092	888	{"type": "FEC", "strategy": "C", "seed": 1601481778, "degree": 4, "min_id": 1, "max_id": 12, "buffer_size": 12}
+3.6092	-888	{"type": "FEC", "strategy": "C", "seed": 2943001969, "degree": 20, "min_id": 1, "max_id": 25, "buffer_size": 25}
+3.6092	-888	{"type": "FEC", "strategy": "C", "seed": 2369892697, "degree": 24, "min_id": 1, "max_id": 25, "buffer_size": 25}
+3.6092	-888	{"type": "FEC", "strategy": "C", "seed": 938604304, "degree": 1, "min_id": 1, "max_id": 25, "buffer_size": 25}
+3.6092	888	{"type": "FEC", "strategy": "C", "seed": 4083794046, "degree": 5, "min_id": 1, "max_id": 12, "buffer_size": 12}
+3.6092	-888	{"type": "FEC", "strategy": "C", "seed": 885924737, "degree": 12, "min_id": 1, "max_id": 25, "buffer_size": 25}
+3.6092	1
+3.7092	-888	{"type": "FEC", "strategy": "C", "seed": 1349887675, "degree": 24, "min_id": 1, "max_id": 25, "buffer_size": 25}
+3.7092	-888	{"type": "FEC", "strategy": "C", "seed": 472485557, "degree": 20, "min_id": 1, "max_id": 25, "buffer_size": 25}
+3.7092	-888	{"type": "FEC", "strategy": "C", "seed": 2646221434, "degree": 9, "min_id": 1, "max_id": 25, "buffer_size": 25}
+3.7092	-888	{"type": "FEC", "strategy": "C", "seed": 4218328800, "degree": 10, "min_id": 1, "max_id": 25, "buffer_size": 25}
+3.7092	888	{"type": "FEC", "strategy": "C", "seed": 1331819339, "degree": 8, "min_id": 1, "max_id": 13, "buffer_size": 13}
+3.7092	-888	{"type": "FEC", "strategy": "C", "seed": 75463370, "degree": 2, "min_id": 1, "max_id": 25, "buffer_size": 25}
+3.7092	888	{"type": "FEC", "strategy": "C", "seed": 2492222246, "degree": 4, "min_id": 1, "max_id": 13, "buffer_size": 13}
+3.8092	-888	{"type": "FEC", "strategy": "C", "seed": 1872946024, "degree": 12, "min_id": 1, "max_id": 25, "buffer_size": 25}
+3.8092	-1
+3.8092	888	{"type": "FEC", "strategy": "C", "seed": 625685644, "degree": 5, "min_id": 1, "max_id": 13, "buffer_size": 13}
+3.8092	-888	{"type": "FEC", "strategy": "C", "seed": 1483039090, "degree": 16, "min_id": 1, "max_id": 26, "buffer_size": 26}
+3.8092	888	{"type": "FEC", "strategy": "C", "seed": 4045288969, "degree": 3, "min_id": 1, "max_id": 13, "buffer_size": 13}
+3.8092	888	{"type": "FEC", "strategy": "C", "seed": 836018820, "degree": 7, "min_id": 1, "max_id": 13, "buffer_size": 13}
+3.8092	-888	{"type": "FEC", "strategy": "C", "seed": 411838565, "degree": 22, "min_id": 1, "max_id": 26, "buffer_size": 26}
+3.8092	1
+3.9092	-888	{"type": "FEC", "strategy": "C", "seed": 3456005526, "degree": 18, "min_id": 1, "max_id": 26, "buffer_size": 26}
+3.9092	-888	{"type": "FEC", "strategy": "C", "seed": 2828702622, "degree": 2, "min_id": 1, "max_id": 26, "buffer_size": 26}
+3.9092	-888	{"type": "FEC", "strategy": "C", "seed": 315638947, "degree": 15, "min_id": 1, "max_id": 26, "buffer_size": 26}
+3.9092	1
+3.9092	-888	{"type": "FEC", "strategy": "C", "seed": 1107387018, "degree": 4, "min_id": 1, "max_id": 26, "buffer_size": 26}
+4.0092	-888	{"type": "FEC", "strategy": "C", "seed": 256781394, "degree": 15, "min_id": 1, "max_id": 26, "buffer_size": 26}
+4.0092	1
+4.0092	-888	{"type": "FEC", "strategy": "C", "seed": 2339418848, "degree": 25, "min_id": 1, "max_id": 26, "buffer_size": 26}
+4.0092	-888	{"type": "FEC", "strategy": "C", "seed": 957630104, "degree": 9, "min_id": 1, "max_id": 26, "buffer_size": 26}
+4.0092	-888	{"type": "FEC", "strategy": "C", "seed": 2708884872, "degree": 5, "min_id": 1, "max_id": 26, "buffer_size": 26}
+4.0092	-888	{"type": "FEC", "strategy": "C", "seed": 1555031822, "degree": 17, "min_id": 1, "max_id": 26, "buffer_size": 26}
+4.0092	1
+4.1092	-888	{"type": "FEC", "strategy": "C", "seed": 3856969845, "degree": 3, "min_id": 1, "max_id": 26, "buffer_size": 26}
+4.1092	-888	{"type": "FEC", "strategy": "C", "seed": 72340775, "degree": 2, "min_id": 1, "max_id": 26, "buffer_size": 26}
+4.1092	-888	{"type": "FEC", "strategy": "C", "seed": 734318219, "degree": 19, "min_id": 1, "max_id": 26, "buffer_size": 26}
+4.1092	-888	{"type": "FEC", "strategy": "C", "seed": 2290317558, "degree": 15, "min_id": 1, "max_id": 26, "buffer_size": 26}
+4.1092	-888	{"type": "FEC", "strategy": "C", "seed": 1299715964, "degree": 18, "min_id": 1, "max_id": 26, "buffer_size": 26}
+4.2092	-888	{"type": "FEC", "strategy": "C", "seed": 941318558, "degree": 15, "min_id": 1, "max_id": 26, "buffer_size": 26}
+4.2092	-888	{"type": "FEC", "strategy": "C", "seed": 3932428122, "degree": 17, "min_id": 1, "max_id": 26, "buffer_size": 26}
+4.2092	-888	{"type": "FEC", "strategy": "C", "seed": 2600875069, "degree": 14, "min_id": 1, "max_id": 26, "buffer_size": 26}
+4.2092	-888	{"type": "FEC", "strategy": "C", "seed": 3921551425, "degree": 13, "min_id": 1, "max_id": 26, "buffer_size": 26}
+4.2092	-888	{"type": "FEC", "strategy": "C", "seed": 2503339715, "degree": 7, "min_id": 1, "max_id": 26, "buffer_size": 26}
+4.3092	-888	{"type": "FEC", "strategy": "C", "seed": 2002684661, "degree": 12, "min_id": 1, "max_id": 26, "buffer_size": 26}
+4.3092	-888	{"type": "FEC", "strategy": "C", "seed": 993759677, "degree": 11, "min_id": 1, "max_id": 26, "buffer_size": 26}
+4.3092	-888	{"type": "FEC", "strategy": "C", "seed": 2830977278, "degree": 26, "min_id": 1, "max_id": 26, "buffer_size": 26}
+4.3092	-888	{"type": "FEC", "strategy": "C", "seed": 2383302478, "degree": 3, "min_id": 1, "max_id": 26, "buffer_size": 26}
+4.3092	-1
+4.3092	1
+4.3092	1
+4.3092	1
+4.4092	-888	{"type": "FEC", "strategy": "C", "seed": 1346887627, "degree": 13, "min_id": 1, "max_id": 27, "buffer_size": 27}
+4.4092	-888	{"type": "FEC", "strategy": "C", "seed": 4104592146, "degree": 21, "min_id": 1, "max_id": 27, "buffer_size": 27}
+4.4092	-888	{"type": "FEC", "strategy": "C", "seed": 1123313750, "degree": 14, "min_id": 1, "max_id": 27, "buffer_size": 27}
+4.4092	888	{"type": "FEC", "strategy": "C", "seed": 3837289099, "degree": 10, "min_id": 1, "max_id": 20, "buffer_size": 20}
+4.4092	-888	{"type": "FEC", "strategy": "C", "seed": 136111702, "degree": 19, "min_id": 1, "max_id": 27, "buffer_size": 27}
+4.5092	-888	{"type": "FEC", "strategy": "C", "seed": 3705439717, "degree": 9, "min_id": 1, "max_id": 27, "buffer_size": 27}
+4.5092	-888	{"type": "FEC", "strategy": "C", "seed": 1882159811, "degree": 22, "min_id": 1, "max_id": 27, "buffer_size": 27}
+4.5092	-888	{"type": "FEC", "strategy": "C", "seed": 1032723356, "degree": 2, "min_id": 1, "max_id": 27, "buffer_size": 27}
+4.5092	-888	{"type": "FEC", "strategy": "C", "seed": 1373061299, "degree": 23, "min_id": 1, "max_id": 27, "buffer_size": 27}
+4.5092	-888	{"type": "FEC", "strategy": "C", "seed": 1917961916, "degree": 14, "min_id": 1, "max_id": 27, "buffer_size": 27}
+4.5092	888	{"type": "FEC", "strategy": "C", "seed": 939433521, "degree": 14, "min_id": 1, "max_id": 20, "buffer_size": 20}
+4.6092	-888	{"type": "FEC", "strategy": "C", "seed": 564052438, "degree": 21, "min_id": 1, "max_id": 27, "buffer_size": 27}
+4.6092	888	{"type": "FEC", "strategy": "C", "seed": 3717887274, "degree": 15, "min_id": 1, "max_id": 20, "buffer_size": 20}
+4.6092	1
+4.6092	-888	{"type": "FEC", "strategy": "C", "seed": 2341374923, "degree": 7, "min_id": 1, "max_id": 27, "buffer_size": 27}
+4.6092	-888	{"type": "FEC", "strategy": "C", "seed": 1659572656, "degree": 27, "min_id": 1, "max_id": 27, "buffer_size": 27}
+4.6092	1
+4.6092	-888	{"type": "FEC", "strategy": "C", "seed": 1374054938, "degree": 27, "min_id": 1, "max_id": 27, "buffer_size": 27}
+4.6092	-888	{"type": "FEC", "strategy": "C", "seed": 3699488757, "degree": 22, "min_id": 1, "max_id": 27, "buffer_size": 27}
+4.7092	-888	{"type": "FEC", "strategy": "C", "seed": 211483429, "degree": 27, "min_id": 1, "max_id": 27, "buffer_size": 27}
+4.7092	-888	{"type": "FEC", "strategy": "C", "seed": 854901990, "degree": 13, "min_id": 1, "max_id": 27, "buffer_size": 27}
+4.7092	-888	{"type": "FEC", "strategy": "C", "seed": 3659789455, "degree": 14, "min_id": 1, "max_id": 27, "buffer_size": 27}
+4.7092	-888	{"type": "FEC", "strategy": "C", "seed": 2091636808, "degree": 15, "min_id": 1, "max_id": 27, "buffer_size": 27}
+4.7092	-888	{"type": "FEC", "strategy": "C", "seed": 3402360721, "degree": 12, "min_id": 1, "max_id": 27, "buffer_size": 27}
+4.8092	-1
+4.8092	1
+4.8092	-888	{"type": "FEC", "strategy": "C", "seed": 2218234068, "degree": 26, "min_id": 1, "max_id": 28, "buffer_size": 28}
+4.8092	-888	{"type": "FEC", "strategy": "C", "seed": 2438779317, "degree": 5, "min_id": 1, "max_id": 28, "buffer_size": 28}
+4.8092	-888	{"type": "FEC", "strategy": "C", "seed": 4030134146, "degree": 12, "min_id": 1, "max_id": 28, "buffer_size": 28}
+4.8092	-888	{"type": "FEC", "strategy": "C", "seed": 1871806589, "degree": 1, "min_id": 1, "max_id": 28, "buffer_size": 28}
+4.8092	888	{"type": "FEC", "strategy": "C", "seed": 1003059361, "degree": 7, "min_id": 1, "max_id": 23, "buffer_size": 23}
+4.9092	-888	{"type": "FEC", "strategy": "C", "seed": 359973941, "degree": 6, "min_id": 1, "max_id": 28, "buffer_size": 28}
+4.9092	-888	{"type": "FEC", "strategy": "C", "seed": 1837628436, "degree": 12, "min_id": 1, "max_id": 28, "buffer_size": 28}
+4.9092	888	{"type": "FEC", "strategy": "C", "seed": 3125922186, "degree": 11, "min_id": 1, "max_id": 23, "buffer_size": 23}
+4.9092	-888	{"type": "FEC", "strategy": "C", "seed": 75590552, "degree": 24, "min_id": 1, "max_id": 28, "buffer_size": 28}
+4.9092	-888	{"type": "FEC", "strategy": "C", "seed": 2765764863, "degree": 25, "min_id": 1, "max_id": 28, "buffer_size": 28}
+4.9092	-888	{"type": "FEC", "strategy": "C", "seed": 253363877, "degree": 22, "min_id": 1, "max_id": 28, "buffer_size": 28}
+5.0092	-888	{"type": "FEC", "strategy": "C", "seed": 2616066060, "degree": 5, "min_id": 1, "max_id": 28, "buffer_size": 28}
+5.0092	-888	{"type": "FEC", "strategy": "C", "seed": 2186715150, "degree": 13, "min_id": 1, "max_id": 28, "buffer_size": 28}
+5.0092	-888	{"type": "FEC", "strategy": "C", "seed": 2811210202, "degree": 10, "min_id": 1, "max_id": 28, "buffer_size": 28}
+5.0092	-888	{"type": "FEC", "strategy": "C", "seed": 3646920967, "degree": 10, "min_id": 1, "max_id": 28, "buffer_size": 28}
+5.0092	-888	{"type": "FEC", "strategy": "C", "seed": 3241091657, "degree": 15, "min_id": 1, "max_id": 28, "buffer_size": 28}
+5.1092	-888	{"type": "FEC", "strategy": "C", "seed": 3740078261, "degree": 28, "min_id": 1, "max_id": 28, "buffer_size": 28}
+5.1092	-888	{"type": "FEC", "strategy": "C", "seed": 4064972671, "degree": 4, "min_id": 1, "max_id": 28, "buffer_size": 28}
+5.1092	-888	{"type": "FEC", "strategy": "C", "seed": 2692961283, "degree": 2, "min_id": 1, "max_id": 28, "buffer_size": 28}
+5.1092	-888	{"type": "FEC", "strategy": "C", "seed": 510814267, "degree": 4, "min_id": 1, "max_id": 28, "buffer_size": 28}
+5.1092	-888	{"type": "FEC", "strategy": "C", "seed": 119517083, "degree": 16, "min_id": 1, "max_id": 28, "buffer_size": 28}
+5.2092	-888	{"type": "FEC", "strategy": "C", "seed": 2599946389, "degree": 1, "min_id": 1, "max_id": 28, "buffer_size": 28}
+5.2092	-888	{"type": "FEC", "strategy": "C", "seed": 2873106898, "degree": 12, "min_id": 1, "max_id": 28, "buffer_size": 28}
+5.2092	-888	{"type": "FEC", "strategy": "C", "seed": 4225116963, "degree": 14, "min_id": 1, "max_id": 28, "buffer_size": 28}
+5.2092	-888	{"type": "FEC", "strategy": "C", "seed": 3553613850, "degree": 9, "min_id": 1, "max_id": 28, "buffer_size": 28}
+5.2092	-888	{"type": "FEC", "strategy": "C", "seed": 1100338773, "degree": 24, "min_id": 1, "max_id": 28, "buffer_size": 28}
+5.3092	-888	{"type": "FEC", "strategy": "C", "seed": 540195213, "degree": 23, "min_id": 1, "max_id": 28, "buffer_size": 28}
+5.3092	-888	{"type": "FEC", "strategy": "C", "seed": 734223334, "degree": 17, "min_id": 1, "max_id": 28, "buffer_size": 28}
+5.3092	-1
+5.3092	-1
+5.3092	-888	{"type": "FEC", "strategy": "C", "seed": 95250138, "degree": 17, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.3092	1
+5.3092	1
+5.3092	1
+5.3092	1
+5.3092	888	{"type": "FEC", "strategy": "C", "seed": 3437542575, "degree": 25, "min_id": 1, "max_id": 27, "buffer_size": 27}
+5.4092	-888	{"type": "FEC", "strategy": "C", "seed": 1333052904, "degree": 7, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.4092	-888	{"type": "FEC", "strategy": "C", "seed": 825428902, "degree": 2, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.4092	-888	{"type": "FEC", "strategy": "C", "seed": 1445526070, "degree": 2, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.4092	-888	{"type": "FEC", "strategy": "C", "seed": 2497216756, "degree": 28, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.4092	-888	{"type": "FEC", "strategy": "C", "seed": 1976528461, "degree": 29, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.5092	-888	{"type": "FEC", "strategy": "C", "seed": 3713619310, "degree": 16, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.5092	-888	{"type": "FEC", "strategy": "C", "seed": 2675142874, "degree": 21, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.5092	-888	{"type": "FEC", "strategy": "C", "seed": 2667439339, "degree": 13, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.5092	-888	{"type": "FEC", "strategy": "C", "seed": 3203746358, "degree": 1, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.5092	-888	{"type": "FEC", "strategy": "C", "seed": 1996152963, "degree": 14, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.5092	888	{"type": "FEC", "strategy": "C", "seed": 777861497, "degree": 23, "min_id": 1, "max_id": 27, "buffer_size": 27}
+5.6092	-888	{"type": "FEC", "strategy": "C", "seed": 324210640, "degree": 5, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.6092	-888	{"type": "FEC", "strategy": "C", "seed": 3468927727, "degree": 21, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.6092	-888	{"type": "FEC", "strategy": "C", "seed": 815163098, "degree": 9, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.6092	-888	{"type": "FEC", "strategy": "C", "seed": 3697737837, "degree": 23, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.6092	-888	{"type": "FEC", "strategy": "C", "seed": 486414487, "degree": 2, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.7092	-888	{"type": "FEC", "strategy": "C", "seed": 3402451766, "degree": 27, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.7092	-888	{"type": "FEC", "strategy": "C", "seed": 3583984253, "degree": 12, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.7092	-888	{"type": "FEC", "strategy": "C", "seed": 3614848723, "degree": 19, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.8092	-888	{"type": "FEC", "strategy": "C", "seed": 2456958530, "degree": 8, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.8092	-888	{"type": "FEC", "strategy": "C", "seed": 1304192098, "degree": 9, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.8092	-888	{"type": "FEC", "strategy": "C", "seed": 807354744, "degree": 11, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.8092	-888	{"type": "FEC", "strategy": "C", "seed": 241018632, "degree": 18, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.8092	-888	{"type": "FEC", "strategy": "C", "seed": 620876920, "degree": 6, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.9092	-888	{"type": "FEC", "strategy": "C", "seed": 3567465200, "degree": 18, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.9092	-888	{"type": "FEC", "strategy": "C", "seed": 3817265143, "degree": 3, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.9092	-888	{"type": "FEC", "strategy": "C", "seed": 3661157796, "degree": 17, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.9092	-888	{"type": "FEC", "strategy": "C", "seed": 137494919, "degree": 1, "min_id": 1, "max_id": 30, "buffer_size": 30}
+5.9092	-888	{"type": "FEC", "strategy": "C", "seed": 527776754, "degree": 23, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.0092	-888	{"type": "FEC", "strategy": "C", "seed": 3233107634, "degree": 13, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.0092	-888	{"type": "FEC", "strategy": "C", "seed": 629724391, "degree": 27, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.0092	-888	{"type": "FEC", "strategy": "C", "seed": 3180261885, "degree": 4, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.0092	-888	{"type": "FEC", "strategy": "C", "seed": 3688323347, "degree": 11, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.0092	-888	{"type": "FEC", "strategy": "C", "seed": 1827962572, "degree": 28, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.1092	-888	{"type": "FEC", "strategy": "C", "seed": 1470186003, "degree": 20, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.1092	-888	{"type": "FEC", "strategy": "C", "seed": 2517047002, "degree": 15, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.1092	-888	{"type": "FEC", "strategy": "C", "seed": 370362990, "degree": 8, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.1092	-888	{"type": "FEC", "strategy": "C", "seed": 560218139, "degree": 2, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.1092	-888	{"type": "FEC", "strategy": "C", "seed": 785581463, "degree": 8, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.2092	-888	{"type": "FEC", "strategy": "C", "seed": 3178093562, "degree": 1, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.2092	-888	{"type": "FEC", "strategy": "C", "seed": 2156512511, "degree": 10, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.2092	888	{"type": "FEC", "strategy": "C", "seed": 3512260499, "degree": 17, "min_id": 1, "max_id": 27, "buffer_size": 27}
+6.2092	-888	{"type": "FEC", "strategy": "C", "seed": 3502342852, "degree": 13, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.2092	-888	{"type": "FEC", "strategy": "C", "seed": 3016091532, "degree": 3, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.2092	-888	{"type": "FEC", "strategy": "C", "seed": 2076677284, "degree": 22, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.3092	-888	{"type": "FEC", "strategy": "C", "seed": 1320882948, "degree": 7, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.3092	-888	{"type": "FEC", "strategy": "C", "seed": 91831687, "degree": 20, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.3092	-888	{"type": "FEC", "strategy": "C", "seed": 4086393930, "degree": 26, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.3092	-888	{"type": "FEC", "strategy": "C", "seed": 3977277699, "degree": 13, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.3092	-888	{"type": "FEC", "strategy": "C", "seed": 2535275680, "degree": 8, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.4092	-888	{"type": "FEC", "strategy": "C", "seed": 1955388990, "degree": 29, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.4092	-888	{"type": "FEC", "strategy": "C", "seed": 640815331, "degree": 5, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.4092	-888	{"type": "FEC", "strategy": "C", "seed": 776025840, "degree": 15, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.4092	-888	{"type": "FEC", "strategy": "C", "seed": 1817565041, "degree": 8, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.4092	-888	{"type": "FEC", "strategy": "C", "seed": 2729646350, "degree": 25, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.5092	-888	{"type": "FEC", "strategy": "C", "seed": 3117597306, "degree": 1, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.5092	-888	{"type": "FEC", "strategy": "C", "seed": 3348087017, "degree": 10, "min_id": 1, "max_id": 30, "buffer_size": 30}
+6.5092	-1
+6.5092	-1
+6.5092	-1
+6.6092	-1
+6.6092	-1
+6.6092	-1
+6.6092	-1
+6.7092	-1
+6.7092	-1
+6.7092	-1
+6.7092	-1
+6.7092	1
+6.7592	-1
+6.8092	-1
+6.8092	-1
+6.8092	-1
+6.8092	-1
+6.8592	-1
+6.8592	1
+6.8592	1
+6.8592	1
+6.8592	1
+6.8592	1
+6.9592	1
+6.9592	1
+6.9592	1
+6.9592	-888	{"type": "FEC", "strategy": "C", "seed": 3052083821, "degree": 11, "min_id": 1, "max_id": 47, "buffer_size": 47}
+6.9592	-888	{"type": "FEC", "strategy": "C", "seed": 3596971140, "degree": 1, "min_id": 1, "max_id": 47, "buffer_size": 47}
+6.9592	-888	{"type": "FEC", "strategy": "C", "seed": 574104800, "degree": 18, "min_id": 1, "max_id": 47, "buffer_size": 47}
+6.9592	-1
+6.9592	-1
+7.0592	-1
+7.0592	-1
+7.0592	-1
+7.0592	-1
+7.0592	-1
+7.0592	1
+7.0592	1
+7.1592	-888	{"type": "FEC", "strategy": "C", "seed": 2239253057, "degree": 24, "min_id": 1, "max_id": 54, "buffer_size": 54}
+7.1592	-888	{"type": "FEC", "strategy": "C", "seed": 2923877400, "degree": 5, "min_id": 1, "max_id": 54, "buffer_size": 54}
+7.1592	-888	{"type": "FEC", "strategy": "C", "seed": 3940205369, "degree": 33, "min_id": 1, "max_id": 54, "buffer_size": 54}
+7.1592	-888	{"type": "FEC", "strategy": "C", "seed": 557812061, "degree": 8, "min_id": 1, "max_id": 54, "buffer_size": 54}
+7.1592	-888	{"type": "FEC", "strategy": "C", "seed": 944283260, "degree": 36, "min_id": 1, "max_id": 54, "buffer_size": 54}
+7.2592	-888	{"type": "FEC", "strategy": "C", "seed": 3028916943, "degree": 49, "min_id": 1, "max_id": 54, "buffer_size": 54}
+7.2592	-888	{"type": "FEC", "strategy": "C", "seed": 2835443888, "degree": 10, "min_id": 1, "max_id": 54, "buffer_size": 54}
+7.2592	-888	{"type": "FEC", "strategy": "C", "seed": 1915832676, "degree": 51, "min_id": 1, "max_id": 54, "buffer_size": 54}
+7.2592	-888	{"type": "FEC", "strategy": "C", "seed": 1279694018, "degree": 7, "min_id": 1, "max_id": 54, "buffer_size": 54}
+7.2592	-888	{"type": "FEC", "strategy": "C", "seed": 2041021922, "degree": 38, "min_id": 1, "max_id": 54, "buffer_size": 54}
+7.2592	888	{"type": "FEC", "strategy": "C", "seed": 567453409, "degree": 24, "min_id": 1, "max_id": 38, "buffer_size": 38}
+7.3592	-888	{"type": "FEC", "strategy": "C", "seed": 2551967173, "degree": 24, "min_id": 1, "max_id": 54, "buffer_size": 54}
+7.3592	-888	{"type": "FEC", "strategy": "C", "seed": 629501807, "degree": 33, "min_id": 1, "max_id": 54, "buffer_size": 54}
+7.3592	-888	{"type": "FEC", "strategy": "C", "seed": 3443252457, "degree": 1, "min_id": 1, "max_id": 54, "buffer_size": 54}
+7.3592	-888	{"type": "FEC", "strategy": "C", "seed": 4262091303, "degree": 39, "min_id": 1, "max_id": 54, "buffer_size": 54}
+7.3592	-888	{"type": "FEC", "strategy": "C", "seed": 3010254111, "degree": 34, "min_id": 1, "max_id": 54, "buffer_size": 54}
+7.4592	-888	{"type": "FEC", "strategy": "C", "seed": 355190074, "degree": 2, "min_id": 1, "max_id": 54, "buffer_size": 54}
+7.4592	-888	{"type": "FEC", "strategy": "C", "seed": 3499452224, "degree": 52, "min_id": 1, "max_id": 54, "buffer_size": 54}
+7.4592	-888	{"type": "FEC", "strategy": "C", "seed": 1864707919, "degree": 46, "min_id": 1, "max_id": 54, "buffer_size": 54}
+7.4592	-888	{"type": "FEC", "strategy": "C", "seed": 1798452872, "degree": 23, "min_id": 1, "max_id": 54, "buffer_size": 54}
+7.4592	-888	{"type": "FEC", "strategy": "C", "seed": 2020459294, "degree": 12, "min_id": 1, "max_id": 54, "buffer_size": 54}
+7.5592	-888	{"type": "FEC", "strategy": "C", "seed": 2474426186, "degree": 40, "min_id": 1, "max_id": 54, "buffer_size": 54}
+7.5592	-888	{"type": "FEC", "strategy": "C", "seed": 4069677776, "degree": 27, "min_id": 1, "max_id": 54, "buffer_size": 54}
+7.5592	-1
+7.5592	-1
+7.6592	-1
+7.6592	-1
+7.6592	-1
+7.6592	-1
+7.6592	-1
+7.6592	1
+7.7592	-888	{"type": "FEC", "strategy": "C", "seed": 1892281145, "degree": 23, "min_id": 1, "max_id": 61, "buffer_size": 61}
+7.7592	-888	{"type": "FEC", "strategy": "C", "seed": 2074512469, "degree": 29, "min_id": 1, "max_id": 61, "buffer_size": 61}
+7.7592	-888	{"type": "FEC", "strategy": "C", "seed": 4277229847, "degree": 28, "min_id": 1, "max_id": 61, "buffer_size": 61}
+7.7592	-888	{"type": "FEC", "strategy": "C", "seed": 148277533, "degree": 35, "min_id": 1, "max_id": 61, "buffer_size": 61}
+7.7592	-888	{"type": "FEC", "strategy": "C", "seed": 4085755938, "degree": 32, "min_id": 1, "max_id": 61, "buffer_size": 61}
+7.8092	1
+7.8592	-888	{"type": "FEC", "strategy": "C", "seed": 434353207, "degree": 16, "min_id": 1, "max_id": 61, "buffer_size": 61}
+7.8592	-888	{"type": "FEC", "strategy": "C", "seed": 3882184503, "degree": 42, "min_id": 1, "max_id": 61, "buffer_size": 61}
+7.8592	1
+7.8592	1
+7.8592	-888	{"type": "FEC", "strategy": "C", "seed": 1851867554, "degree": 9, "min_id": 1, "max_id": 61, "buffer_size": 61}
+7.8592	1
+7.8592	-888	{"type": "FEC", "strategy": "C", "seed": 2597358459, "degree": 15, "min_id": 1, "max_id": 61, "buffer_size": 61}
+7.8592	-888	{"type": "FEC", "strategy": "C", "seed": 3390909278, "degree": 58, "min_id": 1, "max_id": 61, "buffer_size": 61}
+7.9592	-888	{"type": "FEC", "strategy": "C", "seed": 2377974266, "degree": 36, "min_id": 1, "max_id": 61, "buffer_size": 61}
+7.9592	-888	{"type": "FEC", "strategy": "C", "seed": 1684800042, "degree": 56, "min_id": 1, "max_id": 61, "buffer_size": 61}
+7.9592	-888	{"type": "FEC", "strategy": "C", "seed": 4195757571, "degree": 2, "min_id": 1, "max_id": 61, "buffer_size": 61}
+7.9592	-888	{"type": "FEC", "strategy": "C", "seed": 701814420, "degree": 40, "min_id": 1, "max_id": 61, "buffer_size": 61}
+7.9592	-888	{"type": "FEC", "strategy": "C", "seed": 4065767543, "degree": 25, "min_id": 1, "max_id": 61, "buffer_size": 61}
+8.0592	-888	{"type": "FEC", "strategy": "C", "seed": 2148304551, "degree": 17, "min_id": 1, "max_id": 61, "buffer_size": 61}
+8.0592	-888	{"type": "FEC", "strategy": "C", "seed": 4153420593, "degree": 21, "min_id": 1, "max_id": 61, "buffer_size": 61}
+8.0592	-888	{"type": "FEC", "strategy": "C", "seed": 2872836116, "degree": 12, "min_id": 1, "max_id": 61, "buffer_size": 61}
+8.0592	-888	{"type": "FEC", "strategy": "C", "seed": 2048784533, "degree": 54, "min_id": 1, "max_id": 61, "buffer_size": 61}
+8.0592	-888	{"type": "FEC", "strategy": "C", "seed": 717889215, "degree": 52, "min_id": 1, "max_id": 61, "buffer_size": 61}
+8.1592	-888	{"type": "FEC", "strategy": "C", "seed": 1742617930, "degree": 12, "min_id": 1, "max_id": 61, "buffer_size": 61}
+8.1592	-888	{"type": "FEC", "strategy": "C", "seed": 3497287133, "degree": 24, "min_id": 1, "max_id": 61, "buffer_size": 61}
+8.1592	-888	{"type": "FEC", "strategy": "C", "seed": 1207363915, "degree": 2, "min_id": 1, "max_id": 61, "buffer_size": 61}
+8.1592	-888	{"type": "FEC", "strategy": "C", "seed": 2656893356, "degree": 48, "min_id": 1, "max_id": 61, "buffer_size": 61}
+8.1592	-888	{"type": "FEC", "strategy": "C", "seed": 300566988, "degree": 9, "min_id": 1, "max_id": 61, "buffer_size": 61}
+8.2592	-888	{"type": "FEC", "strategy": "C", "seed": 3527302196, "degree": 52, "min_id": 1, "max_id": 61, "buffer_size": 61}
+8.2592	1
+8.2592	-888	{"type": "FEC", "strategy": "C", "seed": 2659821656, "degree": 50, "min_id": 1, "max_id": 61, "buffer_size": 61}
+8.2592	-888	{"type": "FEC", "strategy": "C", "seed": 3851708435, "degree": 33, "min_id": 1, "max_id": 61, "buffer_size": 61}
+8.2592	-888	{"type": "FEC", "strategy": "C", "seed": 3013899190, "degree": 12, "min_id": 1, "max_id": 61, "buffer_size": 61}
+8.2592	-888	{"type": "FEC", "strategy": "C", "seed": 3089936034, "degree": 3, "min_id": 1, "max_id": 61, "buffer_size": 61}
+8.3592	-888	{"type": "FEC", "strategy": "C", "seed": 2314779070, "degree": 5, "min_id": 1, "max_id": 61, "buffer_size": 61}
+8.3592	-888	{"type": "FEC", "strategy": "C", "seed": 3041538095, "degree": 29, "min_id": 1, "max_id": 61, "buffer_size": 61}
+8.3592	-888	{"type": "FEC", "strategy": "C", "seed": 119997139, "degree": 11, "min_id": 1, "max_id": 61, "buffer_size": 61}
+8.3592	-1
+8.3592	-888	{"type": "FEC", "strategy": "C", "seed": 3576401843, "degree": 11, "min_id": 1, "max_id": 62, "buffer_size": 62}
+8.4592	-888	{"type": "FEC", "strategy": "C", "seed": 537376524, "degree": 48, "min_id": 1, "max_id": 62, "buffer_size": 62}
+8.4592	-888	{"type": "FEC", "strategy": "C", "seed": 3188228525, "degree": 55, "min_id": 1, "max_id": 62, "buffer_size": 62}
+8.4592	-888	{"type": "FEC", "strategy": "C", "seed": 4242158842, "degree": 32, "min_id": 1, "max_id": 62, "buffer_size": 62}
+8.4592	-888	{"type": "FEC", "strategy": "C", "seed": 612750377, "degree": 42, "min_id": 1, "max_id": 62, "buffer_size": 62}
+8.4592	-888	{"type": "FEC", "strategy": "C", "seed": 797079561, "degree": 53, "min_id": 1, "max_id": 62, "buffer_size": 62}
+8.5592	-888	{"type": "FEC", "strategy": "C", "seed": 3353602539, "degree": 8, "min_id": 1, "max_id": 62, "buffer_size": 62}
+8.5592	-888	{"type": "FEC", "strategy": "C", "seed": 3778451580, "degree": 58, "min_id": 1, "max_id": 62, "buffer_size": 62}
+8.5592	-888	{"type": "FEC", "strategy": "C", "seed": 117906695, "degree": 41, "min_id": 1, "max_id": 62, "buffer_size": 62}
+8.5592	-888	{"type": "FEC", "strategy": "C", "seed": 2724444095, "degree": 19, "min_id": 1, "max_id": 62, "buffer_size": 62}
+8.5592	-1
+8.6592	-1
+8.6592	-1
+8.6592	-1
+8.6592	-1
+8.6592	-1
+8.7592	-1
+8.7592	1
+8.7592	1
+8.7592	-888	{"type": "FEC", "strategy": "C", "seed": 4147747370, "degree": 32, "min_id": 1, "max_id": 69, "buffer_size": 69}
+8.7592	-888	{"type": "FEC", "strategy": "C", "seed": 4271043449, "degree": 54, "min_id": 1, "max_id": 69, "buffer_size": 69}
+8.7592	-888	{"type": "FEC", "strategy": "C", "seed": 1288024714, "degree": 29, "min_id": 1, "max_id": 69, "buffer_size": 69}
+8.7592	-888	{"type": "FEC", "strategy": "C", "seed": 4246946320, "degree": 10, "min_id": 1, "max_id": 69, "buffer_size": 69}
+8.8592	-888	{"type": "FEC", "strategy": "C", "seed": 1755714798, "degree": 59, "min_id": 1, "max_id": 69, "buffer_size": 69}
+8.8592	-888	{"type": "FEC", "strategy": "C", "seed": 4246837336, "degree": 36, "min_id": 1, "max_id": 69, "buffer_size": 69}
+8.8592	-888	{"type": "FEC", "strategy": "C", "seed": 1796088379, "degree": 50, "min_id": 1, "max_id": 69, "buffer_size": 69}
+8.8592	-888	{"type": "FEC", "strategy": "C", "seed": 2955247541, "degree": 56, "min_id": 1, "max_id": 69, "buffer_size": 69}
+8.8592	-888	{"type": "FEC", "strategy": "C", "seed": 4116166433, "degree": 22, "min_id": 1, "max_id": 69, "buffer_size": 69}
+8.9592	-888	{"type": "FEC", "strategy": "C", "seed": 2007017346, "degree": 29, "min_id": 1, "max_id": 69, "buffer_size": 69}
+8.9592	-888	{"type": "FEC", "strategy": "C", "seed": 3618223472, "degree": 49, "min_id": 1, "max_id": 69, "buffer_size": 69}
+8.9592	-888	{"type": "FEC", "strategy": "C", "seed": 348336898, "degree": 1, "min_id": 1, "max_id": 69, "buffer_size": 69}
+8.9592	-888	{"type": "FEC", "strategy": "C", "seed": 3653632398, "degree": 28, "min_id": 1, "max_id": 69, "buffer_size": 69}
+9.0592	-888	{"type": "FEC", "strategy": "C", "seed": 3487792868, "degree": 41, "min_id": 1, "max_id": 69, "buffer_size": 69}
+9.0592	-888	{"type": "FEC", "strategy": "C", "seed": 620665737, "degree": 44, "min_id": 1, "max_id": 69, "buffer_size": 69}
+9.0592	-888	{"type": "FEC", "strategy": "C", "seed": 3782130691, "degree": 15, "min_id": 1, "max_id": 69, "buffer_size": 69}
+9.0592	-888	{"type": "FEC", "strategy": "C", "seed": 18533680, "degree": 32, "min_id": 1, "max_id": 69, "buffer_size": 69}
+9.0592	-888	{"type": "FEC", "strategy": "C", "seed": 565879287, "degree": 51, "min_id": 1, "max_id": 69, "buffer_size": 69}
+9.1592	-888	{"type": "FEC", "strategy": "C", "seed": 1296813063, "degree": 31, "min_id": 1, "max_id": 69, "buffer_size": 69}
+9.1592	-888	{"type": "FEC", "strategy": "C", "seed": 1109162873, "degree": 31, "min_id": 1, "max_id": 69, "buffer_size": 69}
+9.1592	-1
+9.1592	-1
+9.2592	-1
+9.2592	-1
+9.2592	-1
+9.2592	-1
+9.3592	-1
+9.3592	1
+9.3592	-888	{"type": "FEC", "strategy": "C", "seed": 3649939338, "degree": 23, "min_id": 1, "max_id": 77, "buffer_size": 77}
+9.3592	-888	{"type": "FEC", "strategy": "C", "seed": 2058959447, "degree": 23, "min_id": 1, "max_id": 77, "buffer_size": 77}
+9.3592	-888	{"type": "FEC", "strategy": "C", "seed": 3972406256, "degree": 34, "min_id": 1, "max_id": 77, "buffer_size": 77}
+9.4092	-1
+9.4592	-888	{"type": "FEC", "strategy": "C", "seed": 1833949300, "degree": 4, "min_id": 1, "max_id": 77, "buffer_size": 77}
+9.4592	-1
+9.4592	-1
+9.4592	-1
+9.5092	-1
+9.5592	-1
+9.5592	-1
+9.5592	-1
+9.5592	-1
+9.5592	1
+9.5592	1
+9.6092	-888	{"type": "FEC", "strategy": "C", "seed": 1273228496, "degree": 29, "min_id": 1, "max_id": 85, "buffer_size": 85}
+9.6592	-888	{"type": "FEC", "strategy": "C", "seed": 3686822379, "degree": 64, "min_id": 1, "max_id": 85, "buffer_size": 85}
+9.6592	-888	{"type": "FEC", "strategy": "C", "seed": 1443902889, "degree": 30, "min_id": 1, "max_id": 85, "buffer_size": 85}
+9.6592	-888	{"type": "FEC", "strategy": "C", "seed": 3775078668, "degree": 35, "min_id": 1, "max_id": 85, "buffer_size": 85}
+9.6592	1
+9.6592	-888	{"type": "FEC", "strategy": "C", "seed": 1640957798, "degree": 30, "min_id": 1, "max_id": 85, "buffer_size": 85}
+9.7092	1
+9.7092	-888	{"type": "FEC", "strategy": "C", "seed": 72121878, "degree": 81, "min_id": 1, "max_id": 85, "buffer_size": 85}
+9.7092	1
+9.7592	-888	{"type": "FEC", "strategy": "C", "seed": 3113487694, "degree": 33, "min_id": 1, "max_id": 85, "buffer_size": 85}
+9.7592	-888	{"type": "FEC", "strategy": "C", "seed": 1584401570, "degree": 30, "min_id": 1, "max_id": 85, "buffer_size": 85}
+9.7592	-888	{"type": "FEC", "strategy": "C", "seed": 1888376820, "degree": 74, "min_id": 1, "max_id": 85, "buffer_size": 85}
+9.7592	-888	{"type": "FEC", "strategy": "C", "seed": 4035629655, "degree": 62, "min_id": 1, "max_id": 85, "buffer_size": 85}
+9.8092	-888	{"type": "FEC", "strategy": "C", "seed": 17550837, "degree": 56, "min_id": 1, "max_id": 85, "buffer_size": 85}
+9.8592	-888	{"type": "FEC", "strategy": "C", "seed": 3209372623, "degree": 54, "min_id": 1, "max_id": 85, "buffer_size": 85}
+9.8592	-888	{"type": "FEC", "strategy": "C", "seed": 2652793294, "degree": 12, "min_id": 1, "max_id": 85, "buffer_size": 85}
+9.8592	-888	{"type": "FEC", "strategy": "C", "seed": 3182979687, "degree": 72, "min_id": 1, "max_id": 85, "buffer_size": 85}
+9.8592	-888	{"type": "FEC", "strategy": "C", "seed": 2464227690, "degree": 65, "min_id": 1, "max_id": 85, "buffer_size": 85}
+9.9092	-888	{"type": "FEC", "strategy": "C", "seed": 3120859651, "degree": 19, "min_id": 1, "max_id": 85, "buffer_size": 85}
+9.9592	-1
+9.9592	1
+9.9592	-888	{"type": "FEC", "strategy": "C", "seed": 1559610500, "degree": 46, "min_id": 1, "max_id": 86, "buffer_size": 86}
+9.9592	-888	{"type": "FEC", "strategy": "C", "seed": 1879467437, "degree": 28, "min_id": 1, "max_id": 86, "buffer_size": 86}
+9.9592	-1
+10.0092	-1
+10.0592	-1
+10.0592	1
+10.0592	-888	{"type": "FEC", "strategy": "C", "seed": 4109834726, "degree": 29, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.0592	-888	{"type": "FEC", "strategy": "C", "seed": 3639719653, "degree": 10, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.0592	1
+10.0592	1
+10.0592	1
+10.0592	-888	{"type": "FEC", "strategy": "C", "seed": 2403639510, "degree": 43, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.0592	1
+10.1592	1
+10.1592	-888	{"type": "FEC", "strategy": "C", "seed": 2918768839, "degree": 55, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.1592	-888	{"type": "FEC", "strategy": "C", "seed": 3047231397, "degree": 18, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.1592	1
+10.1592	-888	{"type": "FEC", "strategy": "C", "seed": 839793436, "degree": 56, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.1592	-888	{"type": "FEC", "strategy": "C", "seed": 1541748933, "degree": 73, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.1592	-888	{"type": "FEC", "strategy": "C", "seed": 2560084709, "degree": 53, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.2592	1
+10.2592	-888	{"type": "FEC", "strategy": "C", "seed": 3068817359, "degree": 54, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.2592	-888	{"type": "FEC", "strategy": "C", "seed": 1134309972, "degree": 36, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.2592	-888	{"type": "FEC", "strategy": "C", "seed": 303242988, "degree": 20, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.2592	-888	{"type": "FEC", "strategy": "C", "seed": 4140631708, "degree": 82, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.3592	-888	{"type": "FEC", "strategy": "C", "seed": 2685149111, "degree": 53, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.3592	-888	{"type": "FEC", "strategy": "C", "seed": 2854926479, "degree": 89, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.3592	-888	{"type": "FEC", "strategy": "C", "seed": 1581988409, "degree": 43, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.3592	-888	{"type": "FEC", "strategy": "C", "seed": 2977421890, "degree": 38, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.4592	-888	{"type": "FEC", "strategy": "C", "seed": 163569383, "degree": 39, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.4592	-888	{"type": "FEC", "strategy": "C", "seed": 4008819435, "degree": 82, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.4592	-888	{"type": "FEC", "strategy": "C", "seed": 2962229445, "degree": 56, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.4592	-888	{"type": "FEC", "strategy": "C", "seed": 2160515865, "degree": 12, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.4592	-888	{"type": "FEC", "strategy": "C", "seed": 2516886016, "degree": 50, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.5592	-888	{"type": "FEC", "strategy": "C", "seed": 2408822256, "degree": 4, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.5592	-888	{"type": "FEC", "strategy": "C", "seed": 3649128397, "degree": 1, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.5592	-888	{"type": "FEC", "strategy": "C", "seed": 3034260611, "degree": 56, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.5592	-888	{"type": "FEC", "strategy": "C", "seed": 2580071886, "degree": 66, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.5592	-888	{"type": "FEC", "strategy": "C", "seed": 2908544259, "degree": 72, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.6592	-888	{"type": "FEC", "strategy": "C", "seed": 2818036579, "degree": 27, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.6592	-888	{"type": "FEC", "strategy": "C", "seed": 1039460969, "degree": 66, "min_id": 1, "max_id": 89, "buffer_size": 89}
+10.6592	-1
+10.6592	-1
+10.6592	-888	{"type": "FEC", "strategy": "C", "seed": 2382944014, "degree": 1, "min_id": 1, "max_id": 91, "buffer_size": 91}
+10.7592	-888	{"type": "FEC", "strategy": "C", "seed": 3811198820, "degree": 11, "min_id": 1, "max_id": 91, "buffer_size": 91}
+10.7592	-888	{"type": "FEC", "strategy": "C", "seed": 914430070, "degree": 30, "min_id": 1, "max_id": 91, "buffer_size": 91}
+10.7592	-1
+10.7592	1
+10.7592	1
+10.7592	1
+10.7592	1
+10.7592	-888	{"type": "FEC", "strategy": "C", "seed": 1033467114, "degree": 73, "min_id": 1, "max_id": 92, "buffer_size": 92}
+10.7592	-888	{"type": "FEC", "strategy": "C", "seed": 1274196599, "degree": 12, "min_id": 1, "max_id": 92, "buffer_size": 92}
+10.8592	-888	{"type": "FEC", "strategy": "C", "seed": 916473507, "degree": 21, "min_id": 1, "max_id": 92, "buffer_size": 92}
+10.8592	-888	{"type": "FEC", "strategy": "C", "seed": 2667181795, "degree": 72, "min_id": 1, "max_id": 92, "buffer_size": 92}
+10.8592	-888	{"type": "FEC", "strategy": "C", "seed": 2840649777, "degree": 31, "min_id": 1, "max_id": 92, "buffer_size": 92}
+10.8592	-888	{"type": "FEC", "strategy": "C", "seed": 1642002947, "degree": 57, "min_id": 1, "max_id": 92, "buffer_size": 92}
+10.8592	-888	{"type": "FEC", "strategy": "C", "seed": 399548698, "degree": 20, "min_id": 1, "max_id": 92, "buffer_size": 92}
+10.9592	-888	{"type": "FEC", "strategy": "C", "seed": 1092467916, "degree": 73, "min_id": 1, "max_id": 92, "buffer_size": 92}
+10.9592	-888	{"type": "FEC", "strategy": "C", "seed": 749232077, "degree": 43, "min_id": 1, "max_id": 92, "buffer_size": 92}
+10.9592	-888	{"type": "FEC", "strategy": "C", "seed": 2329232923, "degree": 24, "min_id": 1, "max_id": 92, "buffer_size": 92}
+10.9592	-888	{"type": "FEC", "strategy": "C", "seed": 1477329656, "degree": 57, "min_id": 1, "max_id": 92, "buffer_size": 92}
+10.9592	-888	{"type": "FEC", "strategy": "C", "seed": 1129489740, "degree": 25, "min_id": 1, "max_id": 92, "buffer_size": 92}
+11.0592	-888	{"type": "FEC", "strategy": "C", "seed": 2499003309, "degree": 38, "min_id": 1, "max_id": 92, "buffer_size": 92}
+11.0592	-888	{"type": "FEC", "strategy": "C", "seed": 1666034654, "degree": 18, "min_id": 1, "max_id": 92, "buffer_size": 92}
+11.0592	-888	{"type": "FEC", "strategy": "C", "seed": 3110840714, "degree": 10, "min_id": 1, "max_id": 92, "buffer_size": 92}
+11.0592	-888	{"type": "FEC", "strategy": "C", "seed": 2711443867, "degree": 2, "min_id": 1, "max_id": 92, "buffer_size": 92}
+11.0592	-888	{"type": "FEC", "strategy": "C", "seed": 3772573497, "degree": 18, "min_id": 1, "max_id": 92, "buffer_size": 92}
+11.1592	-888	{"type": "FEC", "strategy": "C", "seed": 813993856, "degree": 69, "min_id": 1, "max_id": 92, "buffer_size": 92}
+11.1592	-888	{"type": "FEC", "strategy": "C", "seed": 1496239840, "degree": 25, "min_id": 1, "max_id": 92, "buffer_size": 92}
+11.1592	-888	{"type": "FEC", "strategy": "C", "seed": 3049911087, "degree": 50, "min_id": 1, "max_id": 92, "buffer_size": 92}
+11.1592	-888	{"type": "FEC", "strategy": "C", "seed": 1777535483, "degree": 27, "min_id": 1, "max_id": 92, "buffer_size": 92}
+11.1592	-888	{"type": "FEC", "strategy": "C", "seed": 2650460486, "degree": 86, "min_id": 1, "max_id": 92, "buffer_size": 92}
+11.2592	-888	{"type": "FEC", "strategy": "C", "seed": 3545650210, "degree": 49, "min_id": 1, "max_id": 92, "buffer_size": 92}
+11.2592	-1
+11.2592	-1
+11.2592	-888	{"type": "FEC", "strategy": "C", "seed": 2960339842, "degree": 39, "min_id": 1, "max_id": 94, "buffer_size": 94}
+11.2592	-888	{"type": "FEC", "strategy": "C", "seed": 3174683519, "degree": 60, "min_id": 1, "max_id": 94, "buffer_size": 94}
+11.3592	-888	{"type": "FEC", "strategy": "C", "seed": 3055893851, "degree": 52, "min_id": 1, "max_id": 94, "buffer_size": 94}
+11.3592	-888	{"type": "FEC", "strategy": "C", "seed": 4180632893, "degree": 65, "min_id": 1, "max_id": 94, "buffer_size": 94}
+11.3592	-888	{"type": "FEC", "strategy": "C", "seed": 293773846, "degree": 66, "min_id": 1, "max_id": 94, "buffer_size": 94}
+11.3592	-888	{"type": "FEC", "strategy": "C", "seed": 2446399647, "degree": 32, "min_id": 1, "max_id": 94, "buffer_size": 94}
+11.4592	-888	{"type": "FEC", "strategy": "C", "seed": 1607203253, "degree": 81, "min_id": 1, "max_id": 94, "buffer_size": 94}
+11.4592	-888	{"type": "FEC", "strategy": "C", "seed": 1834201333, "degree": 24, "min_id": 1, "max_id": 94, "buffer_size": 94}
+11.4592	-888	{"type": "FEC", "strategy": "C", "seed": 4064926253, "degree": 10, "min_id": 1, "max_id": 94, "buffer_size": 94}
+11.4592	-888	{"type": "FEC", "strategy": "C", "seed": 3696148220, "degree": 68, "min_id": 1, "max_id": 94, "buffer_size": 94}
+11.5592	-888	{"type": "FEC", "strategy": "C", "seed": 3696685639, "degree": 47, "min_id": 1, "max_id": 94, "buffer_size": 94}
+11.5592	-888	{"type": "FEC", "strategy": "C", "seed": 3550022309, "degree": 5, "min_id": 1, "max_id": 94, "buffer_size": 94}
+11.5592	-1
+11.5592	-1
+11.5592	-888	{"type": "FEC", "strategy": "C", "seed": 3371066003, "degree": 40, "min_id": 1, "max_id": 96, "buffer_size": 96}
+11.6592	-888	{"type": "FEC", "strategy": "C", "seed": 2334472843, "degree": 67, "min_id": 1, "max_id": 96, "buffer_size": 96}
+11.6592	-888	{"type": "FEC", "strategy": "C", "seed": 3744699225, "degree": 85, "min_id": 1, "max_id": 96, "buffer_size": 96}
+11.6592	-888	{"type": "FEC", "strategy": "C", "seed": 169016643, "degree": 34, "min_id": 1, "max_id": 96, "buffer_size": 96}
+11.6592	-888	{"type": "FEC", "strategy": "C", "seed": 276563364, "degree": 92, "min_id": 1, "max_id": 96, "buffer_size": 96}
+11.6592	-888	{"type": "FEC", "strategy": "C", "seed": 579371663, "degree": 30, "min_id": 1, "max_id": 96, "buffer_size": 96}
+11.7592	-1
+11.7592	-1
+11.7592	-1
+11.7592	-1
+11.7592	-1
+11.7592	1
+11.8592	-888	{"type": "FEC", "strategy": "C", "seed": 368608706, "degree": 44, "min_id": 1, "max_id": 101, "buffer_size": 101}
+11.8592	-888	{"type": "FEC", "strategy": "C", "seed": 4088028423, "degree": 59, "min_id": 1, "max_id": 101, "buffer_size": 101}
+11.8592	-888	{"type": "FEC", "strategy": "C", "seed": 2496435402, "degree": 30, "min_id": 1, "max_id": 101, "buffer_size": 101}
+11.8592	-888	{"type": "FEC", "strategy": "C", "seed": 641527764, "degree": 5, "min_id": 1, "max_id": 101, "buffer_size": 101}
+11.8592	1
+11.8592	1
+11.8592	1
+11.8592	1
+11.8592	1
+11.9592	1
+11.9592	-888	{"type": "FEC", "strategy": "C", "seed": 2830126711, "degree": 55, "min_id": 1, "max_id": 101, "buffer_size": 101}
+11.9592	-888	{"type": "FEC", "strategy": "C", "seed": 1972362543, "degree": 20, "min_id": 1, "max_id": 101, "buffer_size": 101}
+11.9592	-888	{"type": "FEC", "strategy": "C", "seed": 3960511255, "degree": 94, "min_id": 1, "max_id": 101, "buffer_size": 101}
+11.9592	-888	{"type": "FEC", "strategy": "C", "seed": 344670065, "degree": 49, "min_id": 1, "max_id": 101, "buffer_size": 101}
+11.9592	-888	{"type": "FEC", "strategy": "C", "seed": 2339442345, "degree": 52, "min_id": 1, "max_id": 101, "buffer_size": 101}
+12.0592	-888	{"type": "FEC", "strategy": "C", "seed": 1886187926, "degree": 87, "min_id": 1, "max_id": 101, "buffer_size": 101}
+12.0592	-888	{"type": "FEC", "strategy": "C", "seed": 4076765600, "degree": 48, "min_id": 1, "max_id": 101, "buffer_size": 101}
+12.0592	-888	{"type": "FEC", "strategy": "C", "seed": 2532405217, "degree": 86, "min_id": 1, "max_id": 101, "buffer_size": 101}
+12.0592	-888	{"type": "FEC", "strategy": "C", "seed": 2322174193, "degree": 83, "min_id": 1, "max_id": 101, "buffer_size": 101}
+12.0592	-1
+12.1592	-1
+12.1592	-1
+12.1592	-1
+12.2592	-1
+12.2592	-1
+12.2592	-1
+12.3092	-1
+12.3092	-1
+12.3592	-888	{"type": "FEC", "strategy": "C", "seed": 2697962510, "degree": 42, "min_id": 1, "max_id": 110, "buffer_size": 110}
+12.3592	-888	{"type": "FEC", "strategy": "C", "seed": 3307551173, "degree": 69, "min_id": 1, "max_id": 110, "buffer_size": 110}
+12.3592	-888	{"type": "FEC", "strategy": "C", "seed": 3407404851, "degree": 47, "min_id": 1, "max_id": 110, "buffer_size": 110}
+12.4092	-888	{"type": "FEC", "strategy": "C", "seed": 1834983194, "degree": 29, "min_id": 1, "max_id": 110, "buffer_size": 110}
+12.4592	-888	{"type": "FEC", "strategy": "C", "seed": 653742502, "degree": 35, "min_id": 1, "max_id": 110, "buffer_size": 110}
+12.4592	-888	{"type": "FEC", "strategy": "C", "seed": 81575020, "degree": 26, "min_id": 1, "max_id": 110, "buffer_size": 110}
+12.4592	-888	{"type": "FEC", "strategy": "C", "seed": 83291429, "degree": 24, "min_id": 1, "max_id": 110, "buffer_size": 110}
+12.5092	-888	{"type": "FEC", "strategy": "C", "seed": 2476091596, "degree": 64, "min_id": 1, "max_id": 110, "buffer_size": 110}
+12.5092	-888	{"type": "FEC", "strategy": "C", "seed": 3248706555, "degree": 59, "min_id": 1, "max_id": 110, "buffer_size": 110}
+12.5592	-888	{"type": "FEC", "strategy": "C", "seed": 942709471, "degree": 85, "min_id": 1, "max_id": 110, "buffer_size": 110}
+12.5592	-888	{"type": "FEC", "strategy": "C", "seed": 3560374852, "degree": 16, "min_id": 1, "max_id": 110, "buffer_size": 110}
+12.5592	-888	{"type": "FEC", "strategy": "C", "seed": 287694346, "degree": 34, "min_id": 1, "max_id": 110, "buffer_size": 110}
+12.6092	-888	{"type": "FEC", "strategy": "C", "seed": 2037968299, "degree": 65, "min_id": 1, "max_id": 110, "buffer_size": 110}
+12.6092	-888	{"type": "FEC", "strategy": "C", "seed": 3016598598, "degree": 85, "min_id": 1, "max_id": 110, "buffer_size": 110}
+12.6592	-888	{"type": "FEC", "strategy": "C", "seed": 1125630027, "degree": 105, "min_id": 1, "max_id": 110, "buffer_size": 110}
+12.6592	-888	{"type": "FEC", "strategy": "C", "seed": 1335913549, "degree": 51, "min_id": 1, "max_id": 110, "buffer_size": 110}
+12.6592	-888	{"type": "FEC", "strategy": "C", "seed": 3880116374, "degree": 24, "min_id": 1, "max_id": 110, "buffer_size": 110}
+12.7092	-888	{"type": "FEC", "strategy": "C", "seed": 3048600728, "degree": 105, "min_id": 1, "max_id": 110, "buffer_size": 110}
+12.7592	-1
+12.7592	-888	{"type": "FEC", "strategy": "C", "seed": 3008742085, "degree": 104, "min_id": 1, "max_id": 111, "buffer_size": 111}
+12.7592	-888	{"type": "FEC", "strategy": "C", "seed": 3738274299, "degree": 47, "min_id": 1, "max_id": 111, "buffer_size": 111}
+12.8092	-888	{"type": "FEC", "strategy": "C", "seed": 656046503, "degree": 60, "min_id": 1, "max_id": 111, "buffer_size": 111}
+12.8092	-888	{"type": "FEC", "strategy": "C", "seed": 998552360, "degree": 34, "min_id": 1, "max_id": 111, "buffer_size": 111}
+12.8592	-888	{"type": "FEC", "strategy": "C", "seed": 2056928367, "degree": 17, "min_id": 1, "max_id": 111, "buffer_size": 111}
+12.8592	-888	{"type": "FEC", "strategy": "C", "seed": 2879127466, "degree": 89, "min_id": 1, "max_id": 111, "buffer_size": 111}
+12.8592	-888	{"type": "FEC", "strategy": "C", "seed": 1672870163, "degree": 46, "min_id": 1, "max_id": 111, "buffer_size": 111}
+12.9092	-888	{"type": "FEC", "strategy": "C", "seed": 2726278643, "degree": 111, "min_id": 1, "max_id": 111, "buffer_size": 111}
+12.9092	-888	{"type": "FEC", "strategy": "C", "seed": 2463178239, "degree": 99, "min_id": 1, "max_id": 111, "buffer_size": 111}
+12.9592	-888	{"type": "FEC", "strategy": "C", "seed": 726095492, "degree": 55, "min_id": 1, "max_id": 111, "buffer_size": 111}
+12.9592	-888	{"type": "FEC", "strategy": "C", "seed": 2200413409, "degree": 88, "min_id": 1, "max_id": 111, "buffer_size": 111}
+12.9592	-888	{"type": "FEC", "strategy": "C", "seed": 1955647560, "degree": 19, "min_id": 1, "max_id": 111, "buffer_size": 111}
+13.0092	-888	{"type": "FEC", "strategy": "C", "seed": 3391410360, "degree": 58, "min_id": 1, "max_id": 111, "buffer_size": 111}
+13.0592	-888	{"type": "FEC", "strategy": "C", "seed": 1341867921, "degree": 58, "min_id": 1, "max_id": 111, "buffer_size": 111}
+13.0592	-888	{"type": "FEC", "strategy": "C", "seed": 3752860534, "degree": 52, "min_id": 1, "max_id": 111, "buffer_size": 111}
+13.0592	-888	{"type": "FEC", "strategy": "C", "seed": 2936352791, "degree": 17, "min_id": 1, "max_id": 111, "buffer_size": 111}
+13.1092	-888	{"type": "FEC", "strategy": "C", "seed": 3458277070, "degree": 53, "min_id": 1, "max_id": 111, "buffer_size": 111}
+13.1092	-888	{"type": "FEC", "strategy": "C", "seed": 131638693, "degree": 2, "min_id": 1, "max_id": 111, "buffer_size": 111}
+13.1592	-1
+13.1592	-1
+13.1592	-888	{"type": "FEC", "strategy": "C", "seed": 244511850, "degree": 27, "min_id": 1, "max_id": 113, "buffer_size": 113}
+13.2092	-888	{"type": "FEC", "strategy": "C", "seed": 3788146984, "degree": 83, "min_id": 1, "max_id": 113, "buffer_size": 113}
+13.2092	-888	{"type": "FEC", "strategy": "C", "seed": 2774359025, "degree": 57, "min_id": 1, "max_id": 113, "buffer_size": 113}
+13.2592	-888	{"type": "FEC", "strategy": "C", "seed": 891822322, "degree": 16, "min_id": 1, "max_id": 113, "buffer_size": 113}
+13.2592	-888	{"type": "FEC", "strategy": "C", "seed": 226601089, "degree": 98, "min_id": 1, "max_id": 113, "buffer_size": 113}
+13.2592	-888	{"type": "FEC", "strategy": "C", "seed": 3927872693, "degree": 66, "min_id": 1, "max_id": 113, "buffer_size": 113}
+13.3092	-888	{"type": "FEC", "strategy": "C", "seed": 1647975611, "degree": 77, "min_id": 1, "max_id": 113, "buffer_size": 113}
+13.3092	-888	{"type": "FEC", "strategy": "C", "seed": 3975495288, "degree": 57, "min_id": 1, "max_id": 113, "buffer_size": 113}
+13.3592	-888	{"type": "FEC", "strategy": "C", "seed": 604436114, "degree": 81, "min_id": 1, "max_id": 113, "buffer_size": 113}
+13.3592	-888	{"type": "FEC", "strategy": "C", "seed": 299253422, "degree": 5, "min_id": 1, "max_id": 113, "buffer_size": 113}
+13.3592	-888	{"type": "FEC", "strategy": "C", "seed": 3426648813, "degree": 2, "min_id": 1, "max_id": 113, "buffer_size": 113}
+13.4092	-888	{"type": "FEC", "strategy": "C", "seed": 1050063541, "degree": 40, "min_id": 1, "max_id": 113, "buffer_size": 113}
+13.4092	-888	{"type": "FEC", "strategy": "C", "seed": 54274574, "degree": 68, "min_id": 1, "max_id": 113, "buffer_size": 113}
+13.4592	-888	{"type": "FEC", "strategy": "C", "seed": 1954262874, "degree": 80, "min_id": 1, "max_id": 113, "buffer_size": 113}
+13.4592	-888	{"type": "FEC", "strategy": "C", "seed": 1276858279, "degree": 86, "min_id": 1, "max_id": 113, "buffer_size": 113}
+13.4592	-1
+13.5092	-1
+13.5092	1
+13.5092	-888	{"type": "FEC", "strategy": "C", "seed": 26761534, "degree": 39, "min_id": 1, "max_id": 115, "buffer_size": 115}
+13.5592	-888	{"type": "FEC", "strategy": "C", "seed": 2495820145, "degree": 114, "min_id": 1, "max_id": 115, "buffer_size": 115}
+13.5592	-888	{"type": "FEC", "strategy": "C", "seed": 2265485042, "degree": 51, "min_id": 1, "max_id": 115, "buffer_size": 115}
+13.5592	-888	{"type": "FEC", "strategy": "C", "seed": 2082261335, "degree": 67, "min_id": 1, "max_id": 115, "buffer_size": 115}
+13.5592	1
+13.6092	-888	{"type": "FEC", "strategy": "C", "seed": 3206662539, "degree": 30, "min_id": 1, "max_id": 115, "buffer_size": 115}
+13.6092	-888	{"type": "FEC", "strategy": "C", "seed": 2892950821, "degree": 56, "min_id": 1, "max_id": 115, "buffer_size": 115}
+13.6592	-888	{"type": "FEC", "strategy": "C", "seed": 3233306005, "degree": 58, "min_id": 1, "max_id": 115, "buffer_size": 115}
+13.6592	-888	{"type": "FEC", "strategy": "C", "seed": 376833099, "degree": 114, "min_id": 1, "max_id": 115, "buffer_size": 115}
+13.6592	-888	{"type": "FEC", "strategy": "C", "seed": 3007928114, "degree": 68, "min_id": 1, "max_id": 115, "buffer_size": 115}
+13.7092	-888	{"type": "FEC", "strategy": "C", "seed": 3054645224, "degree": 34, "min_id": 1, "max_id": 115, "buffer_size": 115}
+13.7092	-888	{"type": "FEC", "strategy": "C", "seed": 606282608, "degree": 55, "min_id": 1, "max_id": 115, "buffer_size": 115}
+13.7592	-888	{"type": "FEC", "strategy": "C", "seed": 2373195766, "degree": 92, "min_id": 1, "max_id": 115, "buffer_size": 115}
+13.7592	-888	{"type": "FEC", "strategy": "C", "seed": 3315227678, "degree": 64, "min_id": 1, "max_id": 115, "buffer_size": 115}
+13.8092	-888	{"type": "FEC", "strategy": "C", "seed": 1238544314, "degree": 27, "min_id": 1, "max_id": 115, "buffer_size": 115}
+13.8092	-888	{"type": "FEC", "strategy": "C", "seed": 1768271479, "degree": 93, "min_id": 1, "max_id": 115, "buffer_size": 115}
+13.8592	-888	{"type": "FEC", "strategy": "C", "seed": 2402215996, "degree": 27, "min_id": 1, "max_id": 115, "buffer_size": 115}
+13.8592	-888	{"type": "FEC", "strategy": "C", "seed": 54972658, "degree": 97, "min_id": 1, "max_id": 115, "buffer_size": 115}
+13.8592	-888	{"type": "FEC", "strategy": "C", "seed": 1395495562, "degree": 29, "min_id": 1, "max_id": 115, "buffer_size": 115}
+13.9092	-888	{"type": "FEC", "strategy": "C", "seed": 3360211006, "degree": 54, "min_id": 1, "max_id": 115, "buffer_size": 115}
+13.9092	-888	{"type": "FEC", "strategy": "C", "seed": 2355639060, "degree": 35, "min_id": 1, "max_id": 115, "buffer_size": 115}
+13.9592	-888	{"type": "FEC", "strategy": "C", "seed": 1929100862, "degree": 87, "min_id": 1, "max_id": 115, "buffer_size": 115}
+13.9592	-888	{"type": "FEC", "strategy": "C", "seed": 3161453326, "degree": 20, "min_id": 1, "max_id": 115, "buffer_size": 115}
+13.9592	-888	{"type": "FEC", "strategy": "C", "seed": 30282123, "degree": 99, "min_id": 1, "max_id": 115, "buffer_size": 115}
+14.0092	-888	{"type": "FEC", "strategy": "C", "seed": 1805498937, "degree": 74, "min_id": 1, "max_id": 115, "buffer_size": 115}
+14.0092	-888	{"type": "FEC", "strategy": "C", "seed": 3737311990, "degree": 87, "min_id": 1, "max_id": 115, "buffer_size": 115}
+14.0592	-888	{"type": "FEC", "strategy": "C", "seed": 3302957737, "degree": 7, "min_id": 1, "max_id": 115, "buffer_size": 115}
+14.0592	-1
+14.0592	-1
+14.1092	-888	{"type": "FEC", "strategy": "C", "seed": 3840198447, "degree": 19, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.1092	-888	{"type": "FEC", "strategy": "C", "seed": 3872431246, "degree": 38, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.1592	-888	{"type": "FEC", "strategy": "C", "seed": 86132951, "degree": 93, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.1592	1
+14.1592	-888	{"type": "FEC", "strategy": "C", "seed": 3778683753, "degree": 86, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.1592	-888	{"type": "FEC", "strategy": "C", "seed": 381014826, "degree": 53, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.2092	-888	{"type": "FEC", "strategy": "C", "seed": 1240095823, "degree": 113, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.2092	-888	{"type": "FEC", "strategy": "C", "seed": 2235383912, "degree": 18, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.2592	-888	{"type": "FEC", "strategy": "C", "seed": 642583251, "degree": 33, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.2592	-888	{"type": "FEC", "strategy": "C", "seed": 506220615, "degree": 36, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.3092	-888	{"type": "FEC", "strategy": "C", "seed": 1958497132, "degree": 72, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.3092	-888	{"type": "FEC", "strategy": "C", "seed": 3290760936, "degree": 87, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.3592	-888	{"type": "FEC", "strategy": "C", "seed": 1900502290, "degree": 53, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.3592	-888	{"type": "FEC", "strategy": "C", "seed": 4181054124, "degree": 66, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.3592	-888	{"type": "FEC", "strategy": "C", "seed": 4132428619, "degree": 55, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.4092	-888	{"type": "FEC", "strategy": "C", "seed": 290560690, "degree": 114, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.4092	-888	{"type": "FEC", "strategy": "C", "seed": 1365658131, "degree": 112, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.4592	-888	{"type": "FEC", "strategy": "C", "seed": 2678779050, "degree": 8, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.4592	-888	{"type": "FEC", "strategy": "C", "seed": 603232014, "degree": 64, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.4592	-888	{"type": "FEC", "strategy": "C", "seed": 726422272, "degree": 36, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.5092	-888	{"type": "FEC", "strategy": "C", "seed": 3479188534, "degree": 111, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.5092	-888	{"type": "FEC", "strategy": "C", "seed": 1896453869, "degree": 64, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.5592	-888	{"type": "FEC", "strategy": "C", "seed": 2478157615, "degree": 9, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.5592	-888	{"type": "FEC", "strategy": "C", "seed": 2861989496, "degree": 29, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.5592	-888	{"type": "FEC", "strategy": "C", "seed": 18877295, "degree": 30, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.6092	-888	{"type": "FEC", "strategy": "C", "seed": 2731823143, "degree": 12, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.6092	1
+14.6092	-888	{"type": "FEC", "strategy": "C", "seed": 2540984958, "degree": 93, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.6592	-888	{"type": "FEC", "strategy": "C", "seed": 536054760, "degree": 107, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.6592	-888	{"type": "FEC", "strategy": "C", "seed": 2893683501, "degree": 32, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.7092	-888	{"type": "FEC", "strategy": "C", "seed": 4152686265, "degree": 109, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.7092	-888	{"type": "FEC", "strategy": "C", "seed": 4221782891, "degree": 80, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.7592	-888	{"type": "FEC", "strategy": "C", "seed": 2456563078, "degree": 26, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.7592	-888	{"type": "FEC", "strategy": "C", "seed": 3354522150, "degree": 12, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.7592	-888	{"type": "FEC", "strategy": "C", "seed": 155714099, "degree": 51, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.8092	-888	{"type": "FEC", "strategy": "C", "seed": 3440568755, "degree": 89, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.8092	-888	{"type": "FEC", "strategy": "C", "seed": 3034170417, "degree": 19, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.8592	-888	{"type": "FEC", "strategy": "C", "seed": 2616864174, "degree": 74, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.8592	-888	{"type": "FEC", "strategy": "C", "seed": 1773903648, "degree": 63, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.8592	-888	{"type": "FEC", "strategy": "C", "seed": 1671758983, "degree": 113, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.9092	-888	{"type": "FEC", "strategy": "C", "seed": 3311927327, "degree": 72, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.9092	-888	{"type": "FEC", "strategy": "C", "seed": 3765173711, "degree": 25, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.9592	-888	{"type": "FEC", "strategy": "C", "seed": 2622052784, "degree": 98, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.9592	-888	{"type": "FEC", "strategy": "C", "seed": 2220994670, "degree": 26, "min_id": 1, "max_id": 117, "buffer_size": 117}
+14.9592	-888	{"type": "FEC", "strategy": "C", "seed": 1244476466, "degree": 23, "min_id": 1, "max_id": 117, "buffer_size": 117}
+15.0092	-888	{"type": "FEC", "strategy": "C", "seed": 4196576075, "degree": 28, "min_id": 1, "max_id": 117, "buffer_size": 117}
+15.0092	-888	{"type": "FEC", "strategy": "C", "seed": 3577559040, "degree": 28, "min_id": 1, "max_id": 117, "buffer_size": 117}
+15.0592	-888	{"type": "FEC", "strategy": "C", "seed": 3010269984, "degree": 71, "min_id": 1, "max_id": 117, "buffer_size": 117}
+15.0592	-888	{"type": "FEC", "strategy": "C", "seed": 1610093662, "degree": 65, "min_id": 1, "max_id": 117, "buffer_size": 117}
+15.0592	-888	{"type": "FEC", "strategy": "C", "seed": 4103990995, "degree": 108, "min_id": 1, "max_id": 117, "buffer_size": 117}
+15.1092	-888	{"type": "FEC", "strategy": "C", "seed": 477217312, "degree": 51, "min_id": 1, "max_id": 117, "buffer_size": 117}
+15.1592	-888	{"type": "FEC", "strategy": "C", "seed": 4185365788, "degree": 81, "min_id": 1, "max_id": 117, "buffer_size": 117}
+15.1592	-888	{"type": "FEC", "strategy": "C", "seed": 1219980896, "degree": 50, "min_id": 1, "max_id": 117, "buffer_size": 117}
+15.2092	-888	{"type": "FEC", "strategy": "C", "seed": 529565835, "degree": 114, "min_id": 1, "max_id": 117, "buffer_size": 117}
+15.2092	-888	{"type": "FEC", "strategy": "C", "seed": 1436116751, "degree": 80, "min_id": 1, "max_id": 117, "buffer_size": 117}
+15.2592	-1
+15.2592	-1
+15.2592	-1
+15.3092	-1
+15.3092	-1
+15.3592	-1
+15.3592	-1
+15.3592	-888	{"type": "FEC", "strategy": "C", "seed": 2644749246, "degree": 78, "min_id": 1, "max_id": 124, "buffer_size": 124}
+15.4092	-888	{"type": "FEC", "strategy": "C", "seed": 1964996829, "degree": 7, "min_id": 1, "max_id": 124, "buffer_size": 124}
+15.4092	-888	{"type": "FEC", "strategy": "C", "seed": 102180545, "degree": 2, "min_id": 1, "max_id": 124, "buffer_size": 124}
+15.4592	-1
+15.4592	-1
+15.4592	-1
+15.5092	-1
+15.5092	-1
+15.5592	-1
+15.5592	-1
+15.6092	-888	{"type": "FEC", "strategy": "C", "seed": 466864946, "degree": 25, "min_id": 1, "max_id": 131, "buffer_size": 131}
+15.6092	-888	{"type": "FEC", "strategy": "C", "seed": 2755271667, "degree": 122, "min_id": 1, "max_id": 131, "buffer_size": 131}
+15.6592	-888	{"type": "FEC", "strategy": "C", "seed": 3106214605, "degree": 12, "min_id": 1, "max_id": 131, "buffer_size": 131}
+15.6592	-888	{"type": "FEC", "strategy": "C", "seed": 3223939664, "degree": 91, "min_id": 1, "max_id": 131, "buffer_size": 131}
+15.6592	-888	{"type": "FEC", "strategy": "C", "seed": 3427096145, "degree": 31, "min_id": 1, "max_id": 131, "buffer_size": 131}
+15.7092	-888	{"type": "FEC", "strategy": "C", "seed": 1899548997, "degree": 30, "min_id": 1, "max_id": 131, "buffer_size": 131}
+15.7092	-888	{"type": "FEC", "strategy": "C", "seed": 2111835908, "degree": 62, "min_id": 1, "max_id": 131, "buffer_size": 131}
+15.7592	-888	{"type": "FEC", "strategy": "C", "seed": 1020607359, "degree": 19, "min_id": 1, "max_id": 131, "buffer_size": 131}
+15.7592	-888	{"type": "FEC", "strategy": "C", "seed": 402304111, "degree": 107, "min_id": 1, "max_id": 131, "buffer_size": 131}
+15.7592	-888	{"type": "FEC", "strategy": "C", "seed": 2450781524, "degree": 95, "min_id": 1, "max_id": 131, "buffer_size": 131}
+15.8092	-888	{"type": "FEC", "strategy": "C", "seed": 4227598861, "degree": 27, "min_id": 1, "max_id": 131, "buffer_size": 131}
+15.8092	-888	{"type": "FEC", "strategy": "C", "seed": 1938377491, "degree": 106, "min_id": 1, "max_id": 131, "buffer_size": 131}
+15.8592	-888	{"type": "FEC", "strategy": "C", "seed": 3967137208, "degree": 69, "min_id": 1, "max_id": 131, "buffer_size": 131}
+15.8592	-888	{"type": "FEC", "strategy": "C", "seed": 3832715332, "degree": 125, "min_id": 1, "max_id": 131, "buffer_size": 131}
+15.8592	-888	{"type": "FEC", "strategy": "C", "seed": 727772021, "degree": 64, "min_id": 1, "max_id": 131, "buffer_size": 131}
+15.9092	-888	{"type": "FEC", "strategy": "C", "seed": 1822611327, "degree": 108, "min_id": 1, "max_id": 131, "buffer_size": 131}
+15.9092	-888	{"type": "FEC", "strategy": "C", "seed": 2716898075, "degree": 33, "min_id": 1, "max_id": 131, "buffer_size": 131}
+15.9592	-888	{"type": "FEC", "strategy": "C", "seed": 3008369648, "degree": 109, "min_id": 1, "max_id": 131, "buffer_size": 131}
+15.9592	-888	{"type": "FEC", "strategy": "C", "seed": 464550021, "degree": 112, "min_id": 1, "max_id": 131, "buffer_size": 131}
+15.9592	-1
+16.0092	-1
+16.0092	-1
+16.0592	-1
+16.0592	-1
+16.0592	-1
+16.1092	-1
+16.1092	-1
+16.1592	-1
+16.1592	-1
+16.1592	-888	{"type": "FEC", "strategy": "C", "seed": 3719359669, "degree": 136, "min_id": 1, "max_id": 141, "buffer_size": 141}
+16.2092	-1
+16.2092	-1
+16.2592	-1
+16.2592	-1
+16.2592	-1
+16.3092	-1
+16.3092	-888	{"type": "FEC", "strategy": "C", "seed": 2198316848, "degree": 95, "min_id": 1, "max_id": 147, "buffer_size": 147}
+16.3592	-1
+16.3592	-1
+16.3592	-1
+16.4092	-1
+16.4092	-1
+16.4592	-1
+16.4592	1
+16.4592	1
+16.4592	-888	{"type": "FEC", "strategy": "C", "seed": 1961760476, "degree": 23, "min_id": 1, "max_id": 154, "buffer_size": 154}
+16.5092	-888	{"type": "FEC", "strategy": "C", "seed": 1319751761, "degree": 105, "min_id": 1, "max_id": 154, "buffer_size": 154}
+16.5092	-1
+16.5592	-888	{"type": "FEC", "strategy": "C", "seed": 2193411125, "degree": 147, "min_id": 1, "max_id": 154, "buffer_size": 154}
+16.5592	-888	{"type": "FEC", "strategy": "C", "seed": 3964374329, "degree": 37, "min_id": 1, "max_id": 154, "buffer_size": 154}
+16.6092	-888	{"type": "FEC", "strategy": "C", "seed": 2127347630, "degree": 40, "min_id": 1, "max_id": 154, "buffer_size": 154}
+16.6092	-888	{"type": "FEC", "strategy": "C", "seed": 1563432987, "degree": 36, "min_id": 1, "max_id": 154, "buffer_size": 154}
+16.6092	-888	{"type": "FEC", "strategy": "C", "seed": 4048829531, "degree": 5, "min_id": 1, "max_id": 154, "buffer_size": 154}
+16.6592	-888	{"type": "FEC", "strategy": "C", "seed": 3663140082, "degree": 3, "min_id": 1, "max_id": 154, "buffer_size": 154}
+16.6592	-888	{"type": "FEC", "strategy": "C", "seed": 3699110285, "degree": 82, "min_id": 1, "max_id": 154, "buffer_size": 154}
+16.7092	-888	{"type": "FEC", "strategy": "C", "seed": 972418553, "degree": 77, "min_id": 1, "max_id": 154, "buffer_size": 154}
+16.7092	-888	{"type": "FEC", "strategy": "C", "seed": 3447335706, "degree": 136, "min_id": 1, "max_id": 154, "buffer_size": 154}
+16.7092	-888	{"type": "FEC", "strategy": "C", "seed": 3013123092, "degree": 17, "min_id": 1, "max_id": 154, "buffer_size": 154}
+16.7592	-888	{"type": "FEC", "strategy": "C", "seed": 3387865936, "degree": 120, "min_id": 1, "max_id": 154, "buffer_size": 154}
+16.7592	-888	{"type": "FEC", "strategy": "C", "seed": 3285276791, "degree": 142, "min_id": 1, "max_id": 154, "buffer_size": 154}
+16.8092	-888	{"type": "FEC", "strategy": "C", "seed": 3896722972, "degree": 126, "min_id": 1, "max_id": 154, "buffer_size": 154}
+16.8092	-888	{"type": "FEC", "strategy": "C", "seed": 2039281647, "degree": 75, "min_id": 1, "max_id": 154, "buffer_size": 154}
+16.8092	-888	{"type": "FEC", "strategy": "C", "seed": 957419892, "degree": 90, "min_id": 1, "max_id": 154, "buffer_size": 154}
+16.8592	-888	{"type": "FEC", "strategy": "C", "seed": 3096872351, "degree": 91, "min_id": 1, "max_id": 154, "buffer_size": 154}
+16.8592	-888	{"type": "FEC", "strategy": "C", "seed": 3823290775, "degree": 85, "min_id": 1, "max_id": 154, "buffer_size": 154}
+16.9092	-888	{"type": "FEC", "strategy": "C", "seed": 2866391012, "degree": 29, "min_id": 1, "max_id": 154, "buffer_size": 154}
+16.9092	-888	{"type": "FEC", "strategy": "C", "seed": 146205776, "degree": 11, "min_id": 1, "max_id": 154, "buffer_size": 154}
+16.9092	-888	{"type": "FEC", "strategy": "C", "seed": 33426440, "degree": 115, "min_id": 1, "max_id": 154, "buffer_size": 154}
+16.9592	-888	{"type": "FEC", "strategy": "C", "seed": 2810931471, "degree": 129, "min_id": 1, "max_id": 154, "buffer_size": 154}
+17.0092	-1
+17.0092	-1
+17.0092	-1
+17.0592	-1
+17.0592	-1
+17.1092	-888	{"type": "FEC", "strategy": "C", "seed": 2003725471, "degree": 89, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.1092	1
+17.1092	1
+17.1092	1
+17.1092	1
+17.1092	-888	{"type": "FEC", "strategy": "C", "seed": 2343936614, "degree": 34, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.1092	-888	{"type": "FEC", "strategy": "C", "seed": 1080866474, "degree": 41, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.1592	-888	{"type": "FEC", "strategy": "C", "seed": 3224810880, "degree": 103, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.1592	-888	{"type": "FEC", "strategy": "C", "seed": 743519120, "degree": 153, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.2092	-888	{"type": "FEC", "strategy": "C", "seed": 1645511416, "degree": 76, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.2092	-888	{"type": "FEC", "strategy": "C", "seed": 3682233927, "degree": 139, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.2092	-888	{"type": "FEC", "strategy": "C", "seed": 1366134653, "degree": 13, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.2592	-888	{"type": "FEC", "strategy": "C", "seed": 3787172942, "degree": 18, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.2592	1
+17.2592	-888	{"type": "FEC", "strategy": "C", "seed": 710828036, "degree": 92, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.3092	-888	{"type": "FEC", "strategy": "C", "seed": 2474758140, "degree": 124, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.3092	-888	{"type": "FEC", "strategy": "C", "seed": 1174016471, "degree": 102, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.3092	-888	{"type": "FEC", "strategy": "C", "seed": 948085391, "degree": 148, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.3592	-888	{"type": "FEC", "strategy": "C", "seed": 261518880, "degree": 131, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.3592	-888	{"type": "FEC", "strategy": "C", "seed": 119049795, "degree": 27, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.4092	-888	{"type": "FEC", "strategy": "C", "seed": 3675336320, "degree": 44, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.4092	-888	{"type": "FEC", "strategy": "C", "seed": 2841625041, "degree": 41, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.4092	-888	{"type": "FEC", "strategy": "C", "seed": 2133975314, "degree": 108, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.4592	-888	{"type": "FEC", "strategy": "C", "seed": 1869439175, "degree": 157, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.4592	-888	{"type": "FEC", "strategy": "C", "seed": 2652798384, "degree": 86, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.5092	-888	{"type": "FEC", "strategy": "C", "seed": 4055005738, "degree": 31, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.5092	-888	{"type": "FEC", "strategy": "C", "seed": 1989717334, "degree": 98, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.5592	-888	{"type": "FEC", "strategy": "C", "seed": 2787027329, "degree": 95, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.5592	-888	{"type": "FEC", "strategy": "C", "seed": 1758415883, "degree": 33, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.6092	-888	{"type": "FEC", "strategy": "C", "seed": 1063288110, "degree": 40, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.6092	-888	{"type": "FEC", "strategy": "C", "seed": 2234045286, "degree": 44, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.6092	-888	{"type": "FEC", "strategy": "C", "seed": 119096792, "degree": 73, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.6092	1
+17.6592	-888	{"type": "FEC", "strategy": "C", "seed": 1756426642, "degree": 16, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.6592	1
+17.6592	-888	{"type": "FEC", "strategy": "C", "seed": 2698044692, "degree": 147, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.7092	-888	{"type": "FEC", "strategy": "C", "seed": 2222475314, "degree": 152, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.7092	-888	{"type": "FEC", "strategy": "C", "seed": 974551077, "degree": 50, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.7092	-888	{"type": "FEC", "strategy": "C", "seed": 1722993752, "degree": 57, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.7592	-888	{"type": "FEC", "strategy": "C", "seed": 1215363470, "degree": 69, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.7592	-888	{"type": "FEC", "strategy": "C", "seed": 3746407751, "degree": 131, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.8092	-888	{"type": "FEC", "strategy": "C", "seed": 547456044, "degree": 19, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.8092	-888	{"type": "FEC", "strategy": "C", "seed": 3467385013, "degree": 80, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.8092	-888	{"type": "FEC", "strategy": "C", "seed": 2772690987, "degree": 69, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.8592	-888	{"type": "FEC", "strategy": "C", "seed": 2192375856, "degree": 70, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.9092	-888	{"type": "FEC", "strategy": "C", "seed": 2135612445, "degree": 60, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.9092	-888	{"type": "FEC", "strategy": "C", "seed": 1677622514, "degree": 17, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.9092	-888	{"type": "FEC", "strategy": "C", "seed": 2611728619, "degree": 142, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.9592	-888	{"type": "FEC", "strategy": "C", "seed": 1142174856, "degree": 83, "min_id": 1, "max_id": 159, "buffer_size": 159}
+17.9592	-888	{"type": "FEC", "strategy": "C", "seed": 2786368682, "degree": 100, "min_id": 1, "max_id": 159, "buffer_size": 159}
+18.0092	-888	{"type": "FEC", "strategy": "C", "seed": 3239261138, "degree": 77, "min_id": 1, "max_id": 159, "buffer_size": 159}
+18.0092	-888	{"type": "FEC", "strategy": "C", "seed": 4182047725, "degree": 70, "min_id": 1, "max_id": 159, "buffer_size": 159}
+18.0092	-888	{"type": "FEC", "strategy": "C", "seed": 1044813589, "degree": 28, "min_id": 1, "max_id": 159, "buffer_size": 159}
+18.0592	-888	{"type": "FEC", "strategy": "C", "seed": 335264793, "degree": 93, "min_id": 1, "max_id": 159, "buffer_size": 159}
+18.0592	-888	{"type": "FEC", "strategy": "C", "seed": 534506657, "degree": 148, "min_id": 1, "max_id": 159, "buffer_size": 159}
+18.1092	-888	{"type": "FEC", "strategy": "C", "seed": 2743825284, "degree": 65, "min_id": 1, "max_id": 159, "buffer_size": 159}
+18.1092	-888	{"type": "FEC", "strategy": "C", "seed": 528834553, "degree": 75, "min_id": 1, "max_id": 159, "buffer_size": 159}
+18.1592	-888	{"type": "FEC", "strategy": "C", "seed": 2914540182, "degree": 152, "min_id": 1, "max_id": 159, "buffer_size": 159}
+18.1592	-888	{"type": "FEC", "strategy": "C", "seed": 724977242, "degree": 62, "min_id": 1, "max_id": 159, "buffer_size": 159}
+18.2092	-888	{"type": "FEC", "strategy": "C", "seed": 1347523002, "degree": 146, "min_id": 1, "max_id": 159, "buffer_size": 159}
+18.2092	-888	{"type": "FEC", "strategy": "C", "seed": 577121795, "degree": 34, "min_id": 1, "max_id": 159, "buffer_size": 159}
+18.2592	-888	{"type": "FEC", "strategy": "C", "seed": 852225934, "degree": 54, "min_id": 1, "max_id": 159, "buffer_size": 159}
+18.2592	-888	{"type": "FEC", "strategy": "C", "seed": 1149338013, "degree": 82, "min_id": 1, "max_id": 159, "buffer_size": 159}
+18.3092	-888	{"type": "FEC", "strategy": "C", "seed": 1147791674, "degree": 40, "min_id": 1, "max_id": 159, "buffer_size": 159}
+18.3092	-888	{"type": "FEC", "strategy": "C", "seed": 860396455, "degree": 38, "min_id": 1, "max_id": 159, "buffer_size": 159}
+18.3592	-888	{"type": "FEC", "strategy": "C", "seed": 312652982, "degree": 28, "min_id": 1, "max_id": 159, "buffer_size": 159}
+18.4092	-888	{"type": "FEC", "strategy": "C", "seed": 590050769, "degree": 114, "min_id": 1, "max_id": 159, "buffer_size": 159}
+18.4092	-888	{"type": "FEC", "strategy": "C", "seed": 2346647439, "degree": 93, "min_id": 1, "max_id": 159, "buffer_size": 159}
+18.4092	-888	{"type": "FEC", "strategy": "C", "seed": 4084031445, "degree": 111, "min_id": 1, "max_id": 159, "buffer_size": 159}
+18.4592	-888	{"type": "FEC", "strategy": "C", "seed": 2181753544, "degree": 10, "min_id": 1, "max_id": 159, "buffer_size": 159}
+18.4592	-1
+18.5092	-1
+18.5092	-1
+18.5092	-1
+18.5592	-1
+18.5592	1
+18.5592	1
+18.5592	-888	{"type": "FEC", "strategy": "C", "seed": 167100713, "degree": 145, "min_id": 1, "max_id": 164, "buffer_size": 164}
+18.6092	-888	{"type": "FEC", "strategy": "C", "seed": 3321355996, "degree": 135, "min_id": 1, "max_id": 164, "buffer_size": 164}
+18.6092	-888	{"type": "FEC", "strategy": "C", "seed": 1535431291, "degree": 97, "min_id": 1, "max_id": 164, "buffer_size": 164}
+18.6092	-888	{"type": "FEC", "strategy": "C", "seed": 2665831675, "degree": 18, "min_id": 1, "max_id": 164, "buffer_size": 164}
+18.6592	-888	{"type": "FEC", "strategy": "C", "seed": 3628478812, "degree": 135, "min_id": 1, "max_id": 164, "buffer_size": 164}
+18.6592	-888	{"type": "FEC", "strategy": "C", "seed": 4189639638, "degree": 9, "min_id": 1, "max_id": 164, "buffer_size": 164}
+18.7092	-888	{"type": "FEC", "strategy": "C", "seed": 3895540418, "degree": 94, "min_id": 1, "max_id": 164, "buffer_size": 164}
+18.7092	-888	{"type": "FEC", "strategy": "C", "seed": 2418112110, "degree": 43, "min_id": 1, "max_id": 164, "buffer_size": 164}
+18.7092	-888	{"type": "FEC", "strategy": "C", "seed": 3677699009, "degree": 84, "min_id": 1, "max_id": 164, "buffer_size": 164}
+18.7592	-888	{"type": "FEC", "strategy": "C", "seed": 659153204, "degree": 36, "min_id": 1, "max_id": 164, "buffer_size": 164}
+18.7592	-888	{"type": "FEC", "strategy": "C", "seed": 988934113, "degree": 81, "min_id": 1, "max_id": 164, "buffer_size": 164}
+18.8092	-888	{"type": "FEC", "strategy": "C", "seed": 3148386584, "degree": 114, "min_id": 1, "max_id": 164, "buffer_size": 164}
+18.8092	-888	{"type": "FEC", "strategy": "C", "seed": 1703594195, "degree": 81, "min_id": 1, "max_id": 164, "buffer_size": 164}
+18.8592	-888	{"type": "FEC", "strategy": "C", "seed": 1745450563, "degree": 12, "min_id": 1, "max_id": 164, "buffer_size": 164}
+18.8592	-888	{"type": "FEC", "strategy": "C", "seed": 183596408, "degree": 58, "min_id": 1, "max_id": 164, "buffer_size": 164}
+18.9092	-888	{"type": "FEC", "strategy": "C", "seed": 2646070866, "degree": 59, "min_id": 1, "max_id": 164, "buffer_size": 164}
+18.9092	-888	{"type": "FEC", "strategy": "C", "seed": 3836970302, "degree": 78, "min_id": 1, "max_id": 164, "buffer_size": 164}
+18.9092	-888	{"type": "FEC", "strategy": "C", "seed": 427146513, "degree": 14, "min_id": 1, "max_id": 164, "buffer_size": 164}
+18.9592	-888	{"type": "FEC", "strategy": "C", "seed": 1814701224, "degree": 130, "min_id": 1, "max_id": 164, "buffer_size": 164}
+18.9592	-888	{"type": "FEC", "strategy": "C", "seed": 3091089208, "degree": 15, "min_id": 1, "max_id": 164, "buffer_size": 164}
+19.0092	-1
+19.0092	-1
+19.0092	-1
+19.0592	-1
+19.0592	-1
+19.1092	-1
+19.1092	-888	{"type": "FEC", "strategy": "C", "seed": 291482603, "degree": 33, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.1092	1
+19.1092	1
+19.1092	1
+19.1092	1
+19.1092	-888	{"type": "FEC", "strategy": "C", "seed": 2477557829, "degree": 126, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.1592	-888	{"type": "FEC", "strategy": "C", "seed": 3677310048, "degree": 73, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.1592	-888	{"type": "FEC", "strategy": "C", "seed": 1641684134, "degree": 164, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.2092	-888	{"type": "FEC", "strategy": "C", "seed": 3134008822, "degree": 6, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.2092	1
+19.2092	-888	{"type": "FEC", "strategy": "C", "seed": 1290494293, "degree": 5, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.2092	-888	{"type": "FEC", "strategy": "C", "seed": 1521609333, "degree": 153, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.2592	-888	{"type": "FEC", "strategy": "C", "seed": 3689953613, "degree": 114, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.2592	-888	{"type": "FEC", "strategy": "C", "seed": 1737753371, "degree": 100, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.3092	-888	{"type": "FEC", "strategy": "C", "seed": 1255772241, "degree": 148, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.3092	-888	{"type": "FEC", "strategy": "C", "seed": 1930599078, "degree": 156, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.3092	-888	{"type": "FEC", "strategy": "C", "seed": 1603215588, "degree": 44, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.3592	-888	{"type": "FEC", "strategy": "C", "seed": 966266239, "degree": 100, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.3592	-888	{"type": "FEC", "strategy": "C", "seed": 1945790408, "degree": 58, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.4092	-888	{"type": "FEC", "strategy": "C", "seed": 2014767089, "degree": 108, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.4092	-888	{"type": "FEC", "strategy": "C", "seed": 2462588502, "degree": 66, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.4092	-888	{"type": "FEC", "strategy": "C", "seed": 3161369174, "degree": 52, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.4592	-888	{"type": "FEC", "strategy": "C", "seed": 2900892656, "degree": 125, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.4592	-888	{"type": "FEC", "strategy": "C", "seed": 551853091, "degree": 133, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.5092	-888	{"type": "FEC", "strategy": "C", "seed": 41403486, "degree": 82, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.5092	-888	{"type": "FEC", "strategy": "C", "seed": 2270953905, "degree": 22, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.5092	-888	{"type": "FEC", "strategy": "C", "seed": 255006619, "degree": 95, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.5592	-888	{"type": "FEC", "strategy": "C", "seed": 2851224892, "degree": 138, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.5592	-888	{"type": "FEC", "strategy": "C", "seed": 599086737, "degree": 153, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.6092	-888	{"type": "FEC", "strategy": "C", "seed": 456161573, "degree": 33, "min_id": 1, "max_id": 170, "buffer_size": 170}
+19.6092	-1
+19.6092	1
+19.6092	1
+19.6092	-888	{"type": "FEC", "strategy": "C", "seed": 3374300028, "degree": 5, "min_id": 1, "max_id": 171, "buffer_size": 171}
+19.6592	-888	{"type": "FEC", "strategy": "C", "seed": 3499996717, "degree": 92, "min_id": 1, "max_id": 171, "buffer_size": 171}
+19.6592	-888	{"type": "FEC", "strategy": "C", "seed": 2858742124, "degree": 126, "min_id": 1, "max_id": 171, "buffer_size": 171}
+19.7092	-888	{"type": "FEC", "strategy": "C", "seed": 50494264, "degree": 148, "min_id": 1, "max_id": 171, "buffer_size": 171}
+19.7092	-888	{"type": "FEC", "strategy": "C", "seed": 3419217243, "degree": 67, "min_id": 1, "max_id": 171, "buffer_size": 171}
+19.7092	-888	{"type": "FEC", "strategy": "C", "seed": 2874881740, "degree": 126, "min_id": 1, "max_id": 171, "buffer_size": 171}
+19.7592	-888	{"type": "FEC", "strategy": "C", "seed": 1153645767, "degree": 40, "min_id": 1, "max_id": 171, "buffer_size": 171}
+19.7592	-888	{"type": "FEC", "strategy": "C", "seed": 4200699501, "degree": 45, "min_id": 1, "max_id": 171, "buffer_size": 171}
+19.8092	-888	{"type": "FEC", "strategy": "C", "seed": 3671180483, "degree": 8, "min_id": 1, "max_id": 171, "buffer_size": 171}
+19.8092	-888	{"type": "FEC", "strategy": "C", "seed": 336913306, "degree": 14, "min_id": 1, "max_id": 171, "buffer_size": 171}
+19.8092	-888	{"type": "FEC", "strategy": "C", "seed": 2698117479, "degree": 39, "min_id": 1, "max_id": 171, "buffer_size": 171}
+19.8592	1
+19.8592	-888	{"type": "FEC", "strategy": "C", "seed": 1424794050, "degree": 158, "min_id": 1, "max_id": 171, "buffer_size": 171}
+19.8592	-888	{"type": "FEC", "strategy": "C", "seed": 1849415948, "degree": 14, "min_id": 1, "max_id": 171, "buffer_size": 171}
+19.9092	-888	{"type": "FEC", "strategy": "C", "seed": 4100123419, "degree": 115, "min_id": 1, "max_id": 171, "buffer_size": 171}
+19.9092	-888	{"type": "FEC", "strategy": "C", "seed": 4072553874, "degree": 41, "min_id": 1, "max_id": 171, "buffer_size": 171}
+19.9092	-888	{"type": "FEC", "strategy": "C", "seed": 3443853772, "degree": 157, "min_id": 1, "max_id": 171, "buffer_size": 171}
+19.9592	-888	{"type": "FEC", "strategy": "C", "seed": 2882904062, "degree": 46, "min_id": 1, "max_id": 171, "buffer_size": 171}
+19.9592	-888	{"type": "FEC", "strategy": "C", "seed": 619134932, "degree": 162, "min_id": 1, "max_id": 171, "buffer_size": 171}
+20.0092	-1
+20.0092	1
+20.0092	-888	{"type": "FEC", "strategy": "C", "seed": 3470850082, "degree": 88, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.0092	-888	{"type": "FEC", "strategy": "C", "seed": 1887688409, "degree": 155, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.0592	-888	{"type": "FEC", "strategy": "C", "seed": 2263004079, "degree": 31, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.0592	-888	{"type": "FEC", "strategy": "C", "seed": 2552107928, "degree": 80, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.1092	-888	{"type": "FEC", "strategy": "C", "seed": 325909753, "degree": 131, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.1092	-888	{"type": "FEC", "strategy": "C", "seed": 3922127219, "degree": 92, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.1092	-888	{"type": "FEC", "strategy": "C", "seed": 3943654491, "degree": 160, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.1592	-888	{"type": "FEC", "strategy": "C", "seed": 3745028238, "degree": 24, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.1592	-888	{"type": "FEC", "strategy": "C", "seed": 3110900847, "degree": 161, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.2092	-888	{"type": "FEC", "strategy": "C", "seed": 1636268220, "degree": 9, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.2092	-888	{"type": "FEC", "strategy": "C", "seed": 739484196, "degree": 40, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.2092	1
+20.2092	1
+20.2092	-888	{"type": "FEC", "strategy": "C", "seed": 3401508638, "degree": 106, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.2592	-888	{"type": "FEC", "strategy": "C", "seed": 1354904988, "degree": 91, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.2592	-888	{"type": "FEC", "strategy": "C", "seed": 112507227, "degree": 15, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.3092	-888	{"type": "FEC", "strategy": "C", "seed": 559785736, "degree": 155, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.3092	-888	{"type": "FEC", "strategy": "C", "seed": 2119605076, "degree": 86, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.3092	-888	{"type": "FEC", "strategy": "C", "seed": 1099053350, "degree": 142, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.3592	-888	{"type": "FEC", "strategy": "C", "seed": 625416699, "degree": 8, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.3592	-888	{"type": "FEC", "strategy": "C", "seed": 1849342056, "degree": 162, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.4092	-888	{"type": "FEC", "strategy": "C", "seed": 2328681319, "degree": 81, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.4092	-888	{"type": "FEC", "strategy": "C", "seed": 3601974715, "degree": 27, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.4592	-888	{"type": "FEC", "strategy": "C", "seed": 2888030146, "degree": 77, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.4592	-888	{"type": "FEC", "strategy": "C", "seed": 4207608280, "degree": 164, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.5092	-888	{"type": "FEC", "strategy": "C", "seed": 657677023, "degree": 169, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.5092	-888	{"type": "FEC", "strategy": "C", "seed": 3444710000, "degree": 55, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.5092	-888	{"type": "FEC", "strategy": "C", "seed": 3875389069, "degree": 56, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.5592	-888	{"type": "FEC", "strategy": "C", "seed": 963711674, "degree": 12, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.5592	-888	{"type": "FEC", "strategy": "C", "seed": 2750940005, "degree": 18, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.6092	-888	{"type": "FEC", "strategy": "C", "seed": 2935286783, "degree": 62, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.6092	-888	{"type": "FEC", "strategy": "C", "seed": 3625463388, "degree": 71, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.6092	-888	{"type": "FEC", "strategy": "C", "seed": 1467099427, "degree": 160, "min_id": 1, "max_id": 172, "buffer_size": 172}
+20.6592	-1
+20.6592	-1
+20.7092	-888	{"type": "FEC", "strategy": "C", "seed": 2357299956, "degree": 64, "min_id": 1, "max_id": 174, "buffer_size": 174}
+20.7092	-888	{"type": "FEC", "strategy": "C", "seed": 1237283595, "degree": 113, "min_id": 1, "max_id": 174, "buffer_size": 174}
+20.7092	-888	{"type": "FEC", "strategy": "C", "seed": 1452497080, "degree": 1, "min_id": 1, "max_id": 174, "buffer_size": 174}
+20.7592	-888	{"type": "FEC", "strategy": "C", "seed": 163958283, "degree": 144, "min_id": 1, "max_id": 174, "buffer_size": 174}
+20.7592	-888	{"type": "FEC", "strategy": "C", "seed": 116797153, "degree": 67, "min_id": 1, "max_id": 174, "buffer_size": 174}
+20.8092	-888	{"type": "FEC", "strategy": "C", "seed": 3791743992, "degree": 11, "min_id": 1, "max_id": 174, "buffer_size": 174}
+20.8092	-888	{"type": "FEC", "strategy": "C", "seed": 2551627745, "degree": 11, "min_id": 1, "max_id": 174, "buffer_size": 174}
+20.8592	-888	{"type": "FEC", "strategy": "C", "seed": 959637343, "degree": 168, "min_id": 1, "max_id": 174, "buffer_size": 174}
+20.8592	-888	{"type": "FEC", "strategy": "C", "seed": 3207081706, "degree": 15, "min_id": 1, "max_id": 174, "buffer_size": 174}
+20.9092	-888	{"type": "FEC", "strategy": "C", "seed": 16260376, "degree": 118, "min_id": 1, "max_id": 174, "buffer_size": 174}
+20.9092	-888	{"type": "FEC", "strategy": "C", "seed": 4030172541, "degree": 68, "min_id": 1, "max_id": 174, "buffer_size": 174}
+20.9092	-888	{"type": "FEC", "strategy": "C", "seed": 2205394969, "degree": 4, "min_id": 1, "max_id": 174, "buffer_size": 174}
+20.9092	1
+20.9092	1
+20.9592	-1
+20.9592	-1
+21.0092	-1
+21.0092	-1
+21.0092	-1
+21.0592	1
+21.0592	-1
+21.0592	-1
+21.1092	-1
+21.1092	1
+21.1092	1
+21.1092	1
+21.1092	-888	{"type": "FEC", "strategy": "C", "seed": 3258259673, "degree": 39, "min_id": 1, "max_id": 182, "buffer_size": 182}
+21.1092	-888	{"type": "FEC", "strategy": "C", "seed": 2091303529, "degree": 2, "min_id": 1, "max_id": 182, "buffer_size": 182}
+21.1592	-888	{"type": "FEC", "strategy": "C", "seed": 2589923809, "degree": 116, "min_id": 1, "max_id": 182, "buffer_size": 182}
+21.2092	-888	{"type": "FEC", "strategy": "C", "seed": 4278493668, "degree": 38, "min_id": 1, "max_id": 182, "buffer_size": 182}
+21.2092	-888	{"type": "FEC", "strategy": "C", "seed": 3188720738, "degree": 152, "min_id": 1, "max_id": 182, "buffer_size": 182}
+21.2592	-888	{"type": "FEC", "strategy": "C", "seed": 193132249, "degree": 126, "min_id": 1, "max_id": 182, "buffer_size": 182}
+21.2592	-888	{"type": "FEC", "strategy": "C", "seed": 1591546065, "degree": 52, "min_id": 1, "max_id": 182, "buffer_size": 182}
+21.3092	-1
+21.3092	-888	{"type": "FEC", "strategy": "C", "seed": 3519846732, "degree": 126, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.3092	-888	{"type": "FEC", "strategy": "C", "seed": 1809667439, "degree": 124, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.3592	-888	{"type": "FEC", "strategy": "C", "seed": 2784702073, "degree": 15, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.3592	-888	{"type": "FEC", "strategy": "C", "seed": 137608540, "degree": 27, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.4092	-888	{"type": "FEC", "strategy": "C", "seed": 3135285501, "degree": 62, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.4092	-888	{"type": "FEC", "strategy": "C", "seed": 288915383, "degree": 17, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.4092	-888	{"type": "FEC", "strategy": "C", "seed": 2170458050, "degree": 61, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.4592	-888	{"type": "FEC", "strategy": "C", "seed": 1603770089, "degree": 153, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.4592	-888	{"type": "FEC", "strategy": "C", "seed": 1579665297, "degree": 139, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.5092	-888	{"type": "FEC", "strategy": "C", "seed": 2866665812, "degree": 127, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.5092	-888	{"type": "FEC", "strategy": "C", "seed": 3295193882, "degree": 32, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.5092	-888	{"type": "FEC", "strategy": "C", "seed": 1562158135, "degree": 168, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.5592	-888	{"type": "FEC", "strategy": "C", "seed": 2175145238, "degree": 158, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.5592	-888	{"type": "FEC", "strategy": "C", "seed": 2220832736, "degree": 156, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.6092	-888	{"type": "FEC", "strategy": "C", "seed": 3472824150, "degree": 169, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.6092	-888	{"type": "FEC", "strategy": "C", "seed": 1249008974, "degree": 110, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.6092	-888	{"type": "FEC", "strategy": "C", "seed": 2114582589, "degree": 173, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.6092	1
+21.6092	1
+21.6092	1
+21.6092	1
+21.6592	-888	{"type": "FEC", "strategy": "C", "seed": 3707595060, "degree": 119, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.6592	-888	{"type": "FEC", "strategy": "C", "seed": 3597778165, "degree": 150, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.7092	-888	{"type": "FEC", "strategy": "C", "seed": 1439717615, "degree": 138, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.7092	-888	{"type": "FEC", "strategy": "C", "seed": 1869727958, "degree": 17, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.7092	-888	{"type": "FEC", "strategy": "C", "seed": 2240798441, "degree": 70, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.7592	-888	{"type": "FEC", "strategy": "C", "seed": 826431943, "degree": 95, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.7592	-888	{"type": "FEC", "strategy": "C", "seed": 3576451240, "degree": 99, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.8092	-888	{"type": "FEC", "strategy": "C", "seed": 631031339, "degree": 78, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.8092	-888	{"type": "FEC", "strategy": "C", "seed": 1540570540, "degree": 70, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.8092	-888	{"type": "FEC", "strategy": "C", "seed": 835739753, "degree": 121, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.8592	-888	{"type": "FEC", "strategy": "C", "seed": 390041316, "degree": 159, "min_id": 1, "max_id": 183, "buffer_size": 183}
+21.8592	-1
+21.9092	-1
+21.9092	-1
+21.9092	-1
+21.9592	-1
+21.9592	-1
+22.0092	-1
+22.0092	-1
+22.0092	-888	{"type": "FEC", "strategy": "C", "seed": 1476663372, "degree": 30, "min_id": 1, "max_id": 191, "buffer_size": 191}
+22.0092	1
+22.0592	-888	{"type": "FEC", "strategy": "C", "seed": 3593460771, "degree": 80, "min_id": 1, "max_id": 191, "buffer_size": 191}
+22.0592	-888	{"type": "FEC", "strategy": "C", "seed": 2058874557, "degree": 179, "min_id": 1, "max_id": 191, "buffer_size": 191}
+22.1092	-888	{"type": "FEC", "strategy": "C", "seed": 1804080340, "degree": 151, "min_id": 1, "max_id": 191, "buffer_size": 191}
+22.1092	-888	{"type": "FEC", "strategy": "C", "seed": 3400606972, "degree": 150, "min_id": 1, "max_id": 191, "buffer_size": 191}
+22.1092	-888	{"type": "FEC", "strategy": "C", "seed": 1941576872, "degree": 188, "min_id": 1, "max_id": 191, "buffer_size": 191}
+22.1592	-888	{"type": "FEC", "strategy": "C", "seed": 2311452975, "degree": 191, "min_id": 1, "max_id": 191, "buffer_size": 191}
+22.2092	-888	{"type": "FEC", "strategy": "C", "seed": 881682714, "degree": 22, "min_id": 1, "max_id": 191, "buffer_size": 191}
+22.2092	-888	{"type": "FEC", "strategy": "C", "seed": 4165100396, "degree": 101, "min_id": 1, "max_id": 191, "buffer_size": 191}
+22.2092	-888	{"type": "FEC", "strategy": "C", "seed": 3924506250, "degree": 16, "min_id": 1, "max_id": 191, "buffer_size": 191}
+22.2592	-888	{"type": "FEC", "strategy": "C", "seed": 1026534511, "degree": 51, "min_id": 1, "max_id": 191, "buffer_size": 191}
+22.2592	-888	{"type": "FEC", "strategy": "C", "seed": 897563419, "degree": 4, "min_id": 1, "max_id": 191, "buffer_size": 191}
+22.3092	-888	{"type": "FEC", "strategy": "C", "seed": 2737418337, "degree": 59, "min_id": 1, "max_id": 191, "buffer_size": 191}
+22.3092	-888	{"type": "FEC", "strategy": "C", "seed": 578839496, "degree": 168, "min_id": 1, "max_id": 191, "buffer_size": 191}
+22.3092	-888	{"type": "FEC", "strategy": "C", "seed": 3005164438, "degree": 119, "min_id": 1, "max_id": 191, "buffer_size": 191}
+22.3592	-888	{"type": "FEC", "strategy": "C", "seed": 2087046831, "degree": 15, "min_id": 1, "max_id": 191, "buffer_size": 191}
+22.3592	-888	{"type": "FEC", "strategy": "C", "seed": 396961553, "degree": 85, "min_id": 1, "max_id": 191, "buffer_size": 191}
+22.4092	-888	{"type": "FEC", "strategy": "C", "seed": 835594901, "degree": 80, "min_id": 1, "max_id": 191, "buffer_size": 191}
+22.4092	-888	{"type": "FEC", "strategy": "C", "seed": 3409002029, "degree": 117, "min_id": 1, "max_id": 191, "buffer_size": 191}
+22.4092	-888	{"type": "FEC", "strategy": "C", "seed": 2790015349, "degree": 20, "min_id": 1, "max_id": 191, "buffer_size": 191}
+22.4592	-888	{"type": "FEC", "strategy": "C", "seed": 3455720163, "degree": 38, "min_id": 1, "max_id": 191, "buffer_size": 191}
+22.4592	-888	{"type": "FEC", "strategy": "C", "seed": 386349352, "degree": 11, "min_id": 1, "max_id": 191, "buffer_size": 191}
+22.5092	-1
+22.5092	-1
+22.5092	-888	{"type": "FEC", "strategy": "C", "seed": 1485702738, "degree": 1, "min_id": 1, "max_id": 193, "buffer_size": 193}
+22.5592	-888	{"type": "FEC", "strategy": "C", "seed": 35143851, "degree": 186, "min_id": 1, "max_id": 193, "buffer_size": 193}
+22.5592	-888	{"type": "FEC", "strategy": "C", "seed": 2317789393, "degree": 169, "min_id": 1, "max_id": 193, "buffer_size": 193}
+22.6092	-888	{"type": "FEC", "strategy": "C", "seed": 3406641689, "degree": 161, "min_id": 1, "max_id": 193, "buffer_size": 193}
+22.6092	-888	{"type": "FEC", "strategy": "C", "seed": 53522431, "degree": 18, "min_id": 1, "max_id": 193, "buffer_size": 193}
+22.6092	-888	{"type": "FEC", "strategy": "C", "seed": 2148266500, "degree": 67, "min_id": 1, "max_id": 193, "buffer_size": 193}
+22.6592	-888	{"type": "FEC", "strategy": "C", "seed": 4290098319, "degree": 30, "min_id": 1, "max_id": 193, "buffer_size": 193}
+22.6592	-888	{"type": "FEC", "strategy": "C", "seed": 3367402593, "degree": 139, "min_id": 1, "max_id": 193, "buffer_size": 193}
+22.7092	-888	{"type": "FEC", "strategy": "C", "seed": 4203262035, "degree": 107, "min_id": 1, "max_id": 193, "buffer_size": 193}
+22.7092	-888	{"type": "FEC", "strategy": "C", "seed": 3376217673, "degree": 144, "min_id": 1, "max_id": 193, "buffer_size": 193}
+22.7092	-888	{"type": "FEC", "strategy": "C", "seed": 3289410964, "degree": 192, "min_id": 1, "max_id": 193, "buffer_size": 193}
+22.7592	-888	{"type": "FEC", "strategy": "C", "seed": 1198664293, "degree": 165, "min_id": 1, "max_id": 193, "buffer_size": 193}
+22.7592	-888	{"type": "FEC", "strategy": "C", "seed": 2519876122, "degree": 120, "min_id": 1, "max_id": 193, "buffer_size": 193}
+22.8092	-888	{"type": "FEC", "strategy": "C", "seed": 537277248, "degree": 5, "min_id": 1, "max_id": 193, "buffer_size": 193}
+22.8092	-888	{"type": "FEC", "strategy": "C", "seed": 1194755067, "degree": 44, "min_id": 1, "max_id": 193, "buffer_size": 193}
+22.8092	-888	{"type": "FEC", "strategy": "C", "seed": 2114081051, "degree": 163, "min_id": 1, "max_id": 193, "buffer_size": 193}
+22.8592	-888	{"type": "FEC", "strategy": "C", "seed": 3563892485, "degree": 33, "min_id": 1, "max_id": 193, "buffer_size": 193}
+22.8592	-888	{"type": "FEC", "strategy": "C", "seed": 3312104214, "degree": 184, "min_id": 1, "max_id": 193, "buffer_size": 193}
+22.9092	-1
+22.9092	1
+22.9092	1
+22.9092	1
+22.9092	-888	{"type": "FEC", "strategy": "C", "seed": 2322591008, "degree": 99, "min_id": 1, "max_id": 194, "buffer_size": 194}
+22.9092	-888	{"type": "FEC", "strategy": "C", "seed": 3447201886, "degree": 169, "min_id": 1, "max_id": 194, "buffer_size": 194}
+22.9592	-1
+22.9592	-1
+23.0092	-1
+23.0092	-1
+23.0092	-1
+23.0592	-1
+23.0592	-1
+23.1092	-888	{"type": "FEC", "strategy": "C", "seed": 2415772117, "degree": 9, "min_id": 1, "max_id": 201, "buffer_size": 201}
+23.1092	-888	{"type": "FEC", "strategy": "C", "seed": 2939948436, "degree": 44, "min_id": 1, "max_id": 201, "buffer_size": 201}
+23.1092	-888	{"type": "FEC", "strategy": "C", "seed": 2824319701, "degree": 167, "min_id": 1, "max_id": 201, "buffer_size": 201}
+23.1592	-888	{"type": "FEC", "strategy": "C", "seed": 758943710, "degree": 156, "min_id": 1, "max_id": 201, "buffer_size": 201}
+23.1592	-888	{"type": "FEC", "strategy": "C", "seed": 4091548817, "degree": 141, "min_id": 1, "max_id": 201, "buffer_size": 201}
+23.2092	-888	{"type": "FEC", "strategy": "C", "seed": 2412882068, "degree": 161, "min_id": 1, "max_id": 201, "buffer_size": 201}
+23.2092	-888	{"type": "FEC", "strategy": "C", "seed": 1593865881, "degree": 9, "min_id": 1, "max_id": 201, "buffer_size": 201}
+23.2092	-888	{"type": "FEC", "strategy": "C", "seed": 572496456, "degree": 16, "min_id": 1, "max_id": 201, "buffer_size": 201}
+23.2592	-888	{"type": "FEC", "strategy": "C", "seed": 2370068696, "degree": 21, "min_id": 1, "max_id": 201, "buffer_size": 201}
+23.2592	-1
+23.3092	-1
+23.3092	-1
+23.3092	-1
+23.3592	-1
+23.3592	-1
+23.4092	-1
+23.4092	-888	{"type": "FEC", "strategy": "C", "seed": 2068464222, "degree": 20, "min_id": 1, "max_id": 208, "buffer_size": 208}
+23.4092	-888	{"type": "FEC", "strategy": "C", "seed": 3748365366, "degree": 161, "min_id": 1, "max_id": 208, "buffer_size": 208}
+23.4092	1
+23.4592	-888	{"type": "FEC", "strategy": "C", "seed": 2218053251, "degree": 8, "min_id": 1, "max_id": 208, "buffer_size": 208}
+23.4592	-888	{"type": "FEC", "strategy": "C", "seed": 724702542, "degree": 192, "min_id": 1, "max_id": 208, "buffer_size": 208}
+23.5092	-888	{"type": "FEC", "strategy": "C", "seed": 1617763005, "degree": 71, "min_id": 1, "max_id": 208, "buffer_size": 208}
+23.5092	-888	{"type": "FEC", "strategy": "C", "seed": 1511209994, "degree": 161, "min_id": 1, "max_id": 208, "buffer_size": 208}
+23.5092	-1
+23.5592	-1
+23.5592	1
+23.5592	-888	{"type": "FEC", "strategy": "C", "seed": 3812998546, "degree": 210, "min_id": 1, "max_id": 210, "buffer_size": 210}
+23.6092	-1
+23.6092	-1
+23.6092	-1
+23.6592	-1
+23.6592	-1
+23.7092	-1
+23.7092	-1
+23.7092	-888	{"type": "FEC", "strategy": "C", "seed": 1355292309, "degree": 120, "min_id": 1, "max_id": 217, "buffer_size": 217}
+23.7592	-1
+23.7592	-1
+23.8092	-1
+23.8092	-1
+23.8092	-888	{"type": "FEC", "strategy": "C", "seed": 681338580, "degree": 122, "min_id": 1, "max_id": 221, "buffer_size": 221}
+23.8592	-888	{"type": "FEC", "strategy": "C", "seed": 1728120295, "degree": 82, "min_id": 1, "max_id": 221, "buffer_size": 221}
+23.8592	-888	{"type": "FEC", "strategy": "C", "seed": 1059044075, "degree": 132, "min_id": 1, "max_id": 221, "buffer_size": 221}
+23.9092	-888	{"type": "FEC", "strategy": "C", "seed": 635831787, "degree": 136, "min_id": 1, "max_id": 221, "buffer_size": 221}
+23.9092	-888	{"type": "FEC", "strategy": "C", "seed": 2430753604, "degree": 165, "min_id": 1, "max_id": 221, "buffer_size": 221}
+23.9592	-1
+23.9592	-1
+24.0092	-1
+24.0092	-1
+24.0592	-1
+24.0592	-1
+24.0592	-1
+24.1092	-888	{"type": "FEC", "strategy": "C", "seed": 1835211264, "degree": 177, "min_id": 1, "max_id": 228, "buffer_size": 228}
+24.1092	-888	{"type": "FEC", "strategy": "C", "seed": 687242733, "degree": 120, "min_id": 1, "max_id": 228, "buffer_size": 228}
+24.1592	-888	{"type": "FEC", "strategy": "C", "seed": 2353591119, "degree": 27, "min_id": 1, "max_id": 228, "buffer_size": 228}
+24.1592	-888	{"type": "FEC", "strategy": "C", "seed": 3165308686, "degree": 205, "min_id": 1, "max_id": 228, "buffer_size": 228}
+24.2092	-888	{"type": "FEC", "strategy": "C", "seed": 1653604844, "degree": 208, "min_id": 1, "max_id": 228, "buffer_size": 228}
+24.2092	-888	{"type": "FEC", "strategy": "C", "seed": 3959862078, "degree": 47, "min_id": 1, "max_id": 228, "buffer_size": 228}
+24.2592	-888	{"type": "FEC", "strategy": "C", "seed": 4021037465, "degree": 119, "min_id": 1, "max_id": 228, "buffer_size": 228}
+24.2592	-888	{"type": "FEC", "strategy": "C", "seed": 114121284, "degree": 48, "min_id": 1, "max_id": 228, "buffer_size": 228}
+24.2592	-1
+24.3092	-1
+24.3092	-1
+24.3592	-1
+24.3592	-1
+24.3592	-1
+24.4092	-1
+24.4092	-1
+24.4592	-1
+24.4592	-1
+24.5092	-888	{"type": "FEC", "strategy": "C", "seed": 2024752393, "degree": 69, "min_id": 1, "max_id": 238, "buffer_size": 238}
+24.5092	-1
+24.5592	-1
+24.5592	-1
+24.5592	-1
+24.6092	-1
+24.6092	-1
+24.6592	-1
+24.6592	-1
+24.7092	-1
+24.7092	-888	{"type": "FEC", "strategy": "C", "seed": 2763824328, "degree": 76, "min_id": 1, "max_id": 248, "buffer_size": 248}
+24.7592	-888	{"type": "FEC", "strategy": "C", "seed": 1133655688, "degree": 186, "min_id": 1, "max_id": 248, "buffer_size": 248}
+24.7592	-888	{"type": "FEC", "strategy": "C", "seed": 1290791922, "degree": 59, "min_id": 1, "max_id": 248, "buffer_size": 248}
+24.8092	-1
+24.8092	-888	{"type": "FEC", "strategy": "C", "seed": 2552729415, "degree": 211, "min_id": 1, "max_id": 248, "buffer_size": 248}
+24.8092	-888	{"type": "FEC", "strategy": "C", "seed": 1009004774, "degree": 34, "min_id": 1, "max_id": 248, "buffer_size": 248}
+24.8592	-888	{"type": "FEC", "strategy": "C", "seed": 3236305694, "degree": 26, "min_id": 1, "max_id": 248, "buffer_size": 248}
+24.8592	-888	{"type": "FEC", "strategy": "C", "seed": 3385742863, "degree": 158, "min_id": 1, "max_id": 248, "buffer_size": 248}
+24.9092	-888	{"type": "FEC", "strategy": "C", "seed": 2173778263, "degree": 95, "min_id": 1, "max_id": 248, "buffer_size": 248}
+24.9092	-888	{"type": "FEC", "strategy": "C", "seed": 3230784528, "degree": 142, "min_id": 1, "max_id": 248, "buffer_size": 248}
+24.9092	-1
+24.9592	-1
+24.9592	-1
+25.0092	-1
+25.0092	-1
+25.0092	1
+25.0092	-888	{"type": "FEC", "strategy": "C", "seed": 4127727020, "degree": 81, "min_id": 1, "max_id": 253, "buffer_size": 253}
+25.0592	-888	{"type": "FEC", "strategy": "C", "seed": 3785758370, "degree": 116, "min_id": 1, "max_id": 253, "buffer_size": 253}
+25.0592	-888	{"type": "FEC", "strategy": "C", "seed": 2954697749, "degree": 220, "min_id": 1, "max_id": 253, "buffer_size": 253}
+25.1092	-888	{"type": "FEC", "strategy": "C", "seed": 2273826286, "degree": 82, "min_id": 1, "max_id": 253, "buffer_size": 253}
+25.1092	-1
+25.1092	-1
+25.1592	-1
+25.1592	-1
+25.2092	-1
+25.2092	-1
+25.2092	-888	{"type": "FEC", "strategy": "C", "seed": 2627431440, "degree": 125, "min_id": 1, "max_id": 259, "buffer_size": 259}
+25.2592	-888	{"type": "FEC", "strategy": "C", "seed": 2151209131, "degree": 130, "min_id": 1, "max_id": 259, "buffer_size": 259}
+25.2592	-888	{"type": "FEC", "strategy": "C", "seed": 2645768928, "degree": 160, "min_id": 1, "max_id": 259, "buffer_size": 259}
+25.3092	-888	{"type": "FEC", "strategy": "C", "seed": 3212928477, "degree": 101, "min_id": 1, "max_id": 259, "buffer_size": 259}
+25.3092	-888	{"type": "FEC", "strategy": "C", "seed": 3234803102, "degree": 114, "min_id": 1, "max_id": 259, "buffer_size": 259}
+25.3092	-888	{"type": "FEC", "strategy": "C", "seed": 29916143, "degree": 185, "min_id": 1, "max_id": 259, "buffer_size": 259}
+25.3592	-888	{"type": "FEC", "strategy": "C", "seed": 699951965, "degree": 8, "min_id": 1, "max_id": 259, "buffer_size": 259}
+25.3592	-888	{"type": "FEC", "strategy": "C", "seed": 1957231145, "degree": 115, "min_id": 1, "max_id": 259, "buffer_size": 259}
+25.4092	-1
+25.4092	-1
+25.4092	1
+25.4592	-1
+25.4592	-1
+25.5092	-1
+25.5092	-1
+25.5092	1
+25.5592	-1
+25.5592	-888	{"type": "FEC", "strategy": "C", "seed": 1539582911, "degree": 61, "min_id": 1, "max_id": 266, "buffer_size": 266}
+25.5592	1
+25.5592	-888	{"type": "FEC", "strategy": "C", "seed": 2923129555, "degree": 39, "min_id": 1, "max_id": 266, "buffer_size": 266}
+25.6092	-1
+25.6092	-1
+25.6592	-1
+25.6592	-1
+25.7092	-1
+25.7092	-1
+25.7592	-1
+25.7592	-1
+25.8092	-1
+25.8092	-1
+25.8092	-1
+25.8592	-1
+25.8592	-888	{"type": "FEC", "strategy": "C", "seed": 638588349, "degree": 212, "min_id": 1, "max_id": 278, "buffer_size": 278}
+25.8592	1
+25.9092	-888	{"type": "FEC", "strategy": "C", "seed": 344119729, "degree": 230, "min_id": 1, "max_id": 278, "buffer_size": 278}
+25.9092	-1
+25.9092	-1
+25.9592	-1
+25.9592	-1
+26.0092	-1
+26.0092	-1
+26.0092	-888	{"type": "FEC", "strategy": "C", "seed": 511150273, "degree": 283, "min_id": 1, "max_id": 284, "buffer_size": 284}
+26.0592	-888	{"type": "FEC", "strategy": "C", "seed": 2367200413, "degree": 131, "min_id": 1, "max_id": 284, "buffer_size": 284}
+26.0592	-1
+26.1092	-1
+26.1092	-1
+26.1092	-1
+26.1592	-1
+26.2092	-888	{"type": "FEC", "strategy": "C", "seed": 1898947246, "degree": 145, "min_id": 1, "max_id": 290, "buffer_size": 290}
+26.2092	-1
+26.2092	-888	{"type": "FEC", "strategy": "C", "seed": 901914034, "degree": 52, "min_id": 1, "max_id": 290, "buffer_size": 290}
+26.2092	-888	{"type": "FEC", "strategy": "C", "seed": 3030099264, "degree": 134, "min_id": 1, "max_id": 290, "buffer_size": 290}
+26.2592	-888	{"type": "FEC", "strategy": "C", "seed": 3906262460, "degree": 27, "min_id": 1, "max_id": 290, "buffer_size": 290}
+26.3092	-888	{"type": "FEC", "strategy": "C", "seed": 1366108901, "degree": 175, "min_id": 1, "max_id": 290, "buffer_size": 290}
+26.3092	-1
+26.3092	-1
+26.3092	-1
+26.3592	-1
+26.4092	-1
+26.4092	-888	{"type": "FEC", "strategy": "C", "seed": 3848378914, "degree": 2, "min_id": 1, "max_id": 295, "buffer_size": 295}
+26.4092	-1
+26.4092	-1
+26.5092	-1
+26.5092	-1
+26.5092	-1
+26.5092	-1
+26.6092	-888	{"type": "FEC", "strategy": "C", "seed": 2072122048, "degree": 271, "min_id": 1, "max_id": 302, "buffer_size": 302}
+26.6092	-1
+26.6092	-888	{"type": "FEC", "strategy": "C", "seed": 1071215513, "degree": 61, "min_id": 1, "max_id": 302, "buffer_size": 302}
+26.6092	-1
+26.6092	-888	{"type": "FEC", "strategy": "C", "seed": 2003926085, "degree": 154, "min_id": 1, "max_id": 302, "buffer_size": 302}
+26.6092	-1
+26.7092	-1
+26.7092	-1
+26.7092	-1
+26.7092	-1
+26.7092	-1
+26.7592	1
+26.8092	-1
+26.8092	-1
+26.8092	-1
+26.8092	-1
+26.8092	-888	{"type": "FEC", "strategy": "C", "seed": 450029372, "degree": 264, "min_id": 1, "max_id": 312, "buffer_size": 312}
+26.9092	-888	{"type": "FEC", "strategy": "C", "seed": 3274347347, "degree": 267, "min_id": 1, "max_id": 312, "buffer_size": 312}
+26.9092	1
+26.9092	-888	{"type": "FEC", "strategy": "C", "seed": 2842205826, "degree": 135, "min_id": 1, "max_id": 312, "buffer_size": 312}
+26.9092	-888	{"type": "FEC", "strategy": "C", "seed": 2629748226, "degree": 212, "min_id": 1, "max_id": 312, "buffer_size": 312}
+26.9092	-888	{"type": "FEC", "strategy": "C", "seed": 626090367, "degree": 197, "min_id": 1, "max_id": 312, "buffer_size": 312}
+26.9092	-888	{"type": "FEC", "strategy": "C", "seed": 3131200681, "degree": 80, "min_id": 1, "max_id": 312, "buffer_size": 312}
+27.0092	-1
+27.0092	-1
+27.0092	-1
+27.0092	-1
+27.0092	-1
+27.1092	-888	{"type": "FEC", "strategy": "C", "seed": 2669750763, "degree": 99, "min_id": 1, "max_id": 317, "buffer_size": 317}
+27.1092	-888	{"type": "FEC", "strategy": "C", "seed": 1916730164, "degree": 130, "min_id": 1, "max_id": 317, "buffer_size": 317}
+27.1092	-888	{"type": "FEC", "strategy": "C", "seed": 3406637122, "degree": 41, "min_id": 1, "max_id": 317, "buffer_size": 317}
+27.1092	-888	{"type": "FEC", "strategy": "C", "seed": 3849259526, "degree": 202, "min_id": 1, "max_id": 317, "buffer_size": 317}
+27.1092	-1
+27.2092	-1
+27.2092	-1
+27.2092	-1
+27.2092	-1
+27.2092	-1
+27.3092	-888	{"type": "FEC", "strategy": "C", "seed": 3954427207, "degree": 185, "min_id": 1, "max_id": 323, "buffer_size": 323}
+27.3092	-888	{"type": "FEC", "strategy": "C", "seed": 2365703285, "degree": 323, "min_id": 1, "max_id": 323, "buffer_size": 323}
+27.3092	-888	{"type": "FEC", "strategy": "C", "seed": 2693961683, "degree": 178, "min_id": 1, "max_id": 323, "buffer_size": 323}
+27.3092	-888	{"type": "FEC", "strategy": "C", "seed": 2447237147, "degree": 114, "min_id": 1, "max_id": 323, "buffer_size": 323}
+27.3092	-888	{"type": "FEC", "strategy": "C", "seed": 2247404979, "degree": 115, "min_id": 1, "max_id": 323, "buffer_size": 323}
+27.4092	-1
+27.4092	-1
+27.4092	-1
+27.4092	-1
+27.4092	-1
+27.5092	-888	{"type": "FEC", "strategy": "C", "seed": 2704287244, "degree": 158, "min_id": 1, "max_id": 328, "buffer_size": 328}
+27.5092	1
+27.5092	1
+27.5092	1
+27.5092	-1
+27.5092	-1
+27.5092	-1
+27.5092	-1
+27.6092	-1
+27.6092	-1
+27.6092	-888	{"type": "FEC", "strategy": "C", "seed": 2700936813, "degree": 263, "min_id": 1, "max_id": 335, "buffer_size": 335}
+27.6092	-1
+27.6092	-888	{"type": "FEC", "strategy": "C", "seed": 2900832278, "degree": 296, "min_id": 1, "max_id": 335, "buffer_size": 335}
+27.7092	-888	{"type": "FEC", "strategy": "C", "seed": 808259707, "degree": 115, "min_id": 1, "max_id": 335, "buffer_size": 335}
+27.7092	-888	{"type": "FEC", "strategy": "C", "seed": 2127345094, "degree": 248, "min_id": 1, "max_id": 335, "buffer_size": 335}
+27.7092	-1
+27.7092	-1
+27.8092	-1
+27.8092	-1
+27.8092	-1
+27.8092	-1
+27.8592	-1
+27.9092	-1
+27.9092	-1
+27.9092	-1
+27.9092	-1
+27.9592	-1
+28.0092	-1
+28.0092	-1
+28.0092	-1
+28.0092	-1
+28.0592	-1
+28.1092	-1
+28.1092	1
+28.1092	-1
+28.1092	-1
+28.1092	-1
+28.1592	-888	{"type": "FEC", "strategy": "C", "seed": 309057050, "degree": 283, "min_id": 1, "max_id": 356, "buffer_size": 356}
+28.1592	1
+28.2092	-888	{"type": "FEC", "strategy": "C", "seed": 2630571735, "degree": 291, "min_id": 1, "max_id": 356, "buffer_size": 356}
+28.2092	-888	{"type": "FEC", "strategy": "C", "seed": 493052500, "degree": 64, "min_id": 1, "max_id": 356, "buffer_size": 356}
+28.2092	-888	{"type": "FEC", "strategy": "C", "seed": 1692187511, "degree": 19, "min_id": 1, "max_id": 356, "buffer_size": 356}
+28.2092	-888	{"type": "FEC", "strategy": "C", "seed": 957729618, "degree": 334, "min_id": 1, "max_id": 356, "buffer_size": 356}
+28.2592	-888	{"type": "FEC", "strategy": "C", "seed": 1045125796, "degree": 92, "min_id": 1, "max_id": 356, "buffer_size": 356}
+28.3092	-888	{"type": "FEC", "strategy": "C", "seed": 1363763050, "degree": 148, "min_id": 1, "max_id": 356, "buffer_size": 356}
+28.3092	1
+28.3092	-888	{"type": "FEC", "strategy": "C", "seed": 2779274440, "degree": 328, "min_id": 1, "max_id": 356, "buffer_size": 356}
+28.3092	-888	{"type": "FEC", "strategy": "C", "seed": 2668558646, "degree": 290, "min_id": 1, "max_id": 356, "buffer_size": 356}
+28.3592	-1
+28.4092	-1
+28.4092	-1
+28.4092	-1
+28.4592	-1
+28.4592	1
+28.5092	-1
+28.5092	-888	{"type": "FEC", "strategy": "C", "seed": 206673363, "degree": 97, "min_id": 1, "max_id": 363, "buffer_size": 363}
+28.5092	-888	{"type": "FEC", "strategy": "C", "seed": 505004734, "degree": 48, "min_id": 1, "max_id": 363, "buffer_size": 363}
+28.5592	-1
+28.5592	-888	{"type": "FEC", "strategy": "C", "seed": 3771808537, "degree": 329, "min_id": 1, "max_id": 363, "buffer_size": 363}
+28.6092	-888	{"type": "FEC", "strategy": "C", "seed": 3072950312, "degree": 55, "min_id": 1, "max_id": 363, "buffer_size": 363}
+28.6092	-888	{"type": "FEC", "strategy": "C", "seed": 3414505635, "degree": 57, "min_id": 1, "max_id": 363, "buffer_size": 363}
+28.6592	-888	{"type": "FEC", "strategy": "C", "seed": 1925772858, "degree": 18, "min_id": 1, "max_id": 363, "buffer_size": 363}
+28.6592	-1
+28.7092	-1
+28.7092	-1
+28.7592	-888	{"type": "FEC", "strategy": "C", "seed": 2920589693, "degree": 85, "min_id": 1, "max_id": 366, "buffer_size": 366}
+28.7592	-888	{"type": "FEC", "strategy": "C", "seed": 2220086816, "degree": 353, "min_id": 1, "max_id": 366, "buffer_size": 366}
+28.8092	-888	{"type": "FEC", "strategy": "C", "seed": 1708548394, "degree": 176, "min_id": 1, "max_id": 366, "buffer_size": 366}
+28.8092	-1
+28.8092	-1
+28.8592	-1
+28.8592	-1
+28.8592	1
+28.9092	-888	{"type": "FEC", "strategy": "C", "seed": 2895490643, "degree": 91, "min_id": 1, "max_id": 370, "buffer_size": 370}
+28.9092	-888	{"type": "FEC", "strategy": "C", "seed": 3085562518, "degree": 136, "min_id": 1, "max_id": 370, "buffer_size": 370}
+28.9092	-1
+28.9592	-1
+28.9592	-1
+29.0092	1
+29.0092	-1
+29.0092	-1
+29.0592	-1
+29.0592	-1
+29.0592	1
+29.0592	1
+29.1092	-1
+29.1092	-1
+29.1592	-1
+29.1592	-1
+29.1592	-1
+29.2092	-1
+29.2092	-1
+29.2592	-1
+29.2592	-1
+29.2592	-1
+29.3092	-1
+29.3592	-1
+29.3592	-1
+29.3592	-1
+29.4092	-1
+29.4592	-1
+29.4592	-1
+29.4592	-1
+29.4592	1
+29.4592	-888	{"type": "FEC", "strategy": "C", "seed": 3948587674, "degree": 357, "min_id": 1, "max_id": 395, "buffer_size": 395}
+29.5092	-888	{"type": "FEC", "strategy": "C", "seed": 2822032213, "degree": 335, "min_id": 1, "max_id": 395, "buffer_size": 395}
+29.5592	-1
+29.5592	-1
+29.5592	-1
+29.5592	-1
+29.6092	-1
+29.6592	-888	{"type": "FEC", "strategy": "C", "seed": 605988538, "degree": 174, "min_id": 1, "max_id": 400, "buffer_size": 400}
+29.6592	-888	{"type": "FEC", "strategy": "C", "seed": 3955187279, "degree": 362, "min_id": 1, "max_id": 400, "buffer_size": 400}
+29.6592	-888	{"type": "FEC", "strategy": "C", "seed": 373313377, "degree": 368, "min_id": 1, "max_id": 400, "buffer_size": 400}
+29.6592	-888	{"type": "FEC", "strategy": "C", "seed": 4260331781, "degree": 84, "min_id": 1, "max_id": 400, "buffer_size": 400}
+29.7092	-888	{"type": "FEC", "strategy": "C", "seed": 525722835, "degree": 290, "min_id": 1, "max_id": 400, "buffer_size": 400}
+29.7592	-888	{"type": "FEC", "strategy": "C", "seed": 3195372002, "degree": 364, "min_id": 1, "max_id": 400, "buffer_size": 400}
+29.7592	-888	{"type": "FEC", "strategy": "C", "seed": 2919888401, "degree": 299, "min_id": 1, "max_id": 400, "buffer_size": 400}
+29.7592	-888	{"type": "FEC", "strategy": "C", "seed": 209747319, "degree": 141, "min_id": 1, "max_id": 400, "buffer_size": 400}
+29.7592	-1
+29.8092	-1
+29.8592	-1
+29.8592	-1
+29.8592	-1
+29.8592	1
+29.8592	-1
+29.9092	-1
+29.9592	-1
+29.9592	-1
+29.9592	-1
+30.0092	-1
+30.0592	-1
+30.0592	-1
+30.0592	-1
+30.0592	-1
+30.1092	-1
+30.1592	-1
+30.1592	-1
+30.1592	-1
+30.1592	-1
+30.2092	-1
+30.2592	-1
+30.2592	-1
+30.2592	-1
+30.2592	-1
+30.3092	-1
+30.3592	-1
+30.3592	-1
+30.3592	-1
+30.3592	-1
+30.4092	-1
+30.4592	-1
+30.4592	-1
+30.4592	-1
+30.4592	-1
+30.5092	-888	{"type": "FEC", "strategy": "C", "seed": 228538093, "degree": 307, "min_id": 1, "max_id": 435, "buffer_size": 435}
+30.5092	1
+30.5592	-888	{"type": "FEC", "strategy": "C", "seed": 2924362254, "degree": 241, "min_id": 1, "max_id": 435, "buffer_size": 435}
+30.5592	-1
+30.5592	-1
+30.5592	-1
+30.6092	-1
+30.6092	1
+30.6592	-888	{"type": "FEC", "strategy": "C", "seed": 3089996422, "degree": 270, "min_id": 1, "max_id": 439, "buffer_size": 439}
+30.6592	-1
+30.6592	-1
+30.7092	-1
+30.7592	-1
+30.7592	-1
+30.7592	-1
+30.7592	-1
+30.8092	-1
+30.8592	-888	{"type": "FEC", "strategy": "C", "seed": 3244459259, "degree": 197, "min_id": 1, "max_id": 447, "buffer_size": 447}
+30.8592	-888	{"type": "FEC", "strategy": "C", "seed": 193938346, "degree": 83, "min_id": 1, "max_id": 447, "buffer_size": 447}
+30.8592	-888	{"type": "FEC", "strategy": "C", "seed": 2034971120, "degree": 172, "min_id": 1, "max_id": 447, "buffer_size": 447}
+30.9092	-888	{"type": "FEC", "strategy": "C", "seed": 3743952075, "degree": 157, "min_id": 1, "max_id": 447, "buffer_size": 447}
+30.9592	-1
+30.9592	-1
+30.9592	-1
+30.9592	-1
+31.0092	-1
+31.0592	-1
+31.0592	-1
+31.0592	-888	{"type": "FEC", "strategy": "C", "seed": 4253741674, "degree": 317, "min_id": 1, "max_id": 454, "buffer_size": 454}
+31.0592	-1
+31.0592	1
+31.1092	-1
+31.1592	-1
+31.1592	-1
+31.1592	-1
+31.1592	-1
+31.2092	-1
+31.2592	-1
+31.2592	-1
+31.2592	1
+31.2592	-1
+31.2592	-1
+31.3092	-1
+31.3592	-1
+31.3592	-1
+31.3592	-1
+31.4092	-1
+31.4592	-1
+31.4592	-1
+31.5092	-1
+31.5092	-1
+31.5592	-1
+31.5592	-1
+31.6092	-1
+31.6092	-1
+31.6092	-888	{"type": "FEC", "strategy": "C", "seed": 983786604, "degree": 28, "min_id": 1, "max_id": 478, "buffer_size": 478}
+31.6592	-888	{"type": "FEC", "strategy": "C", "seed": 2795832765, "degree": 328, "min_id": 1, "max_id": 478, "buffer_size": 478}
+31.6592	-888	{"type": "FEC", "strategy": "C", "seed": 1378058830, "degree": 178, "min_id": 1, "max_id": 478, "buffer_size": 478}
+31.7092	-888	{"type": "FEC", "strategy": "C", "seed": 3833183412, "degree": 444, "min_id": 1, "max_id": 478, "buffer_size": 478}
+31.7092	-1
+31.7092	-1
+31.7592	-1
+31.7592	-1
+31.8092	-1
+31.8092	-1
+31.8092	-888	{"type": "FEC", "strategy": "C", "seed": 4227849229, "degree": 182, "min_id": 1, "max_id": 484, "buffer_size": 484}
+31.8592	-888	{"type": "FEC", "strategy": "C", "seed": 1750656463, "degree": 288, "min_id": 1, "max_id": 484, "buffer_size": 484}
+31.8592	-888	{"type": "FEC", "strategy": "C", "seed": 1121392927, "degree": 51, "min_id": 1, "max_id": 484, "buffer_size": 484}
+31.9092	-888	{"type": "FEC", "strategy": "C", "seed": 3474681920, "degree": 200, "min_id": 1, "max_id": 484, "buffer_size": 484}
+31.9092	-888	{"type": "FEC", "strategy": "C", "seed": 2468695611, "degree": 123, "min_id": 1, "max_id": 484, "buffer_size": 484}
+31.9092	-888	{"type": "FEC", "strategy": "C", "seed": 3698126038, "degree": 331, "min_id": 1, "max_id": 484, "buffer_size": 484}
+31.9592	-1
+31.9592	-1
+32.0092	-1
+32.0092	-1
+32.0592	-888	{"type": "FEC", "strategy": "C", "seed": 309257372, "degree": 127, "min_id": 1, "max_id": 489, "buffer_size": 489}
+32.0592	-1
+32.0592	-888	{"type": "FEC", "strategy": "C", "seed": 2049491754, "degree": 423, "min_id": 1, "max_id": 489, "buffer_size": 489}
+32.1092	-888	{"type": "FEC", "strategy": "C", "seed": 2666894794, "degree": 108, "min_id": 1, "max_id": 489, "buffer_size": 489}
+32.1092	-888	{"type": "FEC", "strategy": "C", "seed": 3291394805, "degree": 383, "min_id": 1, "max_id": 489, "buffer_size": 489}
+32.1592	-888	{"type": "FEC", "strategy": "C", "seed": 97166966, "degree": 113, "min_id": 1, "max_id": 489, "buffer_size": 489}
+32.1592	-888	{"type": "FEC", "strategy": "C", "seed": 3992478378, "degree": 447, "min_id": 1, "max_id": 489, "buffer_size": 489}
+32.2092	-888	{"type": "FEC", "strategy": "C", "seed": 2828324984, "degree": 468, "min_id": 1, "max_id": 489, "buffer_size": 489}
+32.2092	-1
+32.2592	-1
+32.2592	-1
+32.2592	-1
+32.3092	-1
+32.3092	-1
+32.3592	-1
+32.3592	-1
+32.3592	-1
+32.4092	-1
+32.4092	-1
+32.4592	-1
+32.4592	-1
+32.4592	-1
+32.5092	-1
+32.5092	-1
+32.5092	1
+32.5592	-1
+32.5592	-1
+32.6092	-1
+32.6092	-1
+32.6592	-1
+32.6592	-1
+32.7092	-1
+32.7092	-1
+32.7092	-1
+32.7592	-1
+32.7592	-1
+32.8092	-1
+32.8092	-1
+32.8092	-1
+32.8592	-1
+32.8592	-1
+32.9092	-1
+32.9092	-1
+32.9092	1
+32.9092	1
+32.9092	-888	{"type": "FEC", "strategy": "C", "seed": 2819668388, "degree": 339, "min_id": 1, "max_id": 523, "buffer_size": 523}
+32.9592	-888	{"type": "FEC", "strategy": "C", "seed": 3624934484, "degree": 156, "min_id": 1, "max_id": 523, "buffer_size": 523}
+32.9592	1
+32.9592	1
+32.9592	-888	{"type": "FEC", "strategy": "C", "seed": 2733211468, "degree": 374, "min_id": 1, "max_id": 523, "buffer_size": 523}
+33.0092	-888	{"type": "FEC", "strategy": "C", "seed": 2771065395, "degree": 285, "min_id": 1, "max_id": 523, "buffer_size": 523}
+33.0092	-1
+33.0092	-1
+33.0592	-1
+33.0592	-1
+33.1092	-1
+33.1092	-888	{"type": "FEC", "strategy": "C", "seed": 3450489550, "degree": 373, "min_id": 1, "max_id": 528, "buffer_size": 528}
+33.1092	-888	{"type": "FEC", "strategy": "C", "seed": 287155661, "degree": 54, "min_id": 1, "max_id": 528, "buffer_size": 528}
+33.1592	-888	{"type": "FEC", "strategy": "C", "seed": 2355836857, "degree": 306, "min_id": 1, "max_id": 528, "buffer_size": 528}
+33.1592	-888	{"type": "FEC", "strategy": "C", "seed": 3422362224, "degree": 98, "min_id": 1, "max_id": 528, "buffer_size": 528}
+33.2092	-1
+33.2092	-1
+33.2092	-1
+33.2592	-1
+33.2592	-1
+33.3092	-1
+33.3092	-1
+33.3592	-1
+33.3592	-888	{"type": "FEC", "strategy": "C", "seed": 2647614681, "degree": 99, "min_id": 1, "max_id": 537, "buffer_size": 537}
+33.4092	-888	{"type": "FEC", "strategy": "C", "seed": 3667392085, "degree": 517, "min_id": 1, "max_id": 537, "buffer_size": 537}
+33.4092	-1
+33.4092	-888	{"type": "FEC", "strategy": "C", "seed": 3553157806, "degree": 536, "min_id": 1, "max_id": 537, "buffer_size": 537}
+33.4592	-888	{"type": "FEC", "strategy": "C", "seed": 423277842, "degree": 347, "min_id": 1, "max_id": 537, "buffer_size": 537}
+33.4592	-888	{"type": "FEC", "strategy": "C", "seed": 2428634174, "degree": 248, "min_id": 1, "max_id": 537, "buffer_size": 537}
+33.5092	-1
+33.5092	-1
+33.5092	-1
+33.5592	-1
+33.5592	-1
+33.6092	-1
+33.6092	-1
+33.6092	-1
+33.6592	-1
+33.6592	-1
+33.7092	-888	{"type": "FEC", "strategy": "C", "seed": 2414595517, "degree": 104, "min_id": 1, "max_id": 547, "buffer_size": 547}
+33.7092	-1
+33.7092	-1
+33.7592	-1
+33.7592	-1
+33.8092	-1
+33.8092	-1
+33.8592	-1
+33.8592	-1
+33.8592	1
+33.9092	-1
+33.9092	-1
+33.9592	-1
+33.9592	-1
+34.0092	-1
+34.0092	-1
+34.0592	-888	{"type": "FEC", "strategy": "C", "seed": 3359454081, "degree": 261, "min_id": 1, "max_id": 562, "buffer_size": 562}
+34.0592	-888	{"type": "FEC", "strategy": "C", "seed": 881568838, "degree": 207, "min_id": 1, "max_id": 562, "buffer_size": 562}
+34.1092	-1
+34.1092	-1
+34.1092	1
+34.1092	-1
+34.1592	-1
+34.1592	-1
+34.2092	-1
+34.2092	-1
+34.2092	-1
+34.2592	-1
+34.2592	-1
+34.3092	-1
+34.3092	-1
+34.3092	-1
+34.3592	-1
+34.3592	-1
+34.4092	-1
+34.4092	-1
+34.4092	-1
+34.4592	-1
+34.5092	-1
+34.5092	-1
+34.5092	-1
+34.5592	-1
+34.6092	-1
+34.6092	-1
+34.6092	-1
+34.6092	-888	{"type": "FEC", "strategy": "C", "seed": 347569193, "degree": 399, "min_id": 1, "max_id": 587, "buffer_size": 587}
+34.6592	-888	{"type": "FEC", "strategy": "C", "seed": 2341397304, "degree": 383, "min_id": 1, "max_id": 587, "buffer_size": 587}
+34.7092	-888	{"type": "FEC", "strategy": "C", "seed": 2073492312, "degree": 570, "min_id": 1, "max_id": 587, "buffer_size": 587}
+34.7092	-888	{"type": "FEC", "strategy": "C", "seed": 1935940927, "degree": 229, "min_id": 1, "max_id": 587, "buffer_size": 587}
+34.7092	-888	{"type": "FEC", "strategy": "C", "seed": 2432261519, "degree": 103, "min_id": 1, "max_id": 587, "buffer_size": 587}
+34.7092	-1
+34.7592	-1
+34.8092	-1
+34.8092	-1
+34.8092	-1
+34.8092	-1
+34.8592	-1
+34.9092	-1
+34.9092	-1
+34.9092	-1
+34.9092	-888	{"type": "FEC", "strategy": "C", "seed": 1121566940, "degree": 405, "min_id": 1, "max_id": 597, "buffer_size": 597}
+34.9592	-1
+35.0092	-1
+35.0092	-1
+35.0092	-1
+35.0092	-1
+35.0592	-1
+35.1092	-1
+35.1092	-1
+35.1092	-1
+35.1092	1
+35.1092	-1
+35.1592	-1
+35.2092	-1
+35.2092	-1
+35.2092	-1
+35.2092	-1
+35.3092	-1
+35.3092	-1
+35.3092	-1
+35.3092	-888	{"type": "FEC", "strategy": "C", "seed": 2413304528, "degree": 474, "min_id": 1, "max_id": 616, "buffer_size": 616}
+35.3092	-1
+35.4092	-1
+35.4092	-888	{"type": "FEC", "strategy": "C", "seed": 3758782405, "degree": 332, "min_id": 1, "max_id": 617, "buffer_size": 617}
+35.4092	-888	{"type": "FEC", "strategy": "C", "seed": 178997999, "degree": 466, "min_id": 1, "max_id": 617, "buffer_size": 617}
+35.4092	-1
+35.4092	-1
+35.5092	-1
+35.5092	-1
+35.5092	-1
+35.5092	-1
+35.5092	-1
+35.6092	-1
+35.6092	-1
+35.6092	-1
+35.6092	-1
+35.6092	-1
+35.7092	-1
+35.7092	-1
+35.7092	-888	{"type": "FEC", "strategy": "C", "seed": 1901899668, "degree": 544, "min_id": 1, "max_id": 631, "buffer_size": 631}
+35.7092	-888	{"type": "FEC", "strategy": "C", "seed": 3178133942, "degree": 184, "min_id": 1, "max_id": 631, "buffer_size": 631}
+35.7092	-1
+35.8092	-1
+35.8092	-1
+35.8092	-1
+35.8092	-1
+35.9092	-1
+35.9092	-1
+35.9092	-1
+35.9092	-1
+35.9592	-1
+36.0092	-1
+36.0092	-1
+36.0092	-1
+36.0092	-1
+36.0592	-1
+36.1092	-1
+36.1092	-1
+36.1092	-1
+36.1592	-1
+36.2092	-1
+36.2092	-1
+36.2092	-1
+36.2592	-1
+36.2592	-1
+36.3092	-1
+36.3092	1
+36.3092	-1
+36.3092	-1
+36.3592	-1
+36.3592	-1
+36.4092	-1
+36.4092	-1
+36.4592	-1
+36.4592	1
+36.4592	-1
+36.5092	-1
+36.5092	-1
+36.5592	-1
+36.5592	-888	{"type": "FEC", "strategy": "C", "seed": 4291264224, "degree": 260, "min_id": 1, "max_id": 667, "buffer_size": 667}
+36.5592	-888	{"type": "FEC", "strategy": "C", "seed": 3409482035, "degree": 396, "min_id": 1, "max_id": 667, "buffer_size": 667}
+36.6092	-888	{"type": "FEC", "strategy": "C", "seed": 3932020376, "degree": 242, "min_id": 1, "max_id": 667, "buffer_size": 667}
+36.6092	-888	{"type": "FEC", "strategy": "C", "seed": 1927758919, "degree": 411, "min_id": 1, "max_id": 667, "buffer_size": 667}
+36.6592	-1
+36.6592	-1
+36.6592	-1
+36.7092	-1
+36.7092	-1
+36.7592	-1
+36.7592	-1
+36.7592	-1
+36.8092	-1
+36.8092	-1
+36.8592	-1
+36.8592	-1
+36.8592	-1
+36.9092	-1
+36.9592	-1
+36.9592	-1
+37.0092	-1
+37.0592	-1
+37.0592	-1
+37.1092	-888	{"type": "FEC", "strategy": "C", "seed": 680428464, "degree": 162, "min_id": 1, "max_id": 687, "buffer_size": 687}
+37.1592	-888	{"type": "FEC", "strategy": "C", "seed": 2485799081, "degree": 154, "min_id": 1, "max_id": 687, "buffer_size": 687}
+37.1592	-1
+37.1592	-888	{"type": "FEC", "strategy": "C", "seed": 2623654196, "degree": 309, "min_id": 1, "max_id": 687, "buffer_size": 687}
+37.1592	-1
+37.2092	-1
+37.2592	-1
+37.2592	-1
+37.2592	-888	{"type": "FEC", "strategy": "C", "seed": 518094033, "degree": 269, "min_id": 1, "max_id": 692, "buffer_size": 692}
+37.2592	-1
+37.2592	1
+37.3092	-888	{"type": "FEC", "strategy": "C", "seed": 1224734184, "degree": 143, "min_id": 1, "max_id": 692, "buffer_size": 692}
+37.3592	-888	{"type": "FEC", "strategy": "C", "seed": 2995852517, "degree": 383, "min_id": 1, "max_id": 692, "buffer_size": 692}
+37.3592	-1
+37.3592	-1
+37.4092	-1
+37.4592	-1
+37.4592	-1
+37.4592	-1
+37.5092	-1
+37.5592	-1
+37.5592	-1
+37.5592	-1
+37.6092	-1
+37.6592	-1
+37.6592	-1
+37.6592	-1
+37.6592	-1
+37.6592	1
+37.7092	-1
+37.7592	-1
+37.7592	-1
+37.7592	-1
+37.7592	-1
+37.8092	-1
+37.8592	-1
+37.8592	-1
+37.8592	-1
+37.9092	-1
+37.9592	-1
+37.9592	-1
+37.9592	-1
+38.0092	-1
+38.0092	-1
+38.0592	-1
+38.0592	1
+38.0592	1
+38.0592	1
+38.0592	1
+38.0592	1
+38.0592	-888	{"type": "FEC", "strategy": "C", "seed": 2681274899, "degree": 27, "min_id": 1, "max_id": 723, "buffer_size": 723}
+38.0592	-888	{"type": "FEC", "strategy": "C", "seed": 2479885968, "degree": 65, "min_id": 1, "max_id": 723, "buffer_size": 723}
+38.1092	-888	{"type": "FEC", "strategy": "C", "seed": 2393856480, "degree": 166, "min_id": 1, "max_id": 723, "buffer_size": 723}
+38.1092	-1
+38.1592	-1
+38.1592	-1
+38.1592	-1
+38.2092	-1
+38.2092	-1
+38.2092	1
+38.2092	1
+38.2592	-888	{"type": "FEC", "strategy": "C", "seed": 3458996932, "degree": 394, "min_id": 1, "max_id": 729, "buffer_size": 729}
+38.2592	-888	{"type": "FEC", "strategy": "C", "seed": 1301997931, "degree": 627, "min_id": 1, "max_id": 729, "buffer_size": 729}
+38.2592	-888	{"type": "FEC", "strategy": "C", "seed": 1632060777, "degree": 594, "min_id": 1, "max_id": 729, "buffer_size": 729}
+38.2592	1
+38.3092	-888	{"type": "FEC", "strategy": "C", "seed": 3088214810, "degree": 209, "min_id": 1, "max_id": 729, "buffer_size": 729}
+38.3592	-1
+38.4092	-1
+38.4092	-1
+38.4592	-1
+38.4592	-1
+38.5092	-1
+38.5092	-1
+38.5092	-1
+38.5592	-888	{"type": "FEC", "strategy": "C", "seed": 447700732, "degree": 716, "min_id": 1, "max_id": 737, "buffer_size": 737}
+38.5592	1
+38.5592	1
+38.5592	-888	{"type": "FEC", "strategy": "C", "seed": 2583995369, "degree": 511, "min_id": 1, "max_id": 737, "buffer_size": 737}
+38.6092	-888	{"type": "FEC", "strategy": "C", "seed": 3843667551, "degree": 161, "min_id": 1, "max_id": 737, "buffer_size": 737}
+38.6092	-888	{"type": "FEC", "strategy": "C", "seed": 668654093, "degree": 129, "min_id": 1, "max_id": 737, "buffer_size": 737}
+38.6092	-888	{"type": "FEC", "strategy": "C", "seed": 1459908773, "degree": 27, "min_id": 1, "max_id": 737, "buffer_size": 737}
+38.6592	-888	{"type": "FEC", "strategy": "C", "seed": 964485333, "degree": 333, "min_id": 1, "max_id": 737, "buffer_size": 737}
+38.7092	-888	{"type": "FEC", "strategy": "C", "seed": 2062121687, "degree": 125, "min_id": 1, "max_id": 737, "buffer_size": 737}
+38.7092	-888	{"type": "FEC", "strategy": "C", "seed": 2699903747, "degree": 101, "min_id": 1, "max_id": 737, "buffer_size": 737}
+38.7092	-888	{"type": "FEC", "strategy": "C", "seed": 571371546, "degree": 540, "min_id": 1, "max_id": 737, "buffer_size": 737}
+38.7592	-888	{"type": "FEC", "strategy": "C", "seed": 1127861868, "degree": 129, "min_id": 1, "max_id": 737, "buffer_size": 737}
+38.7592	-888	{"type": "FEC", "strategy": "C", "seed": 3843993104, "degree": 160, "min_id": 1, "max_id": 737, "buffer_size": 737}
+38.8092	-888	{"type": "FEC", "strategy": "C", "seed": 4276339155, "degree": 206, "min_id": 1, "max_id": 737, "buffer_size": 737}
+38.8092	-888	{"type": "FEC", "strategy": "C", "seed": 1197485641, "degree": 264, "min_id": 1, "max_id": 737, "buffer_size": 737}
+38.8092	-888	{"type": "FEC", "strategy": "C", "seed": 3947191003, "degree": 276, "min_id": 1, "max_id": 737, "buffer_size": 737}
+38.8592	-888	{"type": "FEC", "strategy": "C", "seed": 483499387, "degree": 164, "min_id": 1, "max_id": 737, "buffer_size": 737}
+38.8592	-888	{"type": "FEC", "strategy": "C", "seed": 4235797987, "degree": 618, "min_id": 1, "max_id": 737, "buffer_size": 737}
+38.9092	-888	{"type": "FEC", "strategy": "C", "seed": 1983402369, "degree": 413, "min_id": 1, "max_id": 737, "buffer_size": 737}
+38.9092	-888	{"type": "FEC", "strategy": "C", "seed": 1830306083, "degree": 308, "min_id": 1, "max_id": 737, "buffer_size": 737}
+38.9092	-888	{"type": "FEC", "strategy": "C", "seed": 235467813, "degree": 618, "min_id": 1, "max_id": 737, "buffer_size": 737}
+38.9592	-888	{"type": "FEC", "strategy": "C", "seed": 3161798804, "degree": 152, "min_id": 1, "max_id": 737, "buffer_size": 737}
+38.9592	-888	{"type": "FEC", "strategy": "C", "seed": 1524721712, "degree": 309, "min_id": 1, "max_id": 737, "buffer_size": 737}
+39.0092	-1
+39.0092	-1
+39.0092	-1
+39.0592	-1
+39.1092	-1
+39.1092	-1
+39.1092	-1
+39.1592	-1
+39.2092	-1
+39.2092	-1
+39.2092	-1
+39.2092	-1
+39.2592	-1
+39.3092	-1
+39.3092	-1
+39.3092	-1
+39.3092	-1
+39.3592	-1
+39.4092	-1
+39.4092	-1
+39.4092	-1
+39.4092	-1
+39.4592	-1
+39.5092	-1
+39.5092	-1
+39.5092	-1
+39.5092	-1
+39.5592	-1
+39.6092	-1
+39.6092	-1
+39.6092	1
+39.6092	-1
+39.6592	-1
+39.7092	-1
+39.7092	-1
+39.7092	-1
+39.7592	-1
+39.7592	-1
+39.8092	-1
+39.8092	-1
+39.8092	-1
+39.8592	-1
+39.8592	-1
+39.9092	-1
+39.9092	-1
+39.9092	-1
+39.9592	-1
+39.9592	1
+39.9592	-1
+40.0092	-1
+40.0092	-1
+40.0092	-1
+40.0592	-1
+40.0592	-888	{"type": "FEC", "strategy": "C", "seed": 1280056000, "degree": 596, "min_id": 1, "max_id": 788, "buffer_size": 788}
+40.1092	-888	{"type": "FEC", "strategy": "C", "seed": 2186404949, "degree": 693, "min_id": 1, "max_id": 788, "buffer_size": 788}
+40.1092	-1
+40.1092	-1
+40.1592	-1
+40.1592	-1
+40.2092	-1
+40.2092	-1
+40.2092	-1
+40.2592	-888	{"type": "FEC", "strategy": "C", "seed": 1945708635, "degree": 322, "min_id": 1, "max_id": 795, "buffer_size": 795}
+40.2592	-888	{"type": "FEC", "strategy": "C", "seed": 507235013, "degree": 658, "min_id": 1, "max_id": 795, "buffer_size": 795}
+40.3092	-888	{"type": "FEC", "strategy": "C", "seed": 2987563230, "degree": 756, "min_id": 1, "max_id": 795, "buffer_size": 795}
+40.3092	-1
+40.3092	-1
+40.3592	-1
+40.3592	-1
+40.4092	-1
+40.4092	-1
+40.4092	-1
+40.4592	-1
+40.4592	-1
+40.5092	-1
+40.5092	-1
+40.5092	1
+40.5092	1
+40.5092	-1
+40.5592	-1
+40.5592	-1
+40.6092	-1
+40.6092	-1
+40.6092	-1
+40.6592	-1
+40.7092	-888	{"type": "FEC", "strategy": "C", "seed": 1802553352, "degree": 478, "min_id": 1, "max_id": 813, "buffer_size": 813}
+40.7092	-888	{"type": "FEC", "strategy": "C", "seed": 565466422, "degree": 484, "min_id": 1, "max_id": 813, "buffer_size": 813}
+40.7092	-888	{"type": "FEC", "strategy": "C", "seed": 3956419936, "degree": 330, "min_id": 1, "max_id": 813, "buffer_size": 813}
+40.7592	-888	{"type": "FEC", "strategy": "C", "seed": 3176040719, "degree": 479, "min_id": 1, "max_id": 813, "buffer_size": 813}
+40.8092	-1
+40.8092	-1
+40.8092	-1
+40.8592	-1
+40.8592	-1
+40.9092	-1
+40.9092	-1
+40.9092	-1
+40.9592	-1
+40.9592	-1
+41.0092	-1
+41.0092	1
+41.0092	1
+41.0092	1
+41.0092	1
+41.1092	1
+41.1092	-888	{"type": "FEC", "strategy": "C", "seed": 1847847828, "degree": 574, "min_id": 1, "max_id": 824, "buffer_size": 824}
+41.1092	1
+41.1092	-1
+41.1092	-1
+41.1092	-888	{"type": "FEC", "strategy": "C", "seed": 637712305, "degree": 219, "min_id": 1, "max_id": 826, "buffer_size": 826}
+41.1592	1
+41.2092	-888	{"type": "FEC", "strategy": "C", "seed": 1342332625, "degree": 447, "min_id": 1, "max_id": 826, "buffer_size": 826}
+41.2092	-888	{"type": "FEC", "strategy": "C", "seed": 3667228116, "degree": 23, "min_id": 1, "max_id": 826, "buffer_size": 826}
+41.2092	1
+41.2092	1
+41.2092	-1
+41.2092	-1
+41.2092	1
+41.2092	1
+41.2592	1
+41.3092	1
+41.3092	-888	{"type": "FEC", "strategy": "C", "seed": 2558060094, "degree": 438, "min_id": 1, "max_id": 828, "buffer_size": 828}
+41.3092	-888	{"type": "FEC", "strategy": "C", "seed": 1113013708, "degree": 346, "min_id": 1, "max_id": 828, "buffer_size": 828}
+41.3092	-888	{"type": "FEC", "strategy": "C", "seed": 3760679864, "degree": 531, "min_id": 1, "max_id": 828, "buffer_size": 828}
+41.3092	-888	{"type": "FEC", "strategy": "C", "seed": 1525959509, "degree": 601, "min_id": 1, "max_id": 828, "buffer_size": 828}
+41.3092	-888	{"type": "FEC", "strategy": "C", "seed": 3699498695, "degree": 203, "min_id": 1, "max_id": 828, "buffer_size": 828}
+41.4092	-888	{"type": "FEC", "strategy": "C", "seed": 1498327575, "degree": 171, "min_id": 1, "max_id": 828, "buffer_size": 828}
+41.4092	-888	{"type": "FEC", "strategy": "C", "seed": 2224452607, "degree": 543, "min_id": 1, "max_id": 828, "buffer_size": 828}
+41.4092	-888	{"type": "FEC", "strategy": "C", "seed": 2873830345, "degree": 480, "min_id": 1, "max_id": 828, "buffer_size": 828}
+41.4092	-888	{"type": "FEC", "strategy": "C", "seed": 3981801208, "degree": 341, "min_id": 1, "max_id": 828, "buffer_size": 828}
+41.4092	-888	{"type": "FEC", "strategy": "C", "seed": 3904154653, "degree": 295, "min_id": 1, "max_id": 828, "buffer_size": 828}
+41.5092	-1
+41.5092	-1
+41.5092	-1
+41.5092	-1
+41.6092	-1
+41.6092	-1
+41.6092	-1
+41.6092	-1
+41.6592	-1
+41.7092	-1
+41.7092	-1
+41.7092	-1
+41.7092	-1
+41.7592	-1
+41.8092	-888	{"type": "FEC", "strategy": "C", "seed": 700824809, "degree": 602, "min_id": 1, "max_id": 842, "buffer_size": 842}
+41.8092	-888	{"type": "FEC", "strategy": "C", "seed": 2448677900, "degree": 628, "min_id": 1, "max_id": 842, "buffer_size": 842}
+41.8092	-888	{"type": "FEC", "strategy": "C", "seed": 1194575135, "degree": 178, "min_id": 1, "max_id": 842, "buffer_size": 842}
+41.8092	-888	{"type": "FEC", "strategy": "C", "seed": 3765197032, "degree": 613, "min_id": 1, "max_id": 842, "buffer_size": 842}
+41.8592	-1
+41.9092	-1
+41.9092	1
+41.9092	-888	{"type": "FEC", "strategy": "C", "seed": 4121392779, "degree": 803, "min_id": 1, "max_id": 845, "buffer_size": 845}
+41.9092	-1
+41.9092	-888	{"type": "FEC", "strategy": "C", "seed": 3197484118, "degree": 421, "min_id": 1, "max_id": 845, "buffer_size": 845}
+41.9592	-888	{"type": "FEC", "strategy": "C", "seed": 4096384653, "degree": 836, "min_id": 1, "max_id": 845, "buffer_size": 845}
+42.0092	-888	{"type": "FEC", "strategy": "C", "seed": 3263049066, "degree": 34, "min_id": 1, "max_id": 845, "buffer_size": 845}
+42.0092	-888	{"type": "FEC", "strategy": "C", "seed": 3353894632, "degree": 512, "min_id": 1, "max_id": 845, "buffer_size": 845}
+42.0092	-888	{"type": "FEC", "strategy": "C", "seed": 2722507441, "degree": 733, "min_id": 1, "max_id": 845, "buffer_size": 845}
+42.0092	-1
+42.0592	-1
+42.1092	-1
+42.1092	-1
+42.1092	-1
+42.1092	-1
+42.1592	-1
+42.2092	-1
+42.2092	1
+42.2092	-1
+42.2092	-1
+42.2092	1
+42.2092	-888	{"type": "FEC", "strategy": "C", "seed": 3637176780, "degree": 709, "min_id": 1, "max_id": 855, "buffer_size": 855}
+42.2592	-888	{"type": "FEC", "strategy": "C", "seed": 3590172749, "degree": 375, "min_id": 1, "max_id": 855, "buffer_size": 855}
+42.3092	-888	{"type": "FEC", "strategy": "C", "seed": 3425754573, "degree": 65, "min_id": 1, "max_id": 855, "buffer_size": 855}
+42.3092	-1
+42.3092	-1
+42.3092	-1
+42.3592	-1
+42.4092	-1
+42.4092	-1
+42.4092	-1
+42.4092	-1
+42.4592	-1
+42.5092	-1
+42.5092	-1
+42.5092	-1
+42.5092	1
+42.5092	-1
+42.5592	-1
+42.6092	-1
+42.6092	-1
+42.6092	-1
+42.6092	-1
+42.6592	-1
+42.7092	-1
+42.7092	-1
+42.7092	-1
+42.7592	-888	{"type": "FEC", "strategy": "C", "seed": 3647323134, "degree": 663, "min_id": 1, "max_id": 878, "buffer_size": 878}
+42.7592	-1
+42.8092	-888	{"type": "FEC", "strategy": "C", "seed": 2436252758, "degree": 16, "min_id": 1, "max_id": 878, "buffer_size": 878}
+42.8092	-888	{"type": "FEC", "strategy": "C", "seed": 2660806381, "degree": 64, "min_id": 1, "max_id": 878, "buffer_size": 878}
+42.8592	-888	{"type": "FEC", "strategy": "C", "seed": 3452929772, "degree": 761, "min_id": 1, "max_id": 878, "buffer_size": 878}
+42.8592	-1
+42.9092	-1
+42.9092	-1
+42.9092	-1
+42.9592	-1
+43.0092	-1
+43.0092	-1
+43.0092	-1
+43.0592	-1
+43.1092	-1
+43.1092	-1
+43.1092	-1
+43.1092	-1
+43.1592	-1
+43.2092	-1
+43.2092	-1
+43.2092	-1
+43.2092	1
+43.2092	-1
+43.2592	-1
+43.3092	-1
+43.3092	-888	{"type": "FEC", "strategy": "C", "seed": 1687182606, "degree": 64, "min_id": 1, "max_id": 898, "buffer_size": 898}
+43.3092	-888	{"type": "FEC", "strategy": "C", "seed": 3661023809, "degree": 599, "min_id": 1, "max_id": 898, "buffer_size": 898}
+43.3092	-1
+43.3592	-1
+43.4092	-1
+43.4092	-888	{"type": "FEC", "strategy": "C", "seed": 1808537370, "degree": 12, "min_id": 1, "max_id": 901, "buffer_size": 901}
+43.4092	-888	{"type": "FEC", "strategy": "C", "seed": 2379810357, "degree": 523, "min_id": 1, "max_id": 901, "buffer_size": 901}
+43.4092	-888	{"type": "FEC", "strategy": "C", "seed": 905952363, "degree": 899, "min_id": 1, "max_id": 901, "buffer_size": 901}
+43.4592	-1
+43.5092	-1
+43.5092	-1
+43.5092	-1
+43.5592	-1
+43.6092	-1
+43.6092	-1
+43.6092	-1
+43.6592	-1
+43.6592	-1
+43.7092	-1
+43.7092	-1
+43.7092	-888	{"type": "FEC", "strategy": "C", "seed": 3870989523, "degree": 192, "min_id": 1, "max_id": 913, "buffer_size": 913}
+43.7592	-1
+43.7592	-1
+43.8092	-1
+43.8092	-1
+43.8092	-1
+43.8592	-1
+43.8592	-1
+43.9092	-1
+43.9092	-1
+43.9092	-1
+43.9592	-1
+43.9592	-1
+44.0092	-1
+44.0092	-1
+44.0092	-1
+44.0592	-1
+44.0592	-1
+44.1092	-1
+44.1092	-1
+44.1092	-1
+44.1592	-1
+44.1592	-1
+44.2092	-1
+44.2092	-1
+44.2092	-1
+44.2592	-1
+44.3092	-888	{"type": "FEC", "strategy": "C", "seed": 160557789, "degree": 91, "min_id": 1, "max_id": 940, "buffer_size": 940}
+44.3092	-1
+44.3092	-1
+44.3092	-1
+44.3592	-1
+44.4092	-1
+44.4092	-1
+44.4092	1
+44.4092	-1
+44.4092	-1
+44.4592	-1
+44.5092	-1
+44.5092	-1
+44.5092	-1
+44.5092	-1
+44.5592	-1
+44.6092	-1
+44.6092	-1
+44.6092	-888	{"type": "FEC", "strategy": "C", "seed": 3024255011, "degree": 201, "min_id": 1, "max_id": 955, "buffer_size": 955}
+44.6092	-888	{"type": "FEC", "strategy": "C", "seed": 2884616807, "degree": 654, "min_id": 1, "max_id": 955, "buffer_size": 955}
+44.6592	-1
+44.7092	-1
+44.7092	-1
+44.7092	-1
+44.7092	1
+44.7092	1
+44.7092	-888	{"type": "FEC", "strategy": "C", "seed": 311273710, "degree": 539, "min_id": 1, "max_id": 959, "buffer_size": 959}
+44.7592	-888	{"type": "FEC", "strategy": "C", "seed": 2808241034, "degree": 222, "min_id": 1, "max_id": 959, "buffer_size": 959}
+44.8092	-888	{"type": "FEC", "strategy": "C", "seed": 711453578, "degree": 64, "min_id": 1, "max_id": 959, "buffer_size": 959}
+44.8092	-888	{"type": "FEC", "strategy": "C", "seed": 991406859, "degree": 884, "min_id": 1, "max_id": 959, "buffer_size": 959}
+44.8092	-888	{"type": "FEC", "strategy": "C", "seed": 1347846008, "degree": 755, "min_id": 1, "max_id": 959, "buffer_size": 959}
+44.8092	-888	{"type": "FEC", "strategy": "C", "seed": 3540605096, "degree": 727, "min_id": 1, "max_id": 959, "buffer_size": 959}
+44.8592	-1
+44.9092	-1
+44.9092	-1
+44.9092	-1
+44.9092	-1
+44.9592	-1
+45.0092	-888	{"type": "FEC", "strategy": "C", "seed": 1040408601, "degree": 538, "min_id": 1, "max_id": 965, "buffer_size": 965}
+45.0092	1
+45.0092	-888	{"type": "FEC", "strategy": "C", "seed": 1974772152, "degree": 75, "min_id": 1, "max_id": 965, "buffer_size": 965}
+45.0092	-888	{"type": "FEC", "strategy": "C", "seed": 572966682, "degree": 193, "min_id": 1, "max_id": 965, "buffer_size": 965}
+45.0092	-888	{"type": "FEC", "strategy": "C", "seed": 3932065672, "degree": 63, "min_id": 1, "max_id": 965, "buffer_size": 965}
+45.0092	1
+45.0592	-888	{"type": "FEC", "strategy": "C", "seed": 2296264717, "degree": 201, "min_id": 1, "max_id": 965, "buffer_size": 965}
+45.1092	-888	{"type": "FEC", "strategy": "C", "seed": 772092388, "degree": 394, "min_id": 1, "max_id": 965, "buffer_size": 965}
+45.1092	-888	{"type": "FEC", "strategy": "C", "seed": 659048025, "degree": 114, "min_id": 1, "max_id": 965, "buffer_size": 965}
+45.1592	-888	{"type": "FEC", "strategy": "C", "seed": 765897111, "degree": 159, "min_id": 1, "max_id": 965, "buffer_size": 965}
+45.2092	-888	{"type": "FEC", "strategy": "C", "seed": 2986154534, "degree": 465, "min_id": 1, "max_id": 965, "buffer_size": 965}
+45.2092	-888	{"type": "FEC", "strategy": "C", "seed": 4256854444, "degree": 797, "min_id": 1, "max_id": 965, "buffer_size": 965}
+45.2092	-888	{"type": "FEC", "strategy": "C", "seed": 1427876454, "degree": 296, "min_id": 1, "max_id": 965, "buffer_size": 965}
+45.2092	-888	{"type": "FEC", "strategy": "C", "seed": 336482502, "degree": 419, "min_id": 1, "max_id": 965, "buffer_size": 965}
+45.2592	-888	{"type": "FEC", "strategy": "C", "seed": 1998307868, "degree": 762, "min_id": 1, "max_id": 965, "buffer_size": 965}
+45.3092	-888	{"type": "FEC", "strategy": "C", "seed": 2705426967, "degree": 475, "min_id": 1, "max_id": 965, "buffer_size": 965}
+45.3092	-888	{"type": "FEC", "strategy": "C", "seed": 355897817, "degree": 268, "min_id": 1, "max_id": 965, "buffer_size": 965}
+45.3092	-888	{"type": "FEC", "strategy": "C", "seed": 3035866694, "degree": 876, "min_id": 1, "max_id": 965, "buffer_size": 965}
+45.3592	-1
+45.3592	1
+45.3592	1
+45.4092	-888	{"type": "FEC", "strategy": "C", "seed": 3847252150, "degree": 453, "min_id": 1, "max_id": 966, "buffer_size": 966}
+45.4092	-888	{"type": "FEC", "strategy": "C", "seed": 1860280994, "degree": 726, "min_id": 1, "max_id": 966, "buffer_size": 966}
+45.4092	-888	{"type": "FEC", "strategy": "C", "seed": 495521207, "degree": 502, "min_id": 1, "max_id": 966, "buffer_size": 966}
+45.4092	-888	{"type": "FEC", "strategy": "C", "seed": 189939027, "degree": 387, "min_id": 1, "max_id": 966, "buffer_size": 966}
+45.4592	-888	{"type": "FEC", "strategy": "C", "seed": 3914806625, "degree": 655, "min_id": 1, "max_id": 966, "buffer_size": 966}
+45.5092	-1
+45.5092	-1
+45.5092	1
+45.5092	-1
+45.5092	-888	{"type": "FEC", "strategy": "C", "seed": 1790594139, "degree": 960, "min_id": 1, "max_id": 969, "buffer_size": 969}
+45.5592	-888	{"type": "FEC", "strategy": "C", "seed": 2429474403, "degree": 351, "min_id": 1, "max_id": 969, "buffer_size": 969}
+45.6092	-888	{"type": "FEC", "strategy": "C", "seed": 3509001330, "degree": 822, "min_id": 1, "max_id": 969, "buffer_size": 969}
+45.6092	-888	{"type": "FEC", "strategy": "C", "seed": 538353295, "degree": 818, "min_id": 1, "max_id": 969, "buffer_size": 969}
+45.6092	-1
+45.6092	1
+45.6092	1
+45.6092	-888	{"type": "FEC", "strategy": "C", "seed": 2330641025, "degree": 646, "min_id": 1, "max_id": 970, "buffer_size": 970}
+45.6592	-888	{"type": "FEC", "strategy": "C", "seed": 2899818906, "degree": 671, "min_id": 1, "max_id": 970, "buffer_size": 970}
+45.7092	-1
+45.7092	-1
+45.7092	-1
+45.7092	-888	{"type": "FEC", "strategy": "C", "seed": 247822306, "degree": 327, "min_id": 1, "max_id": 973, "buffer_size": 973}
+45.7592	-888	{"type": "FEC", "strategy": "C", "seed": 3487293319, "degree": 597, "min_id": 1, "max_id": 973, "buffer_size": 973}
+45.8092	-888	{"type": "FEC", "strategy": "C", "seed": 504088714, "degree": 711, "min_id": 1, "max_id": 973, "buffer_size": 973}
+45.8092	-888	{"type": "FEC", "strategy": "C", "seed": 2652015389, "degree": 354, "min_id": 1, "max_id": 973, "buffer_size": 973}
+45.8092	-1
+45.8592	-1
+45.9092	-1
+45.9092	-1
+45.9092	-1
+45.9092	-1
+45.9092	1
+45.9092	1
+45.9592	-888	{"type": "FEC", "strategy": "C", "seed": 3325146789, "degree": 508, "min_id": 1, "max_id": 979, "buffer_size": 979}
+46.0092	-888	{"type": "FEC", "strategy": "C", "seed": 2692010943, "degree": 57, "min_id": 1, "max_id": 979, "buffer_size": 979}
+46.0092	-888	{"type": "FEC", "strategy": "C", "seed": 353357284, "degree": 10, "min_id": 1, "max_id": 979, "buffer_size": 979}
+46.0092	-888	{"type": "FEC", "strategy": "C", "seed": 1034483983, "degree": 343, "min_id": 1, "max_id": 979, "buffer_size": 979}
+46.0092	-888	{"type": "FEC", "strategy": "C", "seed": 3990237768, "degree": 39, "min_id": 1, "max_id": 979, "buffer_size": 979}
+46.0592	-888	{"type": "FEC", "strategy": "C", "seed": 3408440305, "degree": 413, "min_id": 1, "max_id": 979, "buffer_size": 979}
+46.1092	-888	{"type": "FEC", "strategy": "C", "seed": 3059850362, "degree": 102, "min_id": 1, "max_id": 979, "buffer_size": 979}
+46.1092	-888	{"type": "FEC", "strategy": "C", "seed": 3238169998, "degree": 475, "min_id": 1, "max_id": 979, "buffer_size": 979}
+46.1092	-888	{"type": "FEC", "strategy": "C", "seed": 170970313, "degree": 572, "min_id": 1, "max_id": 979, "buffer_size": 979}
+46.1092	1
+46.1092	-888	{"type": "FEC", "strategy": "C", "seed": 2669174610, "degree": 336, "min_id": 1, "max_id": 979, "buffer_size": 979}
+46.1592	-1
+46.2092	-1
+46.2092	-1
+46.2092	-1
+46.2592	-1
+46.2592	1
+46.2592	1
+46.3092	1
+46.3592	-1
+46.3592	-1
+46.4092	-888	{"type": "FEC", "strategy": "C", "seed": 2818036058, "degree": 897, "min_id": 1, "max_id": 986, "buffer_size": 986}
+46.4092	-888	{"type": "FEC", "strategy": "C", "seed": 2938598028, "degree": 742, "min_id": 1, "max_id": 986, "buffer_size": 986}
+46.4092	-1
+46.4592	-1
+46.4592	-1
+46.4592	1
+46.4592	1
+46.4592	1
+46.5092	-888	{"type": "FEC", "strategy": "C", "seed": 1974244268, "degree": 264, "min_id": 1, "max_id": 989, "buffer_size": 989}
+46.5092	-1
+46.5092	1
+46.5092	1
+46.5092	-888	{"type": "FEC", "strategy": "C", "seed": 321761974, "degree": 934, "min_id": 1, "max_id": 990, "buffer_size": 990}
+46.5592	-888	{"type": "FEC", "strategy": "C", "seed": 2153185069, "degree": 434, "min_id": 1, "max_id": 990, "buffer_size": 990}
+46.5592	-888	{"type": "FEC", "strategy": "C", "seed": 3737729475, "degree": 868, "min_id": 1, "max_id": 990, "buffer_size": 990}
+46.6092	-888	{"type": "FEC", "strategy": "C", "seed": 2529143371, "degree": 350, "min_id": 1, "max_id": 990, "buffer_size": 990}
+46.6092	-1
+46.6092	-1
+46.6592	-1
+46.6592	-1
+46.7092	-1
+46.7092	1
+46.7092	1
+46.7092	1
+46.7092	1
+46.7092	1
+46.8092	1
+46.8092	-888	{"type": "FEC", "strategy": "C", "seed": 2269921819, "degree": 94, "min_id": 1, "max_id": 995, "buffer_size": 995}
+46.8092	-1
+46.8092	-1
+46.8092	-1
+46.8092	-1
+46.9092	-1
+46.9092	-1
+46.9092	-1
+46.9092	1
+46.9092	1
+46.9092	1
+46.9092	-1
+46.9092	-1
+47.0092	-1
+47.0092	-1
+47.0092	-1
+47.0092	-1
+47.0092	-1
+47.1092	-1
+47.1092	-1
+47.1092	-1
+47.1092	-1
+47.1092	1
+47.1092	-1
+47.2092	-1
+47.2092	-1
+47.2092	-1
+47.2092	-1
+47.3092	-1
+47.3092	-1
+47.3092	-1
+47.3092	-1
+47.3592	-1
+47.4092	-1
+47.4092	-1
+47.4092	-1
+47.4092	-1
+47.4592	-1
+47.5092	-1
+47.5092	-1
+47.5092	-1
+47.5092	-1
+47.5592	-1
+47.6092	-1
+47.6092	-1
+47.6092	-1
+47.6092	-1
+47.6592	-1
+47.7092	-1
+47.7092	-1
+47.7092	-1
+47.7092	-1
+47.7592	-1
+47.8092	-1
+47.8092	-1
+47.8092	-1
+47.8092	-1
+47.8592	-1
+47.9092	-1
+47.9092	-1
+47.9092	-1
+47.9092	1
+47.9092	-1
+47.9592	-1
+48.0092	-1
+48.0092	-1
+48.0092	-1
+48.0092	-1
+48.0592	-1
+48.1092	-1
+48.1092	-1
+48.1092	-1
+48.1092	-1
+48.1592	-1
+48.2092	-1
+48.2092	-1
+48.2092	-1
+48.2092	-1
+48.2592	-1
+48.3092	-1
+48.3092	-1
+48.3092	-1
+48.3092	1
+48.3092	-1
+48.3592	-1
+48.4092	-1
+48.4092	-1
+48.4092	-1
+48.4092	-1
+48.4592	-1
+48.5092	-1
+48.5092	-1
+48.5092	-1
+48.5092	-1
+48.5592	-1
+48.6092	-1
+48.6092	-1
+48.6092	-1
+48.6592	-1
+48.7092	-1
+48.7092	-1
+48.7592	-1
+48.7592	-1
+48.8092	-1
+48.8092	-1
+48.8592	-1
+48.8592	-1
+48.8592	-1
+48.9092	-1
+48.9092	-1
+48.9592	-1
+48.9592	-1
+48.9592	-1
+48.9592	1
+49.0092	-1
+49.0092	-1
+49.0592	-1
+49.0592	-1
+49.0592	-1
+49.1092	-1
+49.1092	-1
+49.1592	-1
+49.1592	-1
+49.2092	-1
+49.2592	-1
+49.2592	-1
+49.3092	-1
+49.3092	1
+49.3092	-1
+49.3592	-1
+49.3592	-888	{"type": "FEC", "strategy": "C", "seed": 2379647990, "degree": 2, "min_id": 1, "max_id": 1116, "buffer_size": 1116}
+49.3592	1
+49.3592	1
+49.3592	1
+49.3592	1
+49.3592	-888	{"type": "FEC", "strategy": "C", "seed": 3282666619, "degree": 153, "min_id": 1, "max_id": 1116, "buffer_size": 1116}
+49.4092	-1
+49.4092	-1
+49.4592	-888	{"type": "FEC", "strategy": "C", "seed": 630537331, "degree": 857, "min_id": 1, "max_id": 1118, "buffer_size": 1118}
+49.4592	1
+49.4592	-1
+49.4592	1
+49.4592	1
+49.5092	-1
+49.5092	-1
+49.5092	1
+49.5592	-1
+49.5592	1
+49.5592	1
+49.5592	-888	{"type": "FEC", "strategy": "C", "seed": 140766924, "degree": 525, "min_id": 1, "max_id": 1122, "buffer_size": 1122}
+49.6092	-1
+49.6092	-1
+49.6592	-1
+49.6592	-1
+49.7092	-888	{"type": "FEC", "strategy": "C", "seed": 3674080042, "degree": 1013, "min_id": 1, "max_id": 1127, "buffer_size": 1127}
+49.7092	-1
+49.7092	-1
+49.7592	-1
+49.7592	-1
+49.8092	-1
+49.8092	-1
+49.8092	-1
+49.8592	-888	{"type": "FEC", "strategy": "C", "seed": 3613422960, "degree": 821, "min_id": 1, "max_id": 1133, "buffer_size": 1133}
+49.9092	-1
+49.9092	1
+49.9092	1
+49.9092	-1
+49.9092	-1
+49.9592	-1
+50.0092	-1
+50.0092	-1
+50.0092	-1
+50.0092	-1
+50.0592	1
+50.0592	-1
+50.1092	-1
+50.1092	1
+50.1092	1
+50.1092	1
+50.1092	1
+50.1092	-888	{"type": "FEC", "strategy": "C", "seed": 2908403340, "degree": 838, "min_id": 1, "max_id": 1143, "buffer_size": 1143}
+50.1092	-888	{"type": "FEC", "strategy": "C", "seed": 2281757901, "degree": 151, "min_id": 1, "max_id": 1143, "buffer_size": 1143}
+50.1092	-1
+50.1592	-1
+50.1592	1
+50.2092	-1
+50.2092	-1
+50.2092	-1
+50.2092	-1
+50.2092	1
+50.2092	1
+50.2592	-888	{"type": "FEC", "strategy": "C", "seed": 67426616, "degree": 1118, "min_id": 1, "max_id": 1149, "buffer_size": 1149}
+50.2592	1
+50.3092	-888	{"type": "FEC", "strategy": "C", "seed": 4167281558, "degree": 160, "min_id": 1, "max_id": 1149, "buffer_size": 1149}
+50.3092	-1
+50.3092	1
+50.3092	1
+50.3092	-1
+50.3092	1
+50.3092	1
+50.3592	-1
+50.4092	-1
+50.4092	-1
+50.4092	-1
+50.4592	-1
+50.4592	1
+50.4592	-1
+50.5092	-1
+50.5092	-1
+50.5092	-1
+50.5592	-1
+50.5592	-1
+50.6092	-1
+50.6092	1
+50.6092	1
+50.6092	1
+50.6092	-1
+50.6092	-1
+50.6592	-1
+50.6592	-1
+50.6592	1
+50.6592	1
+50.7092	1
+50.7092	1
+50.7092	1
+50.7092	-1
+50.7092	-1
+50.7592	1
+50.7592	1
+50.8092	1
+50.8092	1
+50.8592	1
+50.8592	1
+50.9092	1
+50.9092	1
+50.9592	1
+50.9592	1
+50.9592	1
+51.0092	1
+51.0092	1
+51.0592	1
+51.0592	1
+51.0592	1
+51.1092	1
+51.1092	1
+51.1592	1
+51.1592	1
+51.1592	1
+51.2092	1
+51.2092	1
+51.2592	1
+51.2592	1
+51.3092	1
+51.3092	1
+51.3592	1
+51.3592	1
+51.4092	1
+51.4092	1
+51.4092	1
+51.4592	1
+51.4592	1
+51.5092	1
+51.5092	1
+51.5092	1
+51.5592	1
+51.5592	1
+51.6092	1
+51.6092	-1
+51.6092	-1
+51.6092	-1
+51.6092	-1
+51.6092	-1
+51.7092	-1
+51.7092	1
+51.7092	-1
+51.7092	-1
