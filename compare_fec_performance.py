@@ -10,19 +10,28 @@ NUM_RUNS = 20
 CONFIGS = ['default', 't1'] # default=Low Overhead, t1=High Overhead
 
 def run_strategy(strategy, input_dir, base_dir, log_file, seed, config):
+    # Determine defense-specific args based on config
+    # For simplicity, assume all use 'front' for comparison here
+    # or pass defense type in config
+    defense_type = "front" 
+    
     cmd = [
-        "python3", "defenses/front/main.py",
-        input_dir,
-        "-format", ".cell",
-        "--fec-strategy", strategy,
-        "--loss-rate", "0.05",
+        "python", "run_integrated_system.py",
+        # run_integrated_system takes a SINGLE trace file, not a directory
+        # We need to iterate over files in input_dir inside this script if we want multi-file
+        # But here we copy the test trace to temp_input_dir.
+        # Temp input dir contains "0-0.cell".
+        os.path.join(input_dir, "0-0.cell"), 
+        "--defense", defense_type,
+        "--fec", strategy,
+        "--loss", "0.05",
         "--rtt", "0.1",
-        "--max-inflight", "5", # Fix congestion to High for this test
-        "--config", config,
         "--seed", str(seed),
-        "--log", log_file
+        "--out", os.path.join(base_dir, "results_compare") # Dump results somewhere
     ]
     try:
+        # run_integrated_system.py prints logs to stderr/stdout
+        # We need to capture it to parse
         output = subprocess.check_output(cmd, cwd=base_dir, stderr=subprocess.STDOUT).decode()
         return parse_stats(output)
     except subprocess.CalledProcessError as e:

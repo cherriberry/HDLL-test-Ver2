@@ -1,0 +1,1841 @@
+0.050000	1
+0.451600	1
+0.519500	-1
+0.521800	1
+0.521900	1
+0.927700	-1
+0.931300	1
+1.025000	-1
+1.025100	-1
+1.025100	-1
+1.025200	-1
+1.025200	-1
+1.025200	-1
+1.081400	1
+1.175100	-1
+1.241500	1
+1.384900	-1
+1.391700	1
+1.452600	-1
+1.452700	-1
+1.452800	-1
+1.452800	-1
+1.457700	1
+1.462800	1
+1.484900	-1
+1.484900	-1
+1.602700	-1
+1.701749	-888	{"type": "FEC", "strategy": "B", "block_id": 1, "protected_count": 7}
+1.705851	888	{"type": "FEC", "strategy": "B", "block_id": 0, "protected_count": 10, "info": "Previous Block Repair"}
+1.713200	1
+1.717555	888	{"type": "FEC", "strategy": "B", "block_id": 1, "protected_count": 1}
+1.870364	888	{"type": "FEC", "strategy": "B", "block_id": 1, "protected_count": 1}
+2.161885	-888	{"type": "FEC", "strategy": "B", "block_id": 1, "protected_count": 7}
+2.166100	-1
+2.166540	888	{"type": "FEC", "strategy": "B", "block_id": 1, "protected_count": 1}
+2.364700	-1
+2.364800	-1
+2.364800	-1
+2.364900	-1
+2.441590	888	{"type": "FEC", "strategy": "B", "block_id": 1, "protected_count": 2}
+2.441590	1
+2.484000	888	{"type": "FEC", "strategy": "B", "block_id": 1, "protected_count": 2}
+2.514800	-1
+2.526800	-1
+2.695964	888	{"type": "FEC", "strategy": "B", "block_id": 1, "protected_count": 2}
+2.736700	-1
+2.796042	888	{"type": "FEC", "strategy": "B", "block_id": 1, "protected_count": 2}
+2.972800	1
+3.000300	1
+3.060400	-1
+3.073700	1
+3.124900	1
+3.244800	-1
+3.246100	1
+3.246200	1
+3.250700	1
+3.252600	1
+3.334251	-888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 7}
+3.353100	1
+3.375300	1
+3.391486	-888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 7}
+3.423501	888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 2}
+3.430225	888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 2}
+3.438137	888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 2}
+3.447400	-1
+3.448000	1
+3.547515	-888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 8}
+3.553929	-888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 8}
+3.569239	888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 3}
+3.586999	888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 3}
+3.690200	-1
+3.690300	-1
+3.693600	1
+3.696300	1
+3.696400	1
+3.749717	-888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 10, "info": "Previous Block Repair"}
+3.831282	-888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 10, "info": "Previous Block Repair"}
+3.843700	1
+3.895723	-888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 10, "info": "Previous Block Repair"}
+3.978404	888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 7}
+3.990836	888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 7}
+4.041489	-888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 10, "info": "Previous Block Repair"}
+4.050974	-888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 10, "info": "Previous Block Repair"}
+4.255981	-888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 10, "info": "Previous Block Repair"}
+4.266202	888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 7}
+4.289000	-1
+4.289100	-1
+4.289100	-1
+4.289100	-1
+4.289200	-1
+4.289200	-1
+4.289200	-1
+4.289300	-1
+4.289500	-1
+4.289700	1
+4.289700	-1
+4.289700	-1
+4.289800	-1
+4.289800	-1
+4.289900	-1
+4.296600	1
+4.304500	1
+4.307700	1
+4.307800	1
+4.308700	1
+4.309400	1
+4.334800	1
+4.336000	1
+4.355981	-1
+4.389000	-1
+4.389100	-1
+4.389100	-1
+4.389100	-1
+4.389200	-1
+4.389200	-1
+4.389300	-1
+4.439500	-1
+4.453800	1
+4.454307	888	{"type": "FEC", "strategy": "B", "block_id": 3, "protected_count": 8}
+4.454307	1
+4.491600	-1
+4.491700	-1
+4.491700	-1
+4.491800	-1
+4.491800	-1
+4.491900	-1
+4.491900	-1
+4.494600	1
+4.497500	1
+4.534964	888	{"type": "FEC", "strategy": "B", "block_id": 3, "protected_count": 10, "info": "Previous Block Repair"}
+4.552289	-888	{"type": "FEC", "strategy": "B", "block_id": 6, "protected_count": 1}
+4.559900	1
+4.560300	1
+4.585900	1
+4.689200	-1
+4.689282	-888	{"type": "FEC", "strategy": "B", "block_id": 6, "protected_count": 1}
+4.739541	888	{"type": "FEC", "strategy": "B", "block_id": 4, "protected_count": 3}
+4.748300	1
+4.771384	888	{"type": "FEC", "strategy": "B", "block_id": 4, "protected_count": 4}
+4.785000	-1
+4.881500	-1
+4.881700	-1
+4.885000	-1
+4.886600	1
+4.912331	888	{"type": "FEC", "strategy": "B", "block_id": 4, "protected_count": 6}
+4.912331	1
+4.981500	-1
+5.031600	-1
+5.031600	-1
+5.035000	-1
+5.046747	888	{"type": "FEC", "strategy": "B", "block_id": 4, "protected_count": 6}
+5.059800	-1
+5.059900	-1
+5.060000	-1
+5.060000	-1
+5.064143	888	{"type": "FEC", "strategy": "B", "block_id": 4, "protected_count": 6}
+5.081500	-1
+5.081500	-1
+5.085800	1
+5.104900	1
+5.131600	-1
+5.131600	-1
+5.131600	-1
+5.135000	-1
+5.135000	-1
+5.137300	1
+5.160000	-1
+5.181500	-1
+5.181500	-1
+5.181500	-1
+5.181500	-888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 5}
+5.184500	1
+5.216900	1
+5.231600	-888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 5}
+5.235700	1
+5.236000	1
+5.247600	-1
+5.248300	1
+5.281600	-1
+5.287000	-1
+5.287100	-1
+5.287200	-1
+5.287800	1
+5.295400	1
+5.295900	1
+5.316900	1
+5.316900	1
+5.335700	1
+5.355600	1
+5.364616	888	{"type": "FEC", "strategy": "B", "block_id": 6, "protected_count": 1}
+5.415476	888	{"type": "FEC", "strategy": "B", "block_id": 6, "protected_count": 1}
+5.435700	888	{"type": "FEC", "strategy": "B", "block_id": 6, "protected_count": 1}
+5.442363	-888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 9}
+5.447900	1
+5.474700	-1
+5.474800	-1
+5.489500	-1
+5.495900	1
+5.496500	1
+5.496700	1
+5.601476	-888	{"type": "FEC", "strategy": "B", "block_id": 9, "protected_count": 2}
+5.657617	888	{"type": "FEC", "strategy": "B", "block_id": 6, "protected_count": 5}
+5.657617	1
+5.686733	888	{"type": "FEC", "strategy": "B", "block_id": 6, "protected_count": 5}
+5.687984	888	{"type": "FEC", "strategy": "B", "block_id": 6, "protected_count": 5}
+5.692700	-1
+5.692800	-1
+5.739996	888	{"type": "FEC", "strategy": "B", "block_id": 6, "protected_count": 5}
+5.788900	-1
+5.790625	888	{"type": "FEC", "strategy": "B", "block_id": 6, "protected_count": 5}
+5.850400	-1
+5.850500	-1
+5.850500	-1
+5.850600	-1
+5.851100	1
+5.858532	-888	{"type": "FEC", "strategy": "B", "block_id": 10, "protected_count": 1}
+5.886300	1
+5.886500	1
+5.886600	1
+5.886700	1
+5.890625	1
+5.890625	1
+5.915268	-888	{"type": "FEC", "strategy": "B", "block_id": 10, "protected_count": 1}
+5.939000	-1
+5.950400	-1
+5.950500	-1
+5.950500	-1
+5.950500	-1
+5.950500	-1
+5.953900	-1
+5.958532	-1
+5.986300	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 2}
+5.986500	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 2}
+6.000500	-1
+6.009834	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 2}
+6.053178	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 2}
+6.100400	-1
+6.104000	-1
+6.105187	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 2}
+6.116653	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 2}
+6.118706	-888	{"type": "FEC", "strategy": "B", "block_id": 10, "protected_count": 10, "info": "Previous Block Repair"}
+6.128110	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 2}
+6.135049	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 2}
+6.212923	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 2}
+6.236047	-888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 1}
+6.236047	-1
+6.303600	-1
+6.303700	-1
+6.343560	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 2}
+6.417237	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 2}
+6.430700	-1
+6.430900	-1
+6.469700	1
+6.484300	-1
+6.486857	-888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 5}
+6.490039	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 4}
+6.549310	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 4}
+6.581400	1
+6.609237	-888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 5}
+6.618239	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 4}
+6.634900	-1
+6.643400	-888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 7}
+6.643400	-1
+6.666200	1
+6.773293	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 5}
+6.785000	-1
+6.917600	1
+7.003648	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 6}
+7.013803	-888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 7}
+7.109333	-888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 7}
+7.118990	-888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 7}
+7.165200	-1
+7.165200	-1
+7.209333	-1
+7.218990	-1
+7.265200	-1
+7.265200	-1
+7.265200	-1
+7.309333	-1
+7.318990	-1
+7.318990	-888	{"type": "FEC", "strategy": "B", "block_id": 13, "protected_count": 1}
+7.336641	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 6}
+7.359333	-1
+7.368100	-1
+7.368100	-1
+7.368200	-1
+7.368200	-1
+7.368200	-1
+7.390100	1
+7.407054	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 8}
+7.407054	1
+7.409333	-1
+7.409333	-1
+7.415200	-1
+7.418990	-1
+7.418990	-1
+7.418990	-1
+7.418990	-1
+7.459333	-1
+7.468100	-1
+7.468100	-1
+7.468200	-1
+7.468200	-1
+7.509333	-1
+7.509333	-1
+7.515200	-1
+7.518990	-1
+7.540300	1
+7.568100	-1
+7.568100	-888	{"type": "FEC", "strategy": "B", "block_id": 15, "protected_count": 4}
+7.571100	-1
+7.571200	-1
+7.571300	-1
+7.571300	-1
+7.571400	-1
+7.575300	1
+7.578100	1
+7.578200	1
+7.590300	-888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 7}
+7.618200	-1
+7.668000	-1
+7.671100	-888	{"type": "FEC", "strategy": "B", "block_id": 15, "protected_count": 9}
+7.690300	-1
+7.690300	-1
+7.700122	888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 3}
+7.700122	1
+7.725100	1
+7.729204	888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 3}
+7.746663	888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 3}
+7.759333	-1
+7.844135	-888	{"type": "FEC", "strategy": "B", "block_id": 15, "protected_count": 9}
+7.889200	1
+7.915330	888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 5}
+7.915330	1
+7.954801	888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 5}
+7.967186	-888	{"type": "FEC", "strategy": "B", "block_id": 15, "protected_count": 9}
+8.001700	1
+8.042813	888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 5}
+8.107858	888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 5}
+8.180700	-1
+8.180700	-1
+8.189000	1
+8.191800	1
+8.214886	888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 7}
+8.216572	888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 7}
+8.226220	888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 7}
+8.229384	888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 7}
+8.266572	-888	{"type": "FEC", "strategy": "B", "block_id": 16, "protected_count": 4}
+8.266572	-888	{"type": "FEC", "strategy": "B", "block_id": 16, "protected_count": 4}
+8.266572	-1
+8.266572	-1
+8.280700	-888	{"type": "FEC", "strategy": "B", "block_id": 16, "protected_count": 4}
+8.330600	-1
+8.366572	-888	{"type": "FEC", "strategy": "B", "block_id": 16, "protected_count": 4}
+8.366572	-888	{"type": "FEC", "strategy": "B", "block_id": 16, "protected_count": 4}
+8.383200	-1
+8.383300	-1
+8.383300	-1
+8.383400	-1
+8.384684	888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 7}
+8.388800	1
+8.391800	1
+8.393000	1
+8.473789	-888	{"type": "FEC", "strategy": "B", "block_id": 16, "protected_count": 10, "info": "Previous Block Repair"}
+8.473789	-1
+8.473789	-1
+8.533300	-1
+8.541800	1
+8.592700	1
+8.602300	-1
+8.605600	1
+8.605700	1
+8.622481	888	{"type": "FEC", "strategy": "B", "block_id": 9, "protected_count": 4}
+8.644100	1
+8.704309	-888	{"type": "FEC", "strategy": "B", "block_id": 17, "protected_count": 1}
+8.809100	-1
+8.809800	1
+8.833100	-1
+8.833100	-888	{"type": "FEC", "strategy": "B", "block_id": 16, "protected_count": 10, "info": "Previous Block Repair"}
+8.890300	1
+8.927804	888	{"type": "FEC", "strategy": "B", "block_id": 9, "protected_count": 8}
+8.927804	1
+8.950410	-888	{"type": "FEC", "strategy": "B", "block_id": 17, "protected_count": 2}
+8.975602	-888	{"type": "FEC", "strategy": "B", "block_id": 17, "protected_count": 2}
+9.049300	-1
+9.049500	-1
+9.181666	-888	{"type": "FEC", "strategy": "B", "block_id": 17, "protected_count": 4}
+9.185077	-888	{"type": "FEC", "strategy": "B", "block_id": 17, "protected_count": 4}
+9.189600	1
+9.189900	1
+9.190400	1
+9.192500	-1
+9.192600	-1
+9.192600	-1
+9.192700	-1
+9.192700	-1
+9.192700	-1
+9.192800	-1
+9.197794	-888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 2}
+9.198500	1
+9.198600	1
+9.237501	-888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 2}
+9.251800	-1
+9.259750	-888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 3}
+9.289626	888	{"type": "FEC", "strategy": "B", "block_id": 10, "protected_count": 4}
+9.289626	1
+9.292700	-888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 3}
+9.324102	-888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 3}
+9.339100	1
+9.342600	-1
+9.348600	1
+9.389200	1
+9.389400	1
+9.389500	1
+9.398470	888	{"type": "FEC", "strategy": "B", "block_id": 10, "protected_count": 8}
+9.398470	1
+9.459000	-1
+9.459100	-1
+9.459200	-1
+9.459300	-1
+9.465900	1
+9.487764	888	{"type": "FEC", "strategy": "B", "block_id": 10, "protected_count": 9}
+9.538800	1
+9.563238	-888	{"type": "FEC", "strategy": "B", "block_id": 19, "protected_count": 1}
+9.563238	-1
+9.594630	-888	{"type": "FEC", "strategy": "B", "block_id": 19, "protected_count": 1}
+9.609100	-1
+9.609100	-1
+9.609200	-1
+9.661660	888	{"type": "FEC", "strategy": "B", "block_id": 10, "protected_count": 9}
+9.701300	-1
+9.701400	-1
+9.727575	888	{"type": "FEC", "strategy": "B", "block_id": 10, "protected_count": 9}
+9.743602	-888	{"type": "FEC", "strategy": "B", "block_id": 19, "protected_count": 3}
+9.837768	888	{"type": "FEC", "strategy": "B", "block_id": 10, "protected_count": 9}
+9.878000	-1
+9.888659	-888	{"type": "FEC", "strategy": "B", "block_id": 19, "protected_count": 4}
+9.890900	1
+9.904200	-1
+9.904300	-1
+9.904300	-1
+9.904400	-1
+9.904400	-1
+9.904400	-1
+9.924594	888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 2}
+9.977626	888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 2}
+9.977626	1
+9.977626	1
+9.978000	-1
+9.988659	-1
+9.992900	1
+10.004200	-1
+10.004200	-1
+10.004300	-1
+10.041400	1
+10.045200	-1
+10.045300	-1
+10.045800	1
+10.054500	-1
+10.066447	888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 4}
+10.088659	-1
+10.104200	-1
+10.104200	-1
+10.104200	-1
+10.104200	-1
+10.104300	-1
+10.104300	-1
+10.128000	-1
+10.138659	-1
+10.145200	-1
+10.145300	-1
+10.154500	-888	{"type": "FEC", "strategy": "B", "block_id": 22, "protected_count": 1}
+10.188299	888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 4}
+10.191300	1
+10.198604	888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 4}
+10.204300	-1
+10.204300	-888	{"type": "FEC", "strategy": "B", "block_id": 22, "protected_count": 8}
+10.204300	-1
+10.204300	-1
+10.204999	888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 4}
+10.228000	-1
+10.238659	-1
+10.247800	-1
+10.247900	-1
+10.247900	-1
+10.247900	-1
+10.254500	-1
+10.295300	-1
+10.304300	-1
+10.304300	-1
+10.304500	-1
+10.306741	-1
+10.328000	-1
+10.338659	-1
+10.345918	888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 4}
+10.347800	-1
+10.347900	-1
+10.347900	-1
+10.347900	-1
+10.349145	888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 4}
+10.351900	888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 4}
+10.357200	1
+10.378000	-1
+10.406741	-1
+10.428000	-1
+10.428000	-1
+10.438659	-1
+10.438659	-888	{"type": "FEC", "strategy": "B", "block_id": 24, "protected_count": 8}
+10.445200	-1
+10.447800	-888	{"type": "FEC", "strategy": "B", "block_id": 24, "protected_count": 8}
+10.447800	-1
+10.447900	-1
+10.447900	-1
+10.447900	-1
+10.447900	-1
+10.447900	-1
+10.453400	1
+10.454300	-1
+10.471200	1
+10.538659	-1
+10.544400	1
+10.545200	-1
+10.547800	-1
+10.547900	-1
+10.547900	-1
+10.547900	-1
+10.547900	-1
+10.547900	-1
+10.547900	-1
+10.547900	-1
+10.554300	-1
+10.601500	1
+10.604300	-1
+10.605738	888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 9}
+10.647900	-1
+10.647900	-1
+10.647900	-1
+10.647900	-1
+10.647900	-1
+10.647900	-1
+10.647900	-1
+10.647900	-1
+10.647900	-1
+10.654300	-888	{"type": "FEC", "strategy": "B", "block_id": 27, "protected_count": 8}
+10.654300	-1
+10.654300	-1
+10.695200	-1
+10.697800	-1
+10.704300	-1
+10.707000	888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 9}
+10.722400	1
+10.747900	-1
+10.747900	-1
+10.747900	-1
+10.747900	-1
+10.747900	-1
+10.747900	-1
+10.754300	-888	{"type": "FEC", "strategy": "B", "block_id": 28, "protected_count": 10, "info": "Previous Block Repair"}
+10.754300	-1
+10.754300	-1
+10.754300	-1
+10.797800	-1
+10.797900	-1
+10.804300	-1
+10.836233	888	{"type": "FEC", "strategy": "B", "block_id": 12, "protected_count": 1}
+10.847800	-1
+10.847900	-888	{"type": "FEC", "strategy": "B", "block_id": 29, "protected_count": 5}
+10.847900	-1
+10.847900	-1
+10.847900	-1
+10.854300	-1
+10.854300	-1
+10.854300	-1
+10.854300	-1
+10.857500	1
+10.881743	888	{"type": "FEC", "strategy": "B", "block_id": 12, "protected_count": 1}
+10.891500	1
+10.891800	1
+10.892000	1
+10.897800	-1
+10.897900	-1
+10.897900	-1
+10.945200	-1
+10.953350	888	{"type": "FEC", "strategy": "B", "block_id": 12, "protected_count": 4}
+10.954300	-1
+10.954300	-1
+10.954300	-1
+10.954300	-1
+10.954300	-1
+10.959482	888	{"type": "FEC", "strategy": "B", "block_id": 12, "protected_count": 4}
+10.968700	1
+10.969700	1
+10.985268	888	{"type": "FEC", "strategy": "B", "block_id": 12, "protected_count": 6}
+10.997800	-1
+10.997800	-1
+10.997900	-1
+10.997900	-1
+10.997900	-1
+10.997900	-888	{"type": "FEC", "strategy": "B", "block_id": 31, "protected_count": 2}
+10.997900	-1
+11.031500	1
+11.054300	-1
+11.054300	-1
+11.054300	-1
+11.054300	-1
+11.054300	-1
+11.054300	-1
+11.072500	1
+11.086422	888	{"type": "FEC", "strategy": "B", "block_id": 12, "protected_count": 8}
+11.097800	-1
+11.097900	-1
+11.097900	-1
+11.097900	-1
+11.147900	-1
+11.154300	-1
+11.157921	888	{"type": "FEC", "strategy": "B", "block_id": 12, "protected_count": 8}
+11.178888	888	{"type": "FEC", "strategy": "B", "block_id": 12, "protected_count": 8}
+11.197800	-1
+11.197900	-1
+11.197900	-1
+11.197900	-1
+11.197900	-1
+11.197900	-1
+11.204300	-1
+11.204300	-1
+11.212433	888	{"type": "FEC", "strategy": "B", "block_id": 12, "protected_count": 8}
+11.235000	1
+11.247800	-1
+11.247900	-1
+11.254300	-1
+11.254300	-1
+11.257300	1
+11.269900	1
+11.290126	888	{"type": "FEC", "strategy": "B", "block_id": 13, "protected_count": 3}
+11.290126	1
+11.293140	1
+11.297800	-1
+11.297800	-1
+11.297900	-1
+11.297900	-1
+11.297900	-1
+11.297900	-1
+11.297900	-1
+11.304300	-1
+11.304300	-1
+11.343583	888	{"type": "FEC", "strategy": "B", "block_id": 13, "protected_count": 3}
+11.347900	-1
+11.397900	-1
+11.397900	-1
+11.397900	-1
+11.404300	-1
+11.404300	-1
+11.404300	-1
+11.404300	-1
+11.404300	-1
+11.407300	1
+11.420600	1
+11.426842	888	{"type": "FEC", "strategy": "B", "block_id": 13, "protected_count": 4}
+11.447900	-1
+11.447900	-1
+11.447900	-1
+11.451550	888	{"type": "FEC", "strategy": "B", "block_id": 13, "protected_count": 4}
+11.483800	1
+11.496371	888	{"type": "FEC", "strategy": "B", "block_id": 13, "protected_count": 3}
+11.497800	-1
+11.497800	-1
+11.497900	-1
+11.504300	-1
+11.504300	-1
+11.504300	-1
+11.504300	-1
+11.504300	-1
+11.520900	1
+11.547900	-1
+11.547900	-1
+11.547900	-1
+11.547900	-1
+11.554300	-1
+11.604300	-1
+11.604300	-1
+11.604300	-1
+11.647900	-1
+11.647900	-888	{"type": "FEC", "strategy": "B", "block_id": 37, "protected_count": 8}
+11.647900	-1
+11.654300	-1
+11.654300	-1
+11.656110	888	{"type": "FEC", "strategy": "B", "block_id": 13, "protected_count": 6}
+11.672300	1
+11.675700	1
+11.747900	-1
+11.747900	-1
+11.754300	-1
+11.754300	-1
+11.754300	-1
+11.754300	-1
+11.754300	-1
+11.792640	888	{"type": "FEC", "strategy": "B", "block_id": 13, "protected_count": 8}
+11.797900	-1
+11.797900	-1
+11.797900	-1
+11.847900	-1
+11.847900	-1
+11.847900	-1
+11.847900	-1
+11.847900	-888	{"type": "FEC", "strategy": "B", "block_id": 39, "protected_count": 5}
+11.854300	-1
+11.854300	-1
+11.854300	-1
+11.854300	-1
+11.854300	-888	{"type": "FEC", "strategy": "B", "block_id": 39, "protected_count": 10, "info": "Previous Block Repair"}
+11.854300	-1
+11.878700	1
+11.882600	1
+11.882900	1
+11.892100	1
+11.892300	1
+11.897900	-1
+11.897900	-1
+11.897900	-888	{"type": "FEC", "strategy": "B", "block_id": 39, "protected_count": 10, "info": "Previous Block Repair"}
+11.897900	-888	{"type": "FEC", "strategy": "B", "block_id": 39, "protected_count": 10, "info": "Previous Block Repair"}
+11.904300	-1
+11.954300	-1
+11.954300	-1
+11.954300	-1
+11.997900	-888	{"type": "FEC", "strategy": "B", "block_id": 39, "protected_count": 10, "info": "Previous Block Repair"}
+11.997900	-1
+11.997900	-1
+11.997900	-1
+12.004300	-1
+12.004300	-1
+12.007900	888	{"type": "FEC", "strategy": "B", "block_id": 14, "protected_count": 3}
+12.039143	888	{"type": "FEC", "strategy": "B", "block_id": 14, "protected_count": 3}
+12.054300	-1
+12.054300	-1
+12.054300	-1
+12.054300	-1
+12.082000	1
+12.082621	888	{"type": "FEC", "strategy": "B", "block_id": 14, "protected_count": 4}
+12.097900	-1
+12.104300	-1
+12.121600	1
+12.147900	-1
+12.147900	-1
+12.154300	-1
+12.154300	-1
+12.154300	-1
+12.154300	-1
+12.154300	-1
+12.154300	-1
+12.154300	-1
+12.175137	888	{"type": "FEC", "strategy": "B", "block_id": 14, "protected_count": 5}
+12.197900	-1
+12.204300	-1
+12.247900	-1
+12.247900	-1
+12.254300	-1
+12.254300	-1
+12.254300	-1
+12.254300	-1
+12.254300	-1
+12.254300	-1
+12.254300	-888	{"type": "FEC", "strategy": "B", "block_id": 43, "protected_count": 5}
+12.254300	-1
+12.254300	-1
+12.282413	888	{"type": "FEC", "strategy": "B", "block_id": 14, "protected_count": 5}
+12.285400	1
+12.295305	888	{"type": "FEC", "strategy": "B", "block_id": 14, "protected_count": 6}
+12.304300	-1
+12.331086	888	{"type": "FEC", "strategy": "B", "block_id": 14, "protected_count": 6}
+12.354300	-1
+12.354300	-1
+12.354300	-888	{"type": "FEC", "strategy": "B", "block_id": 43, "protected_count": 9}
+12.354300	-1
+12.354300	-1
+12.354300	-1
+12.354300	-1
+12.416272	888	{"type": "FEC", "strategy": "B", "block_id": 14, "protected_count": 6}
+12.418938	888	{"type": "FEC", "strategy": "B", "block_id": 14, "protected_count": 6}
+12.447900	-1
+12.454300	-1
+12.454300	-888	{"type": "FEC", "strategy": "B", "block_id": 44, "protected_count": 7}
+12.454300	-888	{"type": "FEC", "strategy": "B", "block_id": 44, "protected_count": 7}
+12.454300	-888	{"type": "FEC", "strategy": "B", "block_id": 44, "protected_count": 7}
+12.454300	-1
+12.454300	-1
+12.454300	-1
+12.454300	-1
+12.454300	-1
+12.454300	-1
+12.454300	-1
+12.488100	1
+12.488500	1
+12.504300	-1
+12.504300	-1
+12.504300	-1
+12.504300	-1
+12.504300	-1
+12.554300	-1
+12.554300	-1
+12.554300	-1
+12.554300	-1
+12.554300	-1
+12.554300	-1
+12.568440	888	{"type": "FEC", "strategy": "B", "block_id": 14, "protected_count": 8}
+12.572150	888	{"type": "FEC", "strategy": "B", "block_id": 14, "protected_count": 8}
+12.604300	-1
+12.604300	-1
+12.604300	-1
+12.604300	-1
+12.654300	-1
+12.654300	-1
+12.662800	1
+12.698700	1
+12.704300	-1
+12.704300	-1
+12.704300	-1
+12.704300	-1
+12.704300	-1
+12.704300	-1
+12.704300	-1
+12.704300	-1
+12.707100	1
+12.707200	1
+12.710700	1
+12.734900	1
+12.735100	1
+12.737836	888	{"type": "FEC", "strategy": "B", "block_id": 15, "protected_count": 7}
+12.754300	-1
+12.754300	-1
+12.754300	-1
+12.754300	-1
+12.804300	-1
+12.804300	-1
+12.804300	-1
+12.804300	-1
+12.804300	-1
+12.804300	-888	{"type": "FEC", "strategy": "B", "block_id": 48, "protected_count": 9}
+12.825300	1
+12.854300	-1
+12.854300	-1
+12.854300	-1
+12.857400	1
+12.904300	-1
+12.904300	-1
+12.904300	-1
+12.904300	-1
+12.946500	1
+12.946700	1
+12.954300	-1
+12.954300	-1
+12.954300	-1
+12.954300	-1
+12.963744	888	{"type": "FEC", "strategy": "B", "block_id": 15, "protected_count": 10, "info": "Previous Block Repair"}
+13.004300	-1
+13.004300	-1
+13.004300	-1
+13.004300	-1
+13.010600	1
+13.054300	-1
+13.054300	-1
+13.054300	-1
+13.054300	-1
+13.104300	-1
+13.104300	-1
+13.115781	888	{"type": "FEC", "strategy": "B", "block_id": 15, "protected_count": 10, "info": "Previous Block Repair"}
+13.143350	888	{"type": "FEC", "strategy": "B", "block_id": 15, "protected_count": 10, "info": "Previous Block Repair"}
+13.154300	-1
+13.154300	-1
+13.154300	-1
+13.154300	-1
+13.154300	-1
+13.154300	-1
+13.160101	888	{"type": "FEC", "strategy": "B", "block_id": 15, "protected_count": 10, "info": "Previous Block Repair"}
+13.204300	-1
+13.229339	888	{"type": "FEC", "strategy": "B", "block_id": 15, "protected_count": 10, "info": "Previous Block Repair"}
+13.254300	-1
+13.254300	-1
+13.254300	-1
+13.254300	-1
+13.304300	-1
+13.306713	888	{"type": "FEC", "strategy": "B", "block_id": 15, "protected_count": 10, "info": "Previous Block Repair"}
+13.321000	1
+13.321700	1
+13.354300	-1
+13.354300	-1
+13.354300	-1
+13.354300	-1
+13.404300	-1
+13.404300	-1
+13.404300	-1
+13.404300	-1
+13.404300	-1
+13.409653	888	{"type": "FEC", "strategy": "B", "block_id": 16, "protected_count": 2}
+13.454300	-1
+13.481223	888	{"type": "FEC", "strategy": "B", "block_id": 16, "protected_count": 2}
+13.481516	888	{"type": "FEC", "strategy": "B", "block_id": 16, "protected_count": 2}
+13.491017	888	{"type": "FEC", "strategy": "B", "block_id": 16, "protected_count": 2}
+13.504300	-1
+13.504300	-1
+13.504300	-1
+13.504300	-1
+13.504300	-1
+13.504300	-1
+13.504300	-1
+13.504300	-1
+13.511100	1
+13.554300	-1
+13.554300	-1
+13.554300	-888	{"type": "FEC", "strategy": "B", "block_id": 53, "protected_count": 7}
+13.563521	888	{"type": "FEC", "strategy": "B", "block_id": 16, "protected_count": 4}
+13.564762	888	{"type": "FEC", "strategy": "B", "block_id": 16, "protected_count": 4}
+13.579576	1
+13.604300	-888	{"type": "FEC", "strategy": "B", "block_id": 53, "protected_count": 7}
+13.604300	-1
+13.604300	-1
+13.604300	-1
+13.604300	-1
+13.604300	-1
+13.604300	-1
+13.604300	-1
+13.604300	-1
+13.644752	888	{"type": "FEC", "strategy": "B", "block_id": 16, "protected_count": 4}
+13.654300	-1
+13.654300	-1
+13.654300	-1
+13.704300	-1
+13.704300	-1
+13.712700	1
+13.713400	1
+13.720200	1
+13.744752	888	{"type": "FEC", "strategy": "B", "block_id": 16, "protected_count": 10, "info": "Previous Block Repair"}
+13.744752	1
+13.744752	1
+13.744752	1
+13.754300	-1
+13.754300	-1
+13.754300	-1
+13.754300	-1
+13.754300	-1
+13.754300	-1
+13.754300	-1
+13.813400	1
+13.813400	888	{"type": "FEC", "strategy": "B", "block_id": 17, "protected_count": 1}
+13.848124	888	{"type": "FEC", "strategy": "B", "block_id": 17, "protected_count": 1}
+13.854300	-1
+13.854300	-1
+13.854300	-1
+13.854300	-1
+13.854300	-1
+13.904300	-1
+13.904300	-1
+13.904300	-1
+13.904300	-1
+13.904300	-1
+13.920615	1
+13.954300	-1
+13.954300	-1
+13.954300	-1
+13.954300	-1
+14.004300	-1
+14.004300	-1
+14.004300	-1
+14.054300	-1
+14.054300	-1
+14.054300	-1
+14.054300	-1
+14.054300	-1
+14.054300	-1
+14.070200	1
+14.070200	888	{"type": "FEC", "strategy": "B", "block_id": 17, "protected_count": 3}
+14.070200	1
+14.070200	1
+14.070200	1
+14.070200	1
+14.070200	888	{"type": "FEC", "strategy": "B", "block_id": 17, "protected_count": 7}
+14.104300	-1
+14.104300	-1
+14.104300	-1
+14.154300	-1
+14.154300	-1
+14.154300	-1
+14.154300	-1
+14.172545	888	{"type": "FEC", "strategy": "B", "block_id": 17, "protected_count": 7}
+14.204300	-1
+14.204300	-1
+14.204300	-1
+14.204300	-1
+14.204300	-1
+14.254300	-1
+14.304300	-1
+14.304300	-1
+14.304300	-1
+14.304300	-1
+14.304300	-1
+14.304300	-1
+14.304300	-1
+14.304300	-1
+14.304300	-1
+14.304300	-1
+14.313570	888	{"type": "FEC", "strategy": "B", "block_id": 17, "protected_count": 7}
+14.321500	1
+14.354300	-1
+14.354300	-1
+14.354300	-1
+14.404300	-1
+14.404300	-1
+14.404300	-1
+14.404300	-1
+14.404300	-1
+14.404300	-1
+14.405600	888	{"type": "FEC", "strategy": "B", "block_id": 17, "protected_count": 8}
+14.407367	888	{"type": "FEC", "strategy": "B", "block_id": 17, "protected_count": 8}
+14.454300	-1
+14.504100	1
+14.504300	-1
+14.504300	-1
+14.504300	-1
+14.504300	-1
+14.504300	-1
+14.554300	-1
+14.554300	-1
+14.554300	-1
+14.554300	-1
+14.604300	-1
+14.604300	-1
+14.604300	-1
+14.604300	-1
+14.604300	-1
+14.604900	1
+14.631675	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 1}
+14.645800	1
+14.654300	-1
+14.654300	-1
+14.654300	-1
+14.654300	-1
+14.654300	-1
+14.654300	-888	{"type": "FEC", "strategy": "B", "block_id": 63, "protected_count": 1}
+14.654300	-1
+14.754300	-1
+14.754300	-1
+14.754300	-1
+14.754300	-1
+14.754300	-1
+14.754300	-1
+14.754300	-1
+14.754300	-888	{"type": "FEC", "strategy": "B", "block_id": 63, "protected_count": 9}
+14.754300	-888	{"type": "FEC", "strategy": "B", "block_id": 63, "protected_count": 9}
+14.754300	-1
+14.754300	-1
+14.754300	-1
+14.788279	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 2}
+14.804511	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 2}
+14.824400	1
+14.854300	-1
+14.854300	-1
+14.854300	-1
+14.854300	-1
+14.854300	-1
+14.854300	-1
+14.854300	-1
+14.854300	-1
+14.854300	-1
+14.854300	-1
+14.855000	1
+14.874132	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 3}
+14.904300	-1
+14.942200	1
+14.954300	-1
+14.954300	-1
+14.954300	-1
+14.954300	-1
+14.954300	-1
+14.954300	-1
+14.954300	-1
+15.004300	-1
+15.004300	-888	{"type": "FEC", "strategy": "B", "block_id": 66, "protected_count": 7}
+15.004300	-1
+15.004300	-1
+15.104300	-1
+15.104300	-1
+15.104300	-1
+15.104300	-1
+15.104300	-1
+15.104300	-1
+15.104300	-1
+15.154300	-1
+15.154300	-1
+15.165000	1
+15.204300	-1
+15.204300	-1
+15.204300	-1
+15.204300	-1
+15.204300	-1
+15.204300	-1
+15.204300	-1
+15.204300	-1
+15.204300	-1
+15.204300	-1
+15.204300	-1
+15.204300	-888	{"type": "FEC", "strategy": "B", "block_id": 68, "protected_count": 7}
+15.254300	-1
+15.254300	-1
+15.254300	-1
+15.288700	1
+15.301243	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 7}
+15.301243	1
+15.304300	-1
+15.304300	-1
+15.304300	-1
+15.304300	-1
+15.304300	-1
+15.304300	-1
+15.304300	-1
+15.354300	-1
+15.385470	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 7}
+15.389000	1
+15.404300	-1
+15.404300	-1
+15.404300	-1
+15.404300	-1
+15.404300	-1
+15.404300	-1
+15.404300	-1
+15.404300	-1
+15.454300	-1
+15.454300	-1
+15.459237	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 7}
+15.504300	-1
+15.504300	-1
+15.504300	-1
+15.504300	-1
+15.504300	-1
+15.504300	-1
+15.504300	-1
+15.554300	-1
+15.554300	-1
+15.554300	-1
+15.554300	-1
+15.554300	-1
+15.603088	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 7}
+15.603088	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 7}
+15.604300	-1
+15.604300	-1
+15.604300	-1
+15.604300	-1
+15.604300	-1
+15.604300	-888	{"type": "FEC", "strategy": "B", "block_id": 72, "protected_count": 3}
+15.604300	-1
+15.604300	-1
+15.604300	-1
+15.654300	-1
+15.654300	-1
+15.654300	-888	{"type": "FEC", "strategy": "B", "block_id": 72, "protected_count": 9}
+15.654300	-1
+15.654300	-1
+15.663992	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 7}
+15.677970	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 7}
+15.686289	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 7}
+15.700021	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 7}
+15.704300	-1
+15.704300	-1
+15.704300	-1
+15.704300	-1
+15.704300	-1
+15.704300	-1
+15.754300	-1
+15.754300	-1
+15.754300	-888	{"type": "FEC", "strategy": "B", "block_id": 73, "protected_count": 7}
+15.754300	-888	{"type": "FEC", "strategy": "B", "block_id": 73, "protected_count": 7}
+15.754300	-888	{"type": "FEC", "strategy": "B", "block_id": 73, "protected_count": 7}
+15.754300	-888	{"type": "FEC", "strategy": "B", "block_id": 73, "protected_count": 7}
+15.754300	-888	{"type": "FEC", "strategy": "B", "block_id": 73, "protected_count": 7}
+15.754300	-1
+15.804300	-1
+15.814488	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 7}
+15.854300	-1
+15.854300	-1
+15.854300	-1
+15.854300	-1
+15.854300	-1
+15.854300	-1
+15.854300	-1
+15.854300	-1
+15.854300	-1
+15.854300	-1
+15.854300	-1
+15.917200	1
+15.954300	-1
+15.954300	-1
+15.954300	-1
+15.954300	-1
+15.954300	-1
+15.954300	-1
+16.004300	-1
+16.004300	-1
+16.037280	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 9}
+16.037280	1
+16.054300	-1
+16.054300	-1
+16.067400	1
+16.104300	-1
+16.104300	-1
+16.104300	-1
+16.104300	-1
+16.104300	-1
+16.130200	1
+16.154300	-1
+16.204300	-1
+16.204300	-1
+16.204300	-1
+16.204300	-1
+16.204300	-1
+16.204300	-1
+16.204300	-1
+16.204300	-1
+16.304300	-1
+16.304300	-1
+16.304300	-1
+16.304300	-1
+16.304300	-888	{"type": "FEC", "strategy": "B", "block_id": 78, "protected_count": 3}
+16.304300	-1
+16.354300	-1
+16.354300	-1
+16.391227	888	{"type": "FEC", "strategy": "B", "block_id": 19, "protected_count": 2}
+16.404300	-1
+16.404300	-1
+16.404300	-1
+16.404300	-888	{"type": "FEC", "strategy": "B", "block_id": 78, "protected_count": 8}
+16.434300	1
+16.454300	-1
+16.454300	-1
+16.454300	-1
+16.504300	-1
+16.504300	-1
+16.504300	-1
+16.504300	-1
+16.504300	-1
+16.538400	1
+16.554300	-888	{"type": "FEC", "strategy": "B", "block_id": 79, "protected_count": 5}
+16.554300	-1
+16.554300	-1
+16.554300	-1
+16.554300	-1
+16.584200	1
+16.584200	1
+16.604300	-1
+16.604300	-1
+16.627581	888	{"type": "FEC", "strategy": "B", "block_id": 19, "protected_count": 4}
+16.654300	-1
+16.654300	-1
+16.654300	-1
+16.654300	-1
+16.654300	-1
+16.654300	-1
+16.688952	888	{"type": "FEC", "strategy": "B", "block_id": 19, "protected_count": 4}
+16.704300	-1
+16.754300	-1
+16.754300	-1
+16.754300	-888	{"type": "FEC", "strategy": "B", "block_id": 80, "protected_count": 6}
+16.754300	-1
+16.754300	-1
+16.754300	-1
+16.754300	-1
+16.754300	-1
+16.754300	-1
+16.754300	-888	{"type": "FEC", "strategy": "B", "block_id": 81, "protected_count": 3}
+16.754300	-1
+16.754300	-1
+16.769103	888	{"type": "FEC", "strategy": "B", "block_id": 19, "protected_count": 4}
+16.807297	888	{"type": "FEC", "strategy": "B", "block_id": 19, "protected_count": 4}
+16.854300	-1
+16.854300	-1
+16.854300	-1
+16.854300	-1
+16.854300	-1
+16.854300	-1
+16.854300	-1
+16.854300	-1
+16.854300	-888	{"type": "FEC", "strategy": "B", "block_id": 82, "protected_count": 4}
+16.854300	-1
+16.854300	-1
+16.854300	-888	{"type": "FEC", "strategy": "B", "block_id": 82, "protected_count": 6}
+16.854300	-1
+16.854300	-1
+16.854300	-888	{"type": "FEC", "strategy": "B", "block_id": 82, "protected_count": 6}
+16.854300	-888	{"type": "FEC", "strategy": "B", "block_id": 82, "protected_count": 6}
+16.895920	888	{"type": "FEC", "strategy": "B", "block_id": 19, "protected_count": 4}
+16.904300	-1
+16.954300	-1
+16.954300	-888	{"type": "FEC", "strategy": "B", "block_id": 82, "protected_count": 8}
+16.954300	-1
+16.954300	-1
+16.954300	-1
+16.954300	-1
+16.954300	-1
+16.954300	-1
+16.954300	-1
+16.954300	-1
+16.954300	-1
+16.954300	-1
+16.954300	-1
+16.954300	-1
+16.954300	-1
+17.004300	-1
+17.005800	1
+17.054300	-1
+17.054300	-888	{"type": "FEC", "strategy": "B", "block_id": 84, "protected_count": 2}
+17.054300	-888	{"type": "FEC", "strategy": "B", "block_id": 84, "protected_count": 2}
+17.054300	-888	{"type": "FEC", "strategy": "B", "block_id": 84, "protected_count": 2}
+17.054300	-1
+17.054300	-1
+17.054300	-1
+17.054300	-888	{"type": "FEC", "strategy": "B", "block_id": 84, "protected_count": 5}
+17.054300	-888	{"type": "FEC", "strategy": "B", "block_id": 84, "protected_count": 5}
+17.054300	-1
+17.054300	-1
+17.054300	-1
+17.060400	1
+17.061455	888	{"type": "FEC", "strategy": "B", "block_id": 19, "protected_count": 7}
+17.061455	1
+17.154300	-1
+17.154300	-1
+17.154300	-1
+17.154300	-1
+17.154300	-1
+17.154300	-1
+17.154300	-1
+17.154300	-1
+17.154300	-1
+17.154300	-1
+17.154300	-1
+17.154300	-1
+17.154300	-1
+17.154300	-1
+17.169128	888	{"type": "FEC", "strategy": "B", "block_id": 19, "protected_count": 7}
+17.204300	-1
+17.204300	-1
+17.254300	-1
+17.254300	-1
+17.254300	-1
+17.254300	-1
+17.254300	-1
+17.254300	-1
+17.254300	-1
+17.254300	-1
+17.254300	-1
+17.254300	-1
+17.254300	-1
+17.256900	1
+17.304300	-1
+17.354300	-1
+17.354300	-1
+17.354300	-1
+17.354300	-1
+17.354300	-1
+17.354300	-1
+17.354300	-1
+17.354300	-1
+17.354300	-1
+17.354300	-1
+17.354300	-1
+17.354300	-1
+17.359600	1
+17.383903	888	{"type": "FEC", "strategy": "B", "block_id": 19, "protected_count": 8}
+17.403703	888	{"type": "FEC", "strategy": "B", "block_id": 19, "protected_count": 8}
+17.404300	-1
+17.404300	-1
+17.404300	-1
+17.454300	-1
+17.454300	-1
+17.454300	-1
+17.454300	-1
+17.454300	-1
+17.454300	-1
+17.454300	-1
+17.454300	-1
+17.459920	888	{"type": "FEC", "strategy": "B", "block_id": 19, "protected_count": 8}
+17.474600	1
+17.474800	1
+17.504300	-1
+17.554300	-1
+17.554300	-1
+17.554300	-1
+17.554300	-1
+17.554300	-1
+17.554300	-1
+17.554300	-1
+17.554300	-1
+17.554300	-1
+17.554300	-1
+17.554300	-1
+17.563993	888	{"type": "FEC", "strategy": "B", "block_id": 20, "protected_count": 1}
+17.563993	1
+17.604300	-1
+17.652108	888	{"type": "FEC", "strategy": "B", "block_id": 20, "protected_count": 1}
+17.654300	-1
+17.654300	-1
+17.654300	-888	{"type": "FEC", "strategy": "B", "block_id": 91, "protected_count": 3}
+17.654300	-1
+17.654300	-1
+17.654300	-1
+17.695000	1
+17.695100	1
+17.704300	-1
+17.754300	-1
+17.754300	-1
+17.754300	-1
+17.754300	-1
+17.754300	-1
+17.754300	-1
+17.754300	-1
+17.754300	-1
+17.754300	-1
+17.754300	-888	{"type": "FEC", "strategy": "B", "block_id": 92, "protected_count": 5}
+17.754300	-1
+17.774900	1
+17.804300	-1
+17.812578	888	{"type": "FEC", "strategy": "B", "block_id": 20, "protected_count": 3}
+17.854300	-1
+17.854300	-1
+17.854300	-1
+17.854300	-1
+17.854300	-1
+17.854300	-1
+17.854300	-1
+17.854300	-1
+17.854300	-1
+17.854300	-1
+17.854300	-1
+17.854300	-1
+17.861771	888	{"type": "FEC", "strategy": "B", "block_id": 20, "protected_count": 3}
+17.937000	1
+17.937100	1
+17.937900	1
+17.938000	1
+17.938200	1
+17.938300	1
+17.954300	-1
+17.954300	-1
+17.954300	-1
+17.954300	-1
+17.954300	-1
+17.954300	-1
+17.954300	-1
+17.954300	-1
+17.954300	-1
+17.954300	-1
+17.954300	-1
+17.954300	-1
+17.990003	888	{"type": "FEC", "strategy": "B", "block_id": 20, "protected_count": 9}
+18.004300	-1
+18.004300	-1
+18.054300	-1
+18.054300	-1
+18.054300	-888	{"type": "FEC", "strategy": "B", "block_id": 95, "protected_count": 5}
+18.054300	-1
+18.054300	-1
+18.054300	-888	{"type": "FEC", "strategy": "B", "block_id": 95, "protected_count": 9}
+18.054300	-1
+18.054300	-1
+18.054300	-888	{"type": "FEC", "strategy": "B", "block_id": 95, "protected_count": 9}
+18.054300	-1
+18.067458	888	{"type": "FEC", "strategy": "B", "block_id": 20, "protected_count": 9}
+18.104300	-1
+18.104300	-1
+18.104300	-1
+18.127939	888	{"type": "FEC", "strategy": "B", "block_id": 20, "protected_count": 9}
+18.154300	-888	{"type": "FEC", "strategy": "B", "block_id": 96, "protected_count": 5}
+18.154300	-888	{"type": "FEC", "strategy": "B", "block_id": 96, "protected_count": 5}
+18.154300	-1
+18.154300	-1
+18.154300	-888	{"type": "FEC", "strategy": "B", "block_id": 96, "protected_count": 5}
+18.154300	-888	{"type": "FEC", "strategy": "B", "block_id": 96, "protected_count": 5}
+18.154300	-888	{"type": "FEC", "strategy": "B", "block_id": 96, "protected_count": 5}
+18.154300	-888	{"type": "FEC", "strategy": "B", "block_id": 96, "protected_count": 5}
+18.154300	-888	{"type": "FEC", "strategy": "B", "block_id": 96, "protected_count": 5}
+18.154300	-888	{"type": "FEC", "strategy": "B", "block_id": 96, "protected_count": 6}
+18.154300	-1
+18.179817	888	{"type": "FEC", "strategy": "B", "block_id": 20, "protected_count": 9}
+18.195542	888	{"type": "FEC", "strategy": "B", "block_id": 20, "protected_count": 9}
+18.204300	-888	{"type": "FEC", "strategy": "B", "block_id": 96, "protected_count": 6}
+18.204300	-1
+18.227095	888	{"type": "FEC", "strategy": "B", "block_id": 20, "protected_count": 9}
+18.254300	-888	{"type": "FEC", "strategy": "B", "block_id": 96, "protected_count": 6}
+18.254300	-1
+18.254300	-1
+18.254300	-1
+18.254300	-888	{"type": "FEC", "strategy": "B", "block_id": 96, "protected_count": 9}
+18.304300	-1
+18.319591	888	{"type": "FEC", "strategy": "B", "block_id": 20, "protected_count": 9}
+18.354300	-1
+18.354300	-1
+18.354300	-1
+18.354300	-1
+18.354300	-1
+18.354300	-1
+18.354300	-1
+18.393800	1
+18.394000	1
+18.404300	-1
+18.454300	-1
+18.454300	-1
+18.454300	-1
+18.454300	-1
+18.504300	-1
+18.504300	-1
+18.544000	1
+18.554300	-1
+18.554300	-1
+18.554300	-1
+18.554300	-1
+18.554300	-888	{"type": "FEC", "strategy": "B", "block_id": 99, "protected_count": 5}
+18.554300	-1
+18.554300	-888	{"type": "FEC", "strategy": "B", "block_id": 99, "protected_count": 5}
+18.554300	-888	{"type": "FEC", "strategy": "B", "block_id": 99, "protected_count": 5}
+18.557400	1
+18.591098	888	{"type": "FEC", "strategy": "B", "block_id": 21, "protected_count": 3}
+18.604300	-1
+18.604300	-1
+18.604300	-888	{"type": "FEC", "strategy": "B", "block_id": 98, "protected_count": 10, "info": "Previous Block Repair"}
+18.604300	-888	{"type": "FEC", "strategy": "B", "block_id": 99, "protected_count": 5}
+18.604300	-1
+18.654300	-1
+18.654300	-1
+18.654300	-1
+18.654300	-1
+18.654300	-1
+18.654300	-1
+18.654300	-1
+18.696530	888	{"type": "FEC", "strategy": "B", "block_id": 21, "protected_count": 3}
+18.704300	-1
+18.704300	-1
+18.704300	-1
+18.704300	-1
+18.704300	-888	{"type": "FEC", "strategy": "B", "block_id": 98, "protected_count": 10, "info": "Previous Block Repair"}
+18.704300	-888	{"type": "FEC", "strategy": "B", "block_id": 98, "protected_count": 10, "info": "Previous Block Repair"}
+18.754300	-1
+18.754300	-1
+18.754300	-1
+18.754300	-1
+18.754300	-1
+18.754300	-1
+18.754300	-1
+18.762500	1
+18.800860	888	{"type": "FEC", "strategy": "B", "block_id": 21, "protected_count": 4}
+18.804300	-1
+18.804300	-1
+18.804300	-1
+18.804300	-1
+18.804300	-1
+18.804300	-1
+18.804300	-1
+18.804300	-1
+18.854300	-1
+18.854300	-1
+18.854300	-1
+18.854300	-1
+18.854300	-1
+18.854300	-1
+18.854300	-1
+18.865447	888	{"type": "FEC", "strategy": "B", "block_id": 21, "protected_count": 5}
+18.865447	1
+18.904300	-1
+18.904300	-1
+18.904300	-1
+18.904300	-1
+18.904300	-1
+18.904300	-1
+18.904300	-1
+18.954300	1
+18.954300	-1
+18.954300	-1
+18.954300	-1
+18.954300	-1
+18.954300	-1
+18.954300	-1
+18.954300	-1
+18.975200	1
+18.976700	1
+19.053500	1
+19.054300	-1
+19.054300	-1
+19.054300	-1
+19.054300	-1
+19.054300	-1
+19.054300	-1
+19.054300	-1
+19.055500	1
+19.069062	888	{"type": "FEC", "strategy": "B", "block_id": 21, "protected_count": 10, "info": "Previous Block Repair"}
+19.069062	1
+19.104300	-1
+19.154300	-1
+19.154300	-1
+19.154300	-1
+19.154300	-1
+19.204300	-1
+19.204300	-1
+19.254300	-1
+19.254300	-1
+19.254300	-1
+19.284590	888	{"type": "FEC", "strategy": "B", "block_id": 22, "protected_count": 1}
+19.284590	1
+19.304300	-1
+19.305900	1
+19.306300	1
+19.353700	1
+19.354300	-1
+19.354300	-1
+19.354300	-1
+19.354300	-1
+19.384223	888	{"type": "FEC", "strategy": "B", "block_id": 22, "protected_count": 2}
+19.397327	888	{"type": "FEC", "strategy": "B", "block_id": 22, "protected_count": 2}
+19.404300	-1
+19.404300	-1
+19.454300	-1
+19.454300	-1
+19.454300	-1
+19.454300	-888	{"type": "FEC", "strategy": "B", "block_id": 106, "protected_count": 7}
+19.454300	-1
+19.454300	-1
+19.454300	-1
+19.454300	-1
+19.454300	-1
+19.454300	-1
+19.454300	-1
+19.504300	-1
+19.504300	-1
+19.554300	-1
+19.554300	-1
+19.554300	-1
+19.554300	-1
+19.554300	-1
+19.554300	-888	{"type": "FEC", "strategy": "B", "block_id": 108, "protected_count": 5}
+19.554300	-1
+19.554300	-1
+19.604300	-1
+19.654300	-1
+19.654300	-1
+19.654300	-1
+19.654300	-1
+19.704300	-1
+19.704300	-1
+19.704300	-1
+19.754300	-1
+19.754300	-1
+19.785300	1
+19.785500	1
+19.804300	-1
+19.804300	-1
+19.804300	-1
+19.804300	-1
+19.804300	-1
+19.904300	-1
+19.904300	-1
+19.904300	-888	{"type": "FEC", "strategy": "B", "block_id": 109, "protected_count": 10, "info": "Previous Block Repair"}
+19.904300	-1
+19.904300	-1
+19.904300	-1
+19.904300	-1
+19.904300	-1
+19.904300	-1
+19.935200	1
+19.995300	1
+20.004300	-1
+20.004300	-1
+20.004300	-1
+20.004300	-1
+20.004300	-1
+20.004300	-1
+20.104300	-1
+20.104300	-1
+20.104300	-888	{"type": "FEC", "strategy": "B", "block_id": 111, "protected_count": 8}
+20.104300	-888	{"type": "FEC", "strategy": "B", "block_id": 111, "protected_count": 8}
+20.104300	-1
+20.104300	-1
+20.104300	-888	{"type": "FEC", "strategy": "B", "block_id": 111, "protected_count": 8}
+20.104300	-888	{"type": "FEC", "strategy": "B", "block_id": 111, "protected_count": 8}
+20.145200	1
+20.154300	-1
+20.154300	-1
+20.204300	-888	{"type": "FEC", "strategy": "B", "block_id": 111, "protected_count": 8}
+20.204300	-1
+20.204300	-1
+20.204300	-1
+20.204300	-1
+20.204300	-888	{"type": "FEC", "strategy": "B", "block_id": 112, "protected_count": 2}
+20.204300	-1
+20.204300	-1
+20.204300	-1
+20.204300	-1
+20.304300	-1
+20.354300	-1
+20.401565	888	{"type": "FEC", "strategy": "B", "block_id": 22, "protected_count": 7}
+20.402200	-1
+20.402300	-1
+20.402400	-1
+20.402400	-1
+20.402400	-1
+20.406149	-888	{"type": "FEC", "strategy": "B", "block_id": 113, "protected_count": 3}
+20.406149	-1
+20.533760	-888	{"type": "FEC", "strategy": "B", "block_id": 113, "protected_count": 3}
+20.552500	-1
+20.610200	-1
+20.610300	-1
+20.615700	1
+20.615800	1
+20.749794	888	{"type": "FEC", "strategy": "B", "block_id": 22, "protected_count": 10, "info": "Previous Block Repair"}
+20.765500	1
+20.820100	-1
+20.820200	-1
+20.820200	-1
+20.820300	-1
+20.820300	-1
+20.820300	-1
+20.820400	-1
+20.820400	-1
+20.825800	1
+20.826100	1
+20.826400	1
+20.863880	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 3}
+20.889629	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 3}
+20.954884	888	{"type": "FEC", "strategy": "B", "block_id": 23, "protected_count": 4}
+20.954884	1
+20.976700	1
+20.979955	888	{"type": "FEC", "strategy": "B", "block_id": 23, "protected_count": 4}
+21.193400	-1
+21.196541	888	{"type": "FEC", "strategy": "B", "block_id": 23, "protected_count": 4}
+21.423500	-1
+21.437700	-1
+21.437800	-1
+21.437800	-1
+21.438700	1
+21.446200	1
+21.573900	1
+21.587600	-1
+21.611359	888	{"type": "FEC", "strategy": "B", "block_id": 23, "protected_count": 7}
+21.696300	1
+21.723982	888	{"type": "FEC", "strategy": "B", "block_id": 23, "protected_count": 8}
+22.010031	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 9}
+22.192509	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 9}
+22.247600	-1
+22.250900	1
+22.252679	888	{"type": "FEC", "strategy": "B", "block_id": 23, "protected_count": 10, "info": "Previous Block Repair"}
+22.252679	1
+22.380533	888	{"type": "FEC", "strategy": "B", "block_id": 23, "protected_count": 10, "info": "Previous Block Repair"}
+22.401000	1
+22.446820	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 10, "info": "Previous Block Repair"}
+22.459561	888	{"type": "FEC", "strategy": "B", "block_id": 23, "protected_count": 10, "info": "Previous Block Repair"}
+22.465400	-1
+22.468700	1
+22.468800	1
+22.675742	-888	{"type": "FEC", "strategy": "B", "block_id": 115, "protected_count": 1}
+22.856600	-1
+22.856700	-1
+22.856800	-1
+22.856800	-1
+22.856800	-1
+22.856900	-1
+22.862700	1
+23.012500	1
+23.050146	888	{"type": "FEC", "strategy": "B", "block_id": 24, "protected_count": 4}
+23.075900	-1
+23.076000	-1
+23.076000	-1
+23.076000	-1
+23.076100	-1
+23.076100	-1
+23.081900	1
+23.142782	-888	{"type": "FEC", "strategy": "B", "block_id": 116, "protected_count": 3}
+23.231800	1
+23.239410	-888	{"type": "FEC", "strategy": "B", "block_id": 116, "protected_count": 3}
+23.335552	888	{"type": "FEC", "strategy": "B", "block_id": 24, "protected_count": 6}
+23.441600	-1
+23.441700	-1
+23.725300	-1
+23.725400	-1
+23.728100	1
+23.728200	1
+23.728300	1
+23.829000	1
+23.861958	-888	{"type": "FEC", "strategy": "B", "block_id": 116, "protected_count": 7}
+23.877193	-888	{"type": "FEC", "strategy": "B", "block_id": 116, "protected_count": 7}
+23.928429	888	{"type": "FEC", "strategy": "B", "block_id": 25, "protected_count": 1}
+23.935600	-1
+23.935600	-1
+23.978800	1
+24.058980	888	{"type": "FEC", "strategy": "B", "block_id": 25, "protected_count": 1}
+24.081100	1
+24.081200	1
+24.095400	1
+24.098430	888	{"type": "FEC", "strategy": "B", "block_id": 25, "protected_count": 5}
+24.098430	1
+24.100700	1
+24.106400	1
+24.106600	1
+24.106700	1
+24.145400	-1
+24.145500	-1
+24.158980	1
+24.158980	1
+24.159809	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 1}
+24.181100	1
+24.181200	1
+24.195400	1
+24.198430	1
+24.198430	1
+24.200700	1
+24.200700	1
+24.206400	1
+24.206600	1
+24.206700	1
+24.231100	1
+24.236616	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 1}
+24.256500	1
+24.256600	1
+24.256600	1
+24.256700	1
+24.258980	1
+24.258980	1
+24.281100	1
+24.281200	1
+24.298430	1
+24.298430	1
+24.300700	1
+24.300700	1
+24.306400	1
+24.306600	1
+24.306700	1
+24.356500	1
+24.356500	1
+24.356600	1
+24.359100	-1
+24.445400	1
+24.540569	888	{"type": "FEC", "strategy": "B", "block_id": 29, "protected_count": 1}
+24.556400	1
+24.609700	-1
+24.609700	-1
+24.609800	-1
+24.609800	-1
+24.609900	-1
+24.759800	1

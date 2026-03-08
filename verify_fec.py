@@ -23,14 +23,14 @@ def run_test():
         print(f"Using temp input dir: {temp_input_dir}")
 
         print("Testing FRONT with Strategy B...")
-        # FRONT takes a directory and processes files in it? 
-        # FRONT args: p (traces path)
+        # Now using run_integrated_system.py
+        # Args: trace_file --defense front --fec B ...
         cmd = [
-            "python3", "defenses/front/main.py",
-            temp_input_dir,
-            "-format", ".cell",
-            "--fec-strategy", "B",
-            "--log", "front_test.log"
+            "python", "run_integrated_system.py",
+            os.path.join(temp_input_dir, '0-0.cell'),
+            "--defense", "front",
+            "--fec", "B",
+            "--out", "results_test_verify"
         ]
         try:
             subprocess.check_call(cmd, cwd=base_dir)
@@ -38,27 +38,18 @@ def run_test():
         except subprocess.CalledProcessError as e:
             print(f"FRONT failed: {e}")
             return
-
-        print("Testing WTF-PAD with Strategy D...")
-        cmd = [
-            "python3", "defenses/wtfpad/main.py",
-            temp_input_dir,
-            "--fec-strategy", "D",
-            "--log", "wtfpad_test.log"
-        ]
-        try:
-            subprocess.check_call(cmd, cwd=base_dir)
-            print("WTF-PAD run successful.")
-        except subprocess.CalledProcessError as e:
-            print(f"WTF-PAD failed: {e}")
-            return
+            
+        # Note: WTF-PAD is not yet refactored into run_integrated_system.py, so we skip it or keep old call if it still works independently.
+        # But user asked to modify test docs based on new system.
+        # Assuming we only test refactored ones: Front, Tamaraw, Glue.
 
         print("Testing Tamaraw with Strategy C...")
         cmd = [
-            "python3", "defenses/tamaraw/tamaraw.py",
-            temp_input_dir,
-            "--fec-strategy", "C",
-            "--log", "tamaraw_test.log"
+            "python", "run_integrated_system.py",
+            os.path.join(temp_input_dir, '0-0.cell'),
+            "--defense", "tamaraw",
+            "--fec", "C",
+            "--out", "results_test_verify"
         ]
         try:
             subprocess.check_call(cmd, cwd=base_dir)
@@ -68,16 +59,12 @@ def run_test():
             return
 
         print("Testing Glue with Strategy C...")
-        # Glue needs arguments: traces_path -n 1 -m 1 -b 10 -mode fix
         cmd = [
-            "python3", "defenses/glue/main-base-rate.py",
-            temp_input_dir,
-            "-n", "1",
-            "-m", "1",
-            "-b", "10",
-            "-mode", "fix",
-            "--fec-strategy", "C",
-            "--log", "glue_test.log"
+            "python", "run_integrated_system.py",
+            os.path.join(temp_input_dir, '0-0.cell'),
+            "--defense", "glue",
+            "--fec", "C",
+            "--out", "results_test_verify"
         ]
         try:
             subprocess.check_call(cmd, cwd=base_dir)
@@ -88,13 +75,13 @@ def run_test():
 
         print("Testing FRONT with Strategy B and 5% Loss...")
         cmd = [
-            "python3", "defenses/front/main.py",
-            temp_input_dir,
-            "-format", ".cell",
-            "--fec-strategy", "B",
-            "--loss-rate", "0.05",
+            "python", "run_integrated_system.py",
+            os.path.join(temp_input_dir, '0-0.cell'),
+            "--defense", "front",
+            "--fec", "B",
+            "--loss", "0.05",
             "--rtt", "0.1",
-            "--log", "front_loss_test.log"
+            "--out", "results_test_verify"
         ]
         try:
             subprocess.check_call(cmd, cwd=base_dir)

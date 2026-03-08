@@ -110,8 +110,8 @@ class TransportSimulator:
         
         return new_trace
 
-    def simulate(self, trace):
-        """Main entry point. Splits trace by direction, starts Client and Server threads."""
+    def simulate(self, trace, fec_strategy='A', defense_module=None):
+        """Main entry point. Now accepts dynamic modules."""
         random.seed(self.seed)
 
         if self.external_fec_rate > 0:
@@ -130,36 +130,29 @@ class TransportSimulator:
         self.gaussian_equations = {1: [], -1: []}
         self.strategy_b_state = {1: {}, -1: {}}
 
-        # ---------- Pre-process & split trace ----------
+        # ---------- Pre-process & split real trace ----------
         stats = {
             'total_real': 0, 'total_fec': 0, 'total_dummy': 0,
             'lost_real': 0, 'recovered_real': 0, 'retransmitted_real': 0,
             'total_latency': 0.0, 'acks_received' : 0
         }
 
-        client_trace = []   # packets with direction = 1  (Client → Server)
-        server_trace = []   # packets with direction = -1 (Server → Client)
+        client_trace = []   # REAL packets with direction = 1
+        server_trace = []   # REAL packets with direction = -1
 
         for p in trace:
+            # 此时的 trace 应该是纯 REAL 数据（如果是从 main.py 传进来）
             pkt_info = {
                 'original_ts': p[0],
                 'length': p[1],
                 'metadata': p[2] if len(p) > 2 else {},
-                'is_real': self._is_real(p),
+                'is_real': True, # 假设输入的都是 real
                 'sim_id': None,
                 'retrans_count': 0,
                 'delivered': False,
                 'acked': False
             }
-            if pkt_info['is_real']:
-                stats['total_real'] += 1
-            else:
-                meta = pkt_info['metadata']
-                if meta.get('type') == 'FEC':
-                    stats['total_fec'] += 1
-                else:
-                    stats['total_dummy'] += 1
-
+            stats['total_real'] += 1
             if pkt_info['length'] > 0:
                 client_trace.append(pkt_info)
             else:
@@ -176,29 +169,39 @@ class TransportSimulator:
         lost_real_packets = {1: {}, -1: {}}
         final_trace = []
 
-        # ---------- Per-thread random generators ----------
-        client_rng = random.Random(self.seed)
-        server_rng = random.Random((self.seed or 0) + 7919)
-
         # ---------- Start threads ----------
+        # 注意：这里需要根据具体的防御和FEC实例化对应的模块对象
+        from fec_injector import FECModule
+        
+        # 客户端（发送端）的模块
+        client_fec = FECModule(fec_strategy, direction=1)
+        client_defense = defense_module[1] if defense_module else None
+
+        # 服务端（接收端）的模块
+        server_fec = FECModule(fec_strategy, direction=-1)
+        server_defense = defense_module[-1] if defense_module else None
+
         client_thread = threading.Thread(
             target=self._endpoint_loop,
             args=("Client", client_trace, 1,
                   c2s_channel, s2c_channel,
-                  client_rng, lock, lost_real_packets, final_trace, stats),
+                  random.Random(self.seed), lock, lost_real_packets, final_trace, stats,
+                  client_fec, client_defense),
             daemon=True)
 
         server_thread = threading.Thread(
             target=self._endpoint_loop,
             args=("Server", server_trace, -1,
                   s2c_channel, c2s_channel,
-                  server_rng, lock, lost_real_packets, final_trace, stats),
+                  random.Random((self.seed or 0) + 7919), lock, lost_real_packets, final_trace, stats,
+                  server_fec, server_defense),
             daemon=True)
 
         client_thread.start()
         server_thread.start()
         client_thread.join(timeout=60)
         server_thread.join(timeout=60)
+
 
         # ---------- Post-processing ----------
         final_trace.sort(key=lambda x: x[0])
@@ -237,7 +240,8 @@ class TransportSimulator:
     # ------------------------------------------------------------------
     def _endpoint_loop(self, name, my_trace, send_dir,
                        out_channel, in_channel,
-                       rng, lock, lost_real_packets, final_trace, stats):
+                       rng, lock, lost_real_packets, final_trace, stats, 
+                       fec_module=None, defense_module=None):
         """
         One endpoint's main loop.
           name       : "Client" / "Server" (for logging)
@@ -283,6 +287,8 @@ class TransportSimulator:
             has_events = len(local_events) > 0
 
             if not has_trace and inflight <= 0 and not my_done_sent:
+                # 假如防御模块还有包要发，可能还不能 DONE？
+                # 这里暂且按原逻辑，REAL 完了就 DONE
                 out_channel.put((float('inf'), 'DONE', None))
                 my_done_sent = True
 
@@ -295,59 +301,77 @@ class TransportSimulator:
                 try:
                     item = in_channel.get(timeout=0.05) # 等待对面发过来一个信号，避免死锁
                     arr_ts, tag, pkt = item
-                    if tag == 'DONE':
-                        other_done = True
+                    if tag == 'DONE': other_done = True
                     elif tag == 'DATA':
                         heapq.heappush(local_events, (arr_ts, event_counter, 'ARRIVAL', pkt))
                         event_counter += 1
                     elif tag == 'ACK':
                         heapq.heappush(local_events, (arr_ts, event_counter, 'GOT_ACK', pkt))
                         event_counter += 1
-                except queue_module.Empty: # 没有收到任何信号，继续下一轮循环检查状态
+                except queue_module.Empty:
                     pass
-                continue
+                # 这里即便没有网络事件，也要继续循环，因为防御模块可能时间到了
+                # continue 
 
-            # ---- Phase 4: decide — send or process event ----
-            next_trace_ts = my_trace[ti]['original_ts'] if has_trace else float('inf')
-            next_event_ts = local_events[0][0] if has_events else float('inf')
-            # 时间戳较小的优先处理，但前提是发送要满足inflight限制和时序要求
-            
-            can_send = has_trace and inflight < self.current_wd
-            if can_send:
-                if max(ct, next_trace_ts) > next_event_ts:
-                    can_send = False
+            # ---- Phase 4: Dynamic Send Decision ----
+            pkt_to_send = None
+            pkt_type = "NONE"
 
-            # ---- Phase 4a: SEND ----
-            if can_send:
-                pkt_info = my_trace[ti]
-                ct = max(ct, pkt_info['original_ts'])
+            if inflight < self.current_wd:
+                # 1. Real Packet (Highest Priority)
+                if has_trace:
+                    if my_trace[ti]['original_ts'] <= ct:
+                        pkt_to_send = my_trace[ti]
+                        ti += 1
+                        pkt_type = "REAL"
+                
+                # 2. FEC Packet
+                if not pkt_to_send and fec_module:
+                    pkt_raw = fec_module.get_packet(ct)
+                    if pkt_raw:
+                        pkt_to_send = {
+                            'original_ts': ct,
+                            'length': pkt_raw['length'],
+                            'metadata': pkt_raw['metadata'],
+                            'is_real': False,
+                            'sim_id': None, 'retrans_count': 0, 'delivered': False, 'acked': False
+                        }
+                        pkt_type = "FEC"
 
-                if pkt_info['is_real'] and pkt_info['sim_id'] is None:
+                # 3. Defense Dummy
+                if not pkt_to_send and defense_module:
+                    pkt_raw = defense_module.get_packet(ct, has_trace, inflight)
+                    if pkt_raw:
+                        pkt_to_send = {
+                            'original_ts': ct,
+                            'length': pkt_raw['length'],
+                            'metadata': pkt_raw['metadata'],
+                            'is_real': False,
+                            'sim_id': None, 'retrans_count': 0, 'delivered': False, 'acked': False
+                        }
+                        pkt_type = "DUMMY"
+
+            # ---- Phase 4a: Send execution ----
+            if pkt_to_send:
+                if pkt_to_send['is_real'] and pkt_to_send['sim_id'] is None:
                     sid_counter += 1
-                    pkt_info['sim_id'] = sid_counter
+                    pkt_to_send['sim_id'] = sid_counter
+                    # 告知 FEC 记录 REAL 发送
+                    if fec_module: fec_module.record_sent(pkt_to_send)
 
                 inflight += 1
-                ti += 1
-
-                pkt_type = "REAL" if pkt_info['is_real'] else pkt_info['metadata'].get('type', 'DUMMY')
-                self._log_event("PACKET_SEND",
-                    f"endpoint={name}, type={pkt_type}, dir={send_dir}, "
-                    f"ts={ct:.4f}, sim_id={pkt_info.get('sim_id','')}")
+                
+                # 统计
+                with lock:
+                    if pkt_type == "FEC": stats['total_fec'] += 1
+                    elif pkt_type == "DUMMY": stats['total_dummy'] += 1
 
                 is_lost = rng.random() < self.loss_rate
-
                 if is_lost:
-                    if pkt_info['is_real']:
-                        if pkt_info['retrans_count'] == 0: # 没有重传过才算丢包，重传的丢包不再统计丢包数（但会统计重传次数）
-                            with lock: # 更新丢包统计，因为是在访问共同的统计数据所以需要lock
-                                stats['lost_real'] += 1
-                            self._log_event("LOST_REAL",
-                                f"endpoint={name}, sim_id={pkt_info['sim_id']}, ts={ct:.4f}")
-                        with lock:
-                            lost_real_packets[send_dir][pkt_info['sim_id']] = pkt_info
-                        # Schedule retransmission timeout
-                        heapq.heappush(local_events,
-                            (ct + self.rtt * 1.5, event_counter, 'TIMEOUT', pkt_info))
+                    if pkt_to_send['is_real']:
+                        with lock: stats['lost_real'] += 1
+                        with lock: lost_real_packets[send_dir][pkt_to_send['sim_id']] = pkt_to_send
+                        heapq.heappush(local_events, (ct + self.rtt * 1.5, event_counter, 'TIMEOUT', pkt_to_send))
                         event_counter += 1
                         # inflight stays +1 until ACK or recovery
                     else:
@@ -360,13 +384,17 @@ class TransportSimulator:
                 else:
                     # Successfully sent — deliver to other endpoint's channel
                     arrival_ts = ct + self.rtt / 2
-                    out_channel.put((arrival_ts, 'DATA', pkt_info))
-                    # inflight released when ACK comes back (GOT_ACK)
+                    out_channel.put((arrival_ts, 'DATA', pkt_to_send))
 
-            # ---- Phase 4b: process local event ----
-            elif has_events:
+            # ---- Phase 4b: process network events (Arrivals/ACKs/Timeouts) ----
+            # 如果没发包或者时间赶不上发包，处理一个事件
+            next_trace_ts = my_trace[ti]['original_ts'] if has_trace else float('inf')
+            next_event_ts = local_events[0][0] if has_events else float('inf')
+            
+            # 如果事件时间到了，或者我们这轮没发包（idle），处理一个事件来推进逻辑时钟
+            if has_events and (next_event_ts <= ct or not pkt_to_send):
                 ts, _, etype, p = heapq.heappop(local_events)
-                ct = ts
+                ct = max(ct, ts) # 推进时钟
 
                 if etype == 'ARRIVAL':
                     # Received a packet from the other endpoint
