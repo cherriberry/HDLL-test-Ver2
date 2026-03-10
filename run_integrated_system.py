@@ -30,6 +30,7 @@ try:
     from front.front_core import FrontDefense
     from tamaraw.tamaraw_core import TamarawDefense
     from glue.glue_core import GlueDefense
+    from wtfpad.wtfpad_core import WtfpadDefense
 except ImportError as e:
     logger.error(f"Failed to import defense core modules: {e}")
     sys.exit(1)
@@ -103,6 +104,8 @@ def run_system(trace_path, defense_name, defense_config, fec_strategy, net_confi
         defense_instance = TamarawDefense(defense_config)
     elif defense_name == 'glue':
         defense_instance = GlueDefense(defense_config)
+    elif defense_name == 'wtfpad':
+        defense_instance = WtfpadDefense(defense_config)
     else:
         logger.error(f"Unknown defense type: {defense_name}")
         return
@@ -160,6 +163,12 @@ def run_system(trace_path, defense_name, defense_config, fec_strategy, net_confi
                   if isinstance(pkt[2], dict) and (pkt[2].get('type') == 'dummy' or pkt[2].get('is_dummy')):
                        is_dummy = True
                        drop_if_empty = pkt[2].get('drop_if_empty', False)
+
+        elif defense_name == 'wtfpad':
+             # wtfpad_core returns [time, length, is_dummy=True/False]
+             if len(pkt) > 2 and pkt[2] is True:
+                  is_dummy = True
+
 
         # Metadata holder
         meta = {}
@@ -236,7 +245,7 @@ def main():
     parser.add_argument('trace_path', help="Path to the cell trace file")
     
     # Defense Args
-    parser.add_argument('--defense', choices=['front', 'tamaraw', 'glue'], required=True)
+    parser.add_argument('--defense', choices=['front', 'tamaraw', 'glue', 'wtfpad'], required=True)
     
     # Config specific args
     parser.add_argument('--padl', type=int, default=50, help="Tamaraw Padding Length")

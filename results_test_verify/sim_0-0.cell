@@ -1,0 +1,1783 @@
+0.000000	1	{"is_dummy": false, "fec_strategy": "B"}
+0.251600	1	{"is_dummy": false, "fec_strategy": "B"}
+0.411709	888	{"type": "FEC", "strategy": "B", "block_id": 0, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+0.469500	-1	{"is_dummy": false, "fec_strategy": "B"}
+0.471800	1	{"is_dummy": false, "fec_strategy": "B"}
+0.471900	1	{"is_dummy": false, "fec_strategy": "B"}
+0.727700	-1	{"is_dummy": false, "fec_strategy": "B"}
+0.731300	1	{"is_dummy": false, "fec_strategy": "B"}
+0.731400	1	{"is_dummy": false, "fec_strategy": "B"}
+0.975000	-1	{"is_dummy": false, "fec_strategy": "B"}
+0.975100	-1	{"is_dummy": false, "fec_strategy": "B"}
+0.975100	-1	{"is_dummy": false, "fec_strategy": "B"}
+0.975100	-1	{"is_dummy": false, "fec_strategy": "B"}
+0.975200	-1	{"is_dummy": false, "fec_strategy": "B"}
+0.975200	-1	{"is_dummy": false, "fec_strategy": "B"}
+0.975200	-1	{"is_dummy": false, "fec_strategy": "B"}
+1.184900	-1	{"is_dummy": false, "fec_strategy": "B"}
+1.191500	1	{"is_dummy": false, "fec_strategy": "B"}
+1.191700	1	{"is_dummy": false, "fec_strategy": "B"}
+1.402600	-1	{"is_dummy": false, "fec_strategy": "B"}
+1.402700	-1	{"is_dummy": false, "fec_strategy": "B"}
+1.402700	-1	{"is_dummy": false, "fec_strategy": "B"}
+1.402800	-1	{"is_dummy": false, "fec_strategy": "B"}
+1.402800	-1	{"is_dummy": false, "fec_strategy": "B"}
+1.402800	-1	{"is_dummy": false, "fec_strategy": "B"}
+1.402800	-1	{"is_dummy": false, "fec_strategy": "B"}
+1.407700	1	{"is_dummy": false, "fec_strategy": "B"}
+1.412800	1	{"is_dummy": false, "fec_strategy": "B"}
+1.482980	-888	{"type": "FEC", "strategy": "B", "block_id": 1, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+1.663200	1	{"is_dummy": false, "fec_strategy": "B"}
+1.707755	-888	{"type": "FEC", "strategy": "B", "block_id": 1, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+1.768151	-888	{"type": "FEC", "strategy": "B", "block_id": 1, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+2.116100	-1	{"is_dummy": false, "fec_strategy": "B"}
+2.214231	888	{"type": "FEC", "strategy": "B", "block_id": 1, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+2.252670	888	{"type": "FEC", "strategy": "B", "block_id": 1, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+2.314700	-1	{"is_dummy": false, "fec_strategy": "B"}
+2.314800	-1	{"is_dummy": false, "fec_strategy": "B"}
+2.314800	-1	{"is_dummy": false, "fec_strategy": "B"}
+2.314800	-1	{"is_dummy": false, "fec_strategy": "B"}
+2.314900	-1	{"is_dummy": false, "fec_strategy": "B"}
+2.326800	-1	{"is_dummy": false, "fec_strategy": "B"}
+2.327000	1	{"is_dummy": false, "fec_strategy": "B"}
+2.536700	-1	{"is_dummy": false, "fec_strategy": "B"}
+2.658289	-888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+2.772800	1	{"is_dummy": false, "fec_strategy": "B"}
+2.860400	-1	{"is_dummy": false, "fec_strategy": "B"}
+2.950300	1	{"is_dummy": false, "fec_strategy": "B"}
+3.023700	1	{"is_dummy": false, "fec_strategy": "B"}
+3.052600	1	{"is_dummy": false, "fec_strategy": "B"}
+3.068613	888	{"type": "FEC", "strategy": "B", "block_id": 1, "protected_count": 6, "is_dummy": true, "fec_strategy": "B"}
+3.074900	1	{"is_dummy": false, "fec_strategy": "B"}
+3.194800	-1	{"is_dummy": false, "fec_strategy": "B"}
+3.196100	1	{"is_dummy": false, "fec_strategy": "B"}
+3.196200	1	{"is_dummy": false, "fec_strategy": "B"}
+3.200700	1	{"is_dummy": false, "fec_strategy": "B"}
+3.269380	888	{"type": "FEC", "strategy": "B", "block_id": 1, "protected_count": 10, "info": "Previous Block Repair", "is_dummy": true, "fec_strategy": "B"}
+3.303100	1	{"is_dummy": false, "fec_strategy": "B"}
+3.325300	1	{"is_dummy": false, "fec_strategy": "B"}
+3.397400	-1	{"is_dummy": false, "fec_strategy": "B"}
+3.398000	1	{"is_dummy": false, "fec_strategy": "B"}
+3.551004	888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+3.611134	-888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 8, "is_dummy": true, "fec_strategy": "B"}
+3.640200	-1	{"is_dummy": false, "fec_strategy": "B"}
+3.640300	-1	{"is_dummy": false, "fec_strategy": "B"}
+3.643600	1	{"is_dummy": false, "fec_strategy": "B"}
+3.643700	1	{"is_dummy": false, "fec_strategy": "B"}
+3.646300	1	{"is_dummy": false, "fec_strategy": "B"}
+3.646400	1	{"is_dummy": false, "fec_strategy": "B"}
+3.651570	-888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 10, "info": "Previous Block Repair", "is_dummy": true, "fec_strategy": "B"}
+4.009277	888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+4.150590	888	{"type": "FEC", "strategy": "B", "block_id": 2, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+4.239000	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.239100	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.239100	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.239100	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.239200	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.239200	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.239200	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.239300	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.239500	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.239500	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.239700	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.239700	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.239700	1	{"is_dummy": false, "fec_strategy": "B"}
+4.239800	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.239800	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.239900	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.239900	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.239900	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.246600	1	{"is_dummy": false, "fec_strategy": "B"}
+4.253800	1	{"is_dummy": false, "fec_strategy": "B"}
+4.254500	1	{"is_dummy": false, "fec_strategy": "B"}
+4.254700	1	{"is_dummy": false, "fec_strategy": "B"}
+4.257700	1	{"is_dummy": false, "fec_strategy": "B"}
+4.257800	1	{"is_dummy": false, "fec_strategy": "B"}
+4.258700	1	{"is_dummy": false, "fec_strategy": "B"}
+4.259400	1	{"is_dummy": false, "fec_strategy": "B"}
+4.277400	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.277500	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.277600	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.277600	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.277700	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.277700	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.277700	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.284800	1	{"is_dummy": false, "fec_strategy": "B"}
+4.286000	1	{"is_dummy": false, "fec_strategy": "B"}
+4.352016	-888	{"type": "FEC", "strategy": "B", "block_id": 5, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+4.441600	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.441700	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.441700	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.441800	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.441800	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.441900	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.441900	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.444600	1	{"is_dummy": false, "fec_strategy": "B"}
+4.447500	1	{"is_dummy": false, "fec_strategy": "B"}
+4.463487	888	{"type": "FEC", "strategy": "B", "block_id": 3, "protected_count": 10, "info": "Previous Block Repair", "is_dummy": true, "fec_strategy": "B"}
+4.509900	1	{"is_dummy": false, "fec_strategy": "B"}
+4.510300	1	{"is_dummy": false, "fec_strategy": "B"}
+4.535900	1	{"is_dummy": false, "fec_strategy": "B"}
+4.572405	888	{"type": "FEC", "strategy": "B", "block_id": 4, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+4.583150	-888	{"type": "FEC", "strategy": "B", "block_id": 6, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+4.698300	1	{"is_dummy": false, "fec_strategy": "B"}
+4.732669	-888	{"type": "FEC", "strategy": "B", "block_id": 6, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+4.735000	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.788081	888	{"type": "FEC", "strategy": "B", "block_id": 4, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+4.831500	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.831600	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.831600	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.831700	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.831700	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.831700	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.831800	-1	{"is_dummy": false, "fec_strategy": "B"}
+4.834500	1	{"is_dummy": false, "fec_strategy": "B"}
+4.836600	1	{"is_dummy": false, "fec_strategy": "B"}
+4.881475	888	{"type": "FEC", "strategy": "B", "block_id": 4, "protected_count": 6, "is_dummy": true, "fec_strategy": "B"}
+5.009800	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.009900	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.010000	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.010000	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.010100	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.010100	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.010100	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.010200	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.016900	1	{"is_dummy": false, "fec_strategy": "B"}
+5.034200	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.034300	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.034400	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.034400	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.034500	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.034500	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.034600	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.034600	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.035700	1	{"is_dummy": false, "fec_strategy": "B"}
+5.035800	1	{"is_dummy": false, "fec_strategy": "B"}
+5.036000	1	{"is_dummy": false, "fec_strategy": "B"}
+5.054900	1	{"is_dummy": false, "fec_strategy": "B"}
+5.063937	-888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+5.087300	1	{"is_dummy": false, "fec_strategy": "B"}
+5.197600	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.198300	1	{"is_dummy": false, "fec_strategy": "B"}
+5.237000	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.237100	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.237200	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.237800	1	{"is_dummy": false, "fec_strategy": "B"}
+5.245400	1	{"is_dummy": false, "fec_strategy": "B"}
+5.245900	1	{"is_dummy": false, "fec_strategy": "B"}
+5.247900	1	{"is_dummy": false, "fec_strategy": "B"}
+5.252700	1	{"is_dummy": false, "fec_strategy": "B"}
+5.253000	1	{"is_dummy": false, "fec_strategy": "B"}
+5.283200	1	{"is_dummy": false, "fec_strategy": "B"}
+5.305600	1	{"is_dummy": false, "fec_strategy": "B"}
+5.424700	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.424800	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.439500	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.445900	1	{"is_dummy": false, "fec_strategy": "B"}
+5.446400	1	{"is_dummy": false, "fec_strategy": "B"}
+5.446500	1	{"is_dummy": false, "fec_strategy": "B"}
+5.446700	1	{"is_dummy": false, "fec_strategy": "B"}
+5.542669	-888	{"type": "FEC", "strategy": "B", "block_id": 9, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+5.633840	-888	{"type": "FEC", "strategy": "B", "block_id": 9, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+5.642700	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.642800	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.683403	-888	{"type": "FEC", "strategy": "B", "block_id": 9, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+5.689425	888	{"type": "FEC", "strategy": "B", "block_id": 6, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+5.738900	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.739000	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.790929	888	{"type": "FEC", "strategy": "B", "block_id": 6, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+5.800400	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.800500	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.800500	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.800500	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.800600	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.801100	1	{"is_dummy": false, "fec_strategy": "B"}
+5.836300	1	{"is_dummy": false, "fec_strategy": "B"}
+5.836500	1	{"is_dummy": false, "fec_strategy": "B"}
+5.836600	1	{"is_dummy": false, "fec_strategy": "B"}
+5.836700	1	{"is_dummy": false, "fec_strategy": "B"}
+5.837100	1	{"is_dummy": false, "fec_strategy": "B"}
+5.837200	1	{"is_dummy": false, "fec_strategy": "B"}
+5.862017	-888	{"type": "FEC", "strategy": "B", "block_id": 10, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+5.900200	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.900300	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.900400	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.900400	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.900400	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.900500	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.903900	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.904000	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.904000	-1	{"is_dummy": false, "fec_strategy": "B"}
+5.954184	-888	{"type": "FEC", "strategy": "B", "block_id": 10, "protected_count": 10, "info": "Previous Block Repair", "is_dummy": true, "fec_strategy": "B"}
+6.007168	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+6.012951	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+6.090655	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+6.117299	-888	{"type": "FEC", "strategy": "B", "block_id": 10, "protected_count": 10, "info": "Previous Block Repair", "is_dummy": true, "fec_strategy": "B"}
+6.134300	-1	{"is_dummy": false, "fec_strategy": "B"}
+6.148535	-888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+6.205314	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+6.253600	-1	{"is_dummy": false, "fec_strategy": "B"}
+6.253700	-1	{"is_dummy": false, "fec_strategy": "B"}
+6.291482	-888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+6.380700	-1	{"is_dummy": false, "fec_strategy": "B"}
+6.380900	-1	{"is_dummy": false, "fec_strategy": "B"}
+6.381400	1	{"is_dummy": false, "fec_strategy": "B"}
+6.419700	1	{"is_dummy": false, "fec_strategy": "B"}
+6.489185	-888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+6.567513	-888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+6.584900	-1	{"is_dummy": false, "fec_strategy": "B"}
+6.585000	-1	{"is_dummy": false, "fec_strategy": "B"}
+6.616200	1	{"is_dummy": false, "fec_strategy": "B"}
+6.765956	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+6.801240	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+6.814296	-888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+6.867600	1	{"is_dummy": false, "fec_strategy": "B"}
+6.871613	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 6, "is_dummy": true, "fec_strategy": "B"}
+6.913333	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 6, "is_dummy": true, "fec_strategy": "B"}
+7.115200	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.115200	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.115300	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.115300	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.115400	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.115400	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.115400	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.136400	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.136500	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.136600	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.136700	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.136700	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.136700	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.136800	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.184924	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 6, "is_dummy": true, "fec_strategy": "B"}
+7.318000	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.318100	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.318100	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.318200	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.318200	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.318200	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.318300	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.318300	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.331200	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.331300	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.339600	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.339700	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.339700	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.339800	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.339800	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.339800	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.339900	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.340000	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.340000	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.340000	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.340100	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.340100	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.340100	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.340100	1	{"is_dummy": false, "fec_strategy": "B"}
+7.340300	1	{"is_dummy": false, "fec_strategy": "B"}
+7.444437	-888	{"type": "FEC", "strategy": "B", "block_id": 15, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+7.448592	888	{"type": "FEC", "strategy": "B", "block_id": 7, "protected_count": 8, "is_dummy": true, "fec_strategy": "B"}
+7.472157	-888	{"type": "FEC", "strategy": "B", "block_id": 15, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+7.521100	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.521200	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.521300	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.521300	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.521400	-1	{"is_dummy": false, "fec_strategy": "B"}
+7.525100	1	{"is_dummy": false, "fec_strategy": "B"}
+7.525300	1	{"is_dummy": false, "fec_strategy": "B"}
+7.528100	1	{"is_dummy": false, "fec_strategy": "B"}
+7.528200	1	{"is_dummy": false, "fec_strategy": "B"}
+7.551400	1	{"is_dummy": false, "fec_strategy": "B"}
+7.680424	-888	{"type": "FEC", "strategy": "B", "block_id": 15, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+7.720741	-888	{"type": "FEC", "strategy": "B", "block_id": 15, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+7.758170	888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+7.801700	1	{"is_dummy": false, "fec_strategy": "B"}
+7.809402	-888	{"type": "FEC", "strategy": "B", "block_id": 15, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+7.839200	1	{"is_dummy": false, "fec_strategy": "B"}
+7.859475	888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+7.997384	888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+7.999916	-888	{"type": "FEC", "strategy": "B", "block_id": 15, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+8.027905	888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+8.130600	-1	{"is_dummy": false, "fec_strategy": "B"}
+8.130700	-1	{"is_dummy": false, "fec_strategy": "B"}
+8.130700	-1	{"is_dummy": false, "fec_strategy": "B"}
+8.130800	-1	{"is_dummy": false, "fec_strategy": "B"}
+8.130800	-1	{"is_dummy": false, "fec_strategy": "B"}
+8.139000	1	{"is_dummy": false, "fec_strategy": "B"}
+8.141800	1	{"is_dummy": false, "fec_strategy": "B"}
+8.203029	888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+8.206512	888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+8.229289	-888	{"type": "FEC", "strategy": "B", "block_id": 16, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+8.279249	888	{"type": "FEC", "strategy": "B", "block_id": 8, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+8.333100	-1	{"is_dummy": false, "fec_strategy": "B"}
+8.333200	-1	{"is_dummy": false, "fec_strategy": "B"}
+8.333300	-1	{"is_dummy": false, "fec_strategy": "B"}
+8.333300	-1	{"is_dummy": false, "fec_strategy": "B"}
+8.333300	-1	{"is_dummy": false, "fec_strategy": "B"}
+8.333400	-1	{"is_dummy": false, "fec_strategy": "B"}
+8.338800	1	{"is_dummy": false, "fec_strategy": "B"}
+8.341800	1	{"is_dummy": false, "fec_strategy": "B"}
+8.341800	1	{"is_dummy": false, "fec_strategy": "B"}
+8.343000	1	{"is_dummy": false, "fec_strategy": "B"}
+8.378645	888	{"type": "FEC", "strategy": "B", "block_id": 9, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+8.392700	1	{"is_dummy": false, "fec_strategy": "B"}
+8.455314	888	{"type": "FEC", "strategy": "B", "block_id": 9, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+8.461308	888	{"type": "FEC", "strategy": "B", "block_id": 9, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+8.461703	-888	{"type": "FEC", "strategy": "B", "block_id": 16, "protected_count": 10, "info": "Previous Block Repair", "is_dummy": true, "fec_strategy": "B"}
+8.552300	-1	{"is_dummy": false, "fec_strategy": "B"}
+8.555600	1	{"is_dummy": false, "fec_strategy": "B"}
+8.555700	1	{"is_dummy": false, "fec_strategy": "B"}
+8.594100	1	{"is_dummy": false, "fec_strategy": "B"}
+8.633241	888	{"type": "FEC", "strategy": "B", "block_id": 9, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+8.759100	-1	{"is_dummy": false, "fec_strategy": "B"}
+8.759800	1	{"is_dummy": false, "fec_strategy": "B"}
+8.840300	1	{"is_dummy": false, "fec_strategy": "B"}
+8.840400	1	{"is_dummy": false, "fec_strategy": "B"}
+8.948704	-888	{"type": "FEC", "strategy": "B", "block_id": 17, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+8.999300	-1	{"is_dummy": false, "fec_strategy": "B"}
+8.999500	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.002331	888	{"type": "FEC", "strategy": "B", "block_id": 9, "protected_count": 8, "is_dummy": true, "fec_strategy": "B"}
+9.096462	-888	{"type": "FEC", "strategy": "B", "block_id": 17, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+9.139100	1	{"is_dummy": false, "fec_strategy": "B"}
+9.139600	1	{"is_dummy": false, "fec_strategy": "B"}
+9.139900	1	{"is_dummy": false, "fec_strategy": "B"}
+9.142500	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.142600	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.142600	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.142600	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.142700	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.142700	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.142700	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.142800	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.148500	1	{"is_dummy": false, "fec_strategy": "B"}
+9.148600	1	{"is_dummy": false, "fec_strategy": "B"}
+9.148600	1	{"is_dummy": false, "fec_strategy": "B"}
+9.159484	-888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+9.201800	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.239976	888	{"type": "FEC", "strategy": "B", "block_id": 10, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+9.310995	888	{"type": "FEC", "strategy": "B", "block_id": 10, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+9.338800	1	{"is_dummy": false, "fec_strategy": "B"}
+9.339200	1	{"is_dummy": false, "fec_strategy": "B"}
+9.339400	1	{"is_dummy": false, "fec_strategy": "B"}
+9.339500	1	{"is_dummy": false, "fec_strategy": "B"}
+9.346001	-888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+9.404709	888	{"type": "FEC", "strategy": "B", "block_id": 10, "protected_count": 8, "is_dummy": true, "fec_strategy": "B"}
+9.409000	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.409100	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.409100	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.409100	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.409200	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.409200	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.409300	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.409300	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.415900	1	{"is_dummy": false, "fec_strategy": "B"}
+9.449249	888	{"type": "FEC", "strategy": "B", "block_id": 10, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+9.452132	-888	{"type": "FEC", "strategy": "B", "block_id": 19, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+9.556318	-888	{"type": "FEC", "strategy": "B", "block_id": 19, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+9.580239	-888	{"type": "FEC", "strategy": "B", "block_id": 19, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+9.635546	888	{"type": "FEC", "strategy": "B", "block_id": 10, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+9.651300	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.651400	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.828000	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.840900	1	{"is_dummy": false, "fec_strategy": "B"}
+9.841300	1	{"is_dummy": false, "fec_strategy": "B"}
+9.841400	1	{"is_dummy": false, "fec_strategy": "B"}
+9.854200	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.854300	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.854300	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.854400	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.854400	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.854400	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.854500	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.926400	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.926500	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.926500	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.926600	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.926600	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.926600	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.926700	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.932689	-888	{"type": "FEC", "strategy": "B", "block_id": 20, "protected_count": 8, "is_dummy": true, "fec_strategy": "B"}
+9.942900	1	{"is_dummy": false, "fec_strategy": "B"}
+9.995200	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.995300	-1	{"is_dummy": false, "fec_strategy": "B"}
+9.995800	1	{"is_dummy": false, "fec_strategy": "B"}
+10.004600	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.004700	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.004700	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.004800	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.004800	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.004800	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.004900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.031200	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.031300	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.031400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.031400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.050189	-888	{"type": "FEC", "strategy": "B", "block_id": 22, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+10.089720	888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+10.103300	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.103400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.103400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.103400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.103400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.103400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.103400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.197800	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.197900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.197900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.197900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.197900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.197900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.197900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.197900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.198000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.198000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.235400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.235400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.235400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.235400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.235400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.235400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.235400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.235500	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.235500	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.235500	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.279755	-888	{"type": "FEC", "strategy": "B", "block_id": 24, "protected_count": 8, "is_dummy": true, "fec_strategy": "B"}
+10.307200	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.307200	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.307200	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.307200	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.307200	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.307200	1	{"is_dummy": false, "fec_strategy": "B"}
+10.332800	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.332800	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.332900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.332900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.332900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.332900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.353375	888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+10.401400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.401500	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.401500	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.401500	1	{"is_dummy": false, "fec_strategy": "B"}
+10.401500	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.401500	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.401500	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.401500	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.403400	1	{"is_dummy": false, "fec_strategy": "B"}
+10.421200	1	{"is_dummy": false, "fec_strategy": "B"}
+10.439300	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.439400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.439400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.439400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.439900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.440000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.440000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.440000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.440000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.440000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.440000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.440100	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.459283	888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 8, "is_dummy": true, "fec_strategy": "B"}
+10.494400	1	{"is_dummy": false, "fec_strategy": "B"}
+10.500513	888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+10.509900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.510000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.510000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.510000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.510100	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.510100	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.536800	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.536800	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.536900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.536900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.536900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.537000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.556226	-888	{"type": "FEC", "strategy": "B", "block_id": 28, "protected_count": 10, "info": "Previous Block Repair", "is_dummy": true, "fec_strategy": "B"}
+10.590445	888	{"type": "FEC", "strategy": "B", "block_id": 11, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+10.604800	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.604900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.604900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.604900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.605000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.608766	-888	{"type": "FEC", "strategy": "B", "block_id": 29, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+10.628489	-888	{"type": "FEC", "strategy": "B", "block_id": 29, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+10.643800	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.644000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.644000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.644000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.644100	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.644100	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.644100	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.657400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.657500	1	{"is_dummy": false, "fec_strategy": "B"}
+10.657600	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.657600	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.657700	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.657700	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.657700	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.657800	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.657800	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.657900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.658000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.672400	1	{"is_dummy": false, "fec_strategy": "B"}
+10.685718	-888	{"type": "FEC", "strategy": "B", "block_id": 31, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+10.715800	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.715900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.716000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.716000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.716000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.743300	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.743400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.743400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.743500	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.743500	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.743500	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.795318	-888	{"type": "FEC", "strategy": "B", "block_id": 32, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+10.810800	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.810800	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.810900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.810900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.810900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.841500	1	{"is_dummy": false, "fec_strategy": "B"}
+10.841800	1	{"is_dummy": false, "fec_strategy": "B"}
+10.842000	1	{"is_dummy": false, "fec_strategy": "B"}
+10.847822	888	{"type": "FEC", "strategy": "B", "block_id": 12, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+10.850800	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.850800	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.850900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.850900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.851000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.851000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.851000	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.899500	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.899600	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.899700	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.899700	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.899700	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.899800	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.899800	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.899800	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.899900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.900100	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.900100	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.900200	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.900200	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.908083	888	{"type": "FEC", "strategy": "B", "block_id": 12, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+10.918400	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.918500	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.918600	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.918600	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.918600	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.918700	1	{"is_dummy": false, "fec_strategy": "B"}
+10.918800	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.918800	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.918900	-1	{"is_dummy": false, "fec_strategy": "B"}
+10.919700	1	{"is_dummy": false, "fec_strategy": "B"}
+10.948610	-888	{"type": "FEC", "strategy": "B", "block_id": 35, "protected_count": 6, "is_dummy": true, "fec_strategy": "B"}
+10.981500	1	{"is_dummy": false, "fec_strategy": "B"}
+10.988196	-888	{"type": "FEC", "strategy": "B", "block_id": 35, "protected_count": 6, "is_dummy": true, "fec_strategy": "B"}
+11.022400	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.022400	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.022400	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.022400	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.022500	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.022500	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.022500	1	{"is_dummy": false, "fec_strategy": "B"}
+11.022500	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.096099	-888	{"type": "FEC", "strategy": "B", "block_id": 36, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+11.099065	888	{"type": "FEC", "strategy": "B", "block_id": 12, "protected_count": 8, "is_dummy": true, "fec_strategy": "B"}
+11.108700	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.108800	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.108800	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.138843	-888	{"type": "FEC", "strategy": "B", "block_id": 36, "protected_count": 6, "is_dummy": true, "fec_strategy": "B"}
+11.167500	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.167500	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.167600	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.167600	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.176820	888	{"type": "FEC", "strategy": "B", "block_id": 12, "protected_count": 8, "is_dummy": true, "fec_strategy": "B"}
+11.184900	1	{"is_dummy": false, "fec_strategy": "B"}
+11.185000	1	{"is_dummy": false, "fec_strategy": "B"}
+11.206000	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.206100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.206100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.206100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.206200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.206200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.206200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.206200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.207300	1	{"is_dummy": false, "fec_strategy": "B"}
+11.207300	1	{"is_dummy": false, "fec_strategy": "B"}
+11.217900	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.218000	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.218000	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.218000	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.218000	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.218100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.218100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.218100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.218900	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.219000	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.219000	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.219100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.219100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.219100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.219100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.219100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.219100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.219900	1	{"is_dummy": false, "fec_strategy": "B"}
+11.244488	-888	{"type": "FEC", "strategy": "B", "block_id": 39, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+11.264100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.264100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.264100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.264100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.264200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.347858	888	{"type": "FEC", "strategy": "B", "block_id": 13, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+11.350737	888	{"type": "FEC", "strategy": "B", "block_id": 13, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+11.370500	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.370500	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.370600	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.370600	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.370600	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.370600	1	{"is_dummy": false, "fec_strategy": "B"}
+11.370600	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.370600	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.409100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.409200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.409200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.409200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.409200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.409300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.409300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.409300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.409300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.409300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.409300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.409300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.409300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.421600	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.421600	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.421700	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.421700	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.421700	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.421700	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.421700	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.422300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.422300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.422300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.428935	-888	{"type": "FEC", "strategy": "B", "block_id": 42, "protected_count": 10, "info": "Previous Block Repair", "is_dummy": true, "fec_strategy": "B"}
+11.429500	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.429500	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.429500	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.429500	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.429600	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.433236	-888	{"type": "FEC", "strategy": "B", "block_id": 43, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+11.433800	1	{"is_dummy": false, "fec_strategy": "B"}
+11.459600	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.459700	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.459700	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.459800	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.470900	1	{"is_dummy": false, "fec_strategy": "B"}
+11.485180	888	{"type": "FEC", "strategy": "B", "block_id": 13, "protected_count": 6, "is_dummy": true, "fec_strategy": "B"}
+11.514900	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.515000	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.515100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.515100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.515200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.515200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.515400	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.515400	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.581831	-888	{"type": "FEC", "strategy": "B", "block_id": 44, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+11.612200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.612300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.612300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.612300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.612400	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.612400	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.612400	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.622200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.622300	1	{"is_dummy": false, "fec_strategy": "B"}
+11.622300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.622400	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.622400	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.622400	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.622500	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.622500	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.625600	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.625700	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.625700	1	{"is_dummy": false, "fec_strategy": "B"}
+11.625800	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.625800	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.625800	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.625900	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.625900	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.626000	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.626000	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.626100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.626200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.626200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.626200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.626300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.626300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.626300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.626400	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.662700	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.662800	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.662900	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.662900	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.663000	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.663000	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.703662	888	{"type": "FEC", "strategy": "B", "block_id": 13, "protected_count": 8, "is_dummy": true, "fec_strategy": "B"}
+11.717900	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.718000	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.718000	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.718100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.718100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.815700	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.815800	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.815800	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.815900	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.815900	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.815900	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.816000	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.816100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.816100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.816100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.816200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.816200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.816300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.816300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.828600	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.828700	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.828700	1	{"is_dummy": false, "fec_strategy": "B"}
+11.828800	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.828800	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.828800	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.828900	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.829000	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.829100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.829100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.829100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.829200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.829200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.829200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.829300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.829300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.829500	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.829500	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.829500	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.829600	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.829600	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.832600	1	{"is_dummy": false, "fec_strategy": "B"}
+11.832900	1	{"is_dummy": false, "fec_strategy": "B"}
+11.842100	1	{"is_dummy": false, "fec_strategy": "B"}
+11.842300	1	{"is_dummy": false, "fec_strategy": "B"}
+11.868200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.868300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.868400	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.868400	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.868400	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.920900	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.921000	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.921100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.921100	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.921200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.921200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.921200	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.921300	-1	{"is_dummy": false, "fec_strategy": "B"}
+11.921500	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.007258	-888	{"type": "FEC", "strategy": "B", "block_id": 53, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+12.008987	888	{"type": "FEC", "strategy": "B", "block_id": 14, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+12.018900	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.018900	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.019000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.019000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.019000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.019000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.019000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.019000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.019100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.019100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.031500	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.031600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.031600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.031600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.031600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.031600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.031700	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.032000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.032000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.032000	1	{"is_dummy": false, "fec_strategy": "B"}
+12.032000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.032000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.032100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.032100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.032100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.032100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.071500	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.071600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.071600	1	{"is_dummy": false, "fec_strategy": "B"}
+12.071600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.071600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.071600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.071600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.071600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.071600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.071700	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.071700	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.071700	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.071700	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.071700	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.071700	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.071800	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.071800	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.103574	-888	{"type": "FEC", "strategy": "B", "block_id": 57, "protected_count": 8, "is_dummy": true, "fec_strategy": "B"}
+12.124200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.124200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.124200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.124200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.124200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.124200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.124200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.124300	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.124300	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.222100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.222200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.222300	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.222300	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.222300	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.222400	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.222400	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.222500	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.222500	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.222600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.235000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.235100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.235100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.235200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.235200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.235200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.235300	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.235300	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.235400	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.235400	1	{"is_dummy": false, "fec_strategy": "B"}
+12.235500	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.235500	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.235600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.235600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.235600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.235600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.235800	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.235900	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.235900	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.235900	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.236100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.266892	-888	{"type": "FEC", "strategy": "B", "block_id": 61, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+12.274800	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.274900	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.275000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.275000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.275000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.275100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.275100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.275200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.275200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.275300	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.275400	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.275400	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.275500	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.275500	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.286795	-888	{"type": "FEC", "strategy": "B", "block_id": 63, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+12.291791	888	{"type": "FEC", "strategy": "B", "block_id": 14, "protected_count": 6, "is_dummy": true, "fec_strategy": "B"}
+12.305073	888	{"type": "FEC", "strategy": "B", "block_id": 14, "protected_count": 6, "is_dummy": true, "fec_strategy": "B"}
+12.326900	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.327000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.327000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.327100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.327100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.327100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.327200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.327200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.327437	-888	{"type": "FEC", "strategy": "B", "block_id": 63, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+12.388252	888	{"type": "FEC", "strategy": "B", "block_id": 14, "protected_count": 6, "is_dummy": true, "fec_strategy": "B"}
+12.422674	888	{"type": "FEC", "strategy": "B", "block_id": 14, "protected_count": 6, "is_dummy": true, "fec_strategy": "B"}
+12.425000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.425100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.425100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.425100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.425200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.425200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.425200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.425300	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.425300	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.425400	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.425400	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.437700	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.437800	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.437900	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.438000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.438000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.438000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.438100	1	{"is_dummy": false, "fec_strategy": "B"}
+12.438100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.438300	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.438300	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.438400	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.438400	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.438400	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.438500	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.438500	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.438500	1	{"is_dummy": false, "fec_strategy": "B"}
+12.438600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.438700	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.438800	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.478300	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.478400	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.478500	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.478500	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.478600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.478600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.478700	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.478800	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.478800	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.479000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.479100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.479100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.479200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.479200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.479200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.479300	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.479300	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.479400	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.479400	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.479500	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.529600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.529600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.529600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.529600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.529600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.612800	1	{"is_dummy": false, "fec_strategy": "B"}
+12.638400	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.638500	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.638600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.638600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.638600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.638700	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.638700	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.638800	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.638800	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.638800	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.638900	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.638900	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.638900	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.639000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.643658	888	{"type": "FEC", "strategy": "B", "block_id": 14, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+12.648600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.648700	1	{"is_dummy": false, "fec_strategy": "B"}
+12.648700	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.648800	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.648800	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.648900	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.648900	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.648900	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.649000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.649100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.649100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.649100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.649200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.649200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.649300	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.649300	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.649500	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.649600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.657100	1	{"is_dummy": false, "fec_strategy": "B"}
+12.657200	1	{"is_dummy": false, "fec_strategy": "B"}
+12.657400	1	{"is_dummy": false, "fec_strategy": "B"}
+12.660600	1	{"is_dummy": false, "fec_strategy": "B"}
+12.660700	1	{"is_dummy": false, "fec_strategy": "B"}
+12.681100	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.681200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.681200	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.681300	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.681300	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.681300	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.684900	1	{"is_dummy": false, "fec_strategy": "B"}
+12.685100	1	{"is_dummy": false, "fec_strategy": "B"}
+12.775300	1	{"is_dummy": false, "fec_strategy": "B"}
+12.890600	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.890700	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.890700	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.890800	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.890800	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.890800	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.890900	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.891000	-1	{"is_dummy": false, "fec_strategy": "B"}
+12.896500	1	{"is_dummy": false, "fec_strategy": "B"}
+12.896700	1	{"is_dummy": false, "fec_strategy": "B"}
+12.969035	-888	{"type": "FEC", "strategy": "B", "block_id": 73, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+13.037228	-888	{"type": "FEC", "strategy": "B", "block_id": 73, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+13.138369	-888	{"type": "FEC", "strategy": "B", "block_id": 73, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+13.252800	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.252900	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.252900	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.252900	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.253000	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.253000	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.253000	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.262600	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.262700	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.262700	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.262700	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.262800	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.262800	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.262800	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.262900	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.270300	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.270400	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.270400	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.270500	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.270500	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.270600	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.270600	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.270700	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.270800	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.270800	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.270900	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.270900	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.270900	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.271000	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.271000	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.271000	1	{"is_dummy": false, "fec_strategy": "B"}
+13.271100	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.271200	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.271200	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.271300	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.271300	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.271300	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.271400	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.271400	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.271500	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.271500	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.271500	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.271600	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.271600	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.271600	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.271700	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.271700	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.271700	1	{"is_dummy": false, "fec_strategy": "B"}
+13.283100	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.283200	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.283300	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.283300	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.283300	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.320175	-888	{"type": "FEC", "strategy": "B", "block_id": 78, "protected_count": 8, "is_dummy": true, "fec_strategy": "B"}
+13.331339	-888	{"type": "FEC", "strategy": "B", "block_id": 78, "protected_count": 8, "is_dummy": true, "fec_strategy": "B"}
+13.335600	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.335700	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.335700	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.335700	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.335800	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.335800	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.335800	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.456400	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.456500	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.456500	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.456600	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.456700	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.456700	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.456800	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.456800	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.456900	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.456900	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.457000	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.461100	1	{"is_dummy": false, "fec_strategy": "B"}
+13.461300	1	{"is_dummy": false, "fec_strategy": "B"}
+13.497400	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.497500	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.497600	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.497600	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.497600	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.497600	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.497700	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.521396	-888	{"type": "FEC", "strategy": "B", "block_id": 81, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+13.523169	-888	{"type": "FEC", "strategy": "B", "block_id": 81, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+13.633002	888	{"type": "FEC", "strategy": "B", "block_id": 16, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+13.656500	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.656600	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.657100	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.657100	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.657200	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.657200	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.657200	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.657300	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.657400	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.658900	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.659000	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.662700	1	{"is_dummy": false, "fec_strategy": "B"}
+13.663400	1	{"is_dummy": false, "fec_strategy": "B"}
+13.669500	1	{"is_dummy": false, "fec_strategy": "B"}
+13.669900	1	{"is_dummy": false, "fec_strategy": "B"}
+13.670000	1	{"is_dummy": false, "fec_strategy": "B"}
+13.670200	1	{"is_dummy": false, "fec_strategy": "B"}
+13.677314	888	{"type": "FEC", "strategy": "B", "block_id": 16, "protected_count": 10, "info": "Previous Block Repair", "is_dummy": true, "fec_strategy": "B"}
+13.699500	1	{"is_dummy": false, "fec_strategy": "B"}
+13.757220	888	{"type": "FEC", "strategy": "B", "block_id": 17, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+13.762400	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.762400	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.841783	888	{"type": "FEC", "strategy": "B", "block_id": 17, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+13.843200	1	{"is_dummy": false, "fec_strategy": "B"}
+13.843300	1	{"is_dummy": false, "fec_strategy": "B"}
+13.853544	-888	{"type": "FEC", "strategy": "B", "block_id": 82, "protected_count": 6, "is_dummy": true, "fec_strategy": "B"}
+13.861500	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.861600	-1	{"is_dummy": false, "fec_strategy": "B"}
+13.864400	1	{"is_dummy": false, "fec_strategy": "B"}
+13.864700	1	{"is_dummy": false, "fec_strategy": "B"}
+13.864700	1	{"is_dummy": false, "fec_strategy": "B"}
+13.864800	1	{"is_dummy": false, "fec_strategy": "B"}
+13.870269	888	{"type": "FEC", "strategy": "B", "block_id": 17, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+13.957449	-888	{"type": "FEC", "strategy": "B", "block_id": 82, "protected_count": 8, "is_dummy": true, "fec_strategy": "B"}
+13.982237	-888	{"type": "FEC", "strategy": "B", "block_id": 82, "protected_count": 8, "is_dummy": true, "fec_strategy": "B"}
+14.064015	-888	{"type": "FEC", "strategy": "B", "block_id": 82, "protected_count": 8, "is_dummy": true, "fec_strategy": "B"}
+14.067600	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.067700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.067800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.067800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.067800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.067800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.067900	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.079800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.079900	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.079900	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.079900	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.080000	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.080000	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.080000	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.166709	-888	{"type": "FEC", "strategy": "B", "block_id": 84, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+14.186383	-888	{"type": "FEC", "strategy": "B", "block_id": 84, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+14.270700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.270800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.270900	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.271500	1	{"is_dummy": false, "fec_strategy": "B"}
+14.440500	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.440600	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.440700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.440700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.440700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.440800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.440800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.440900	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.454100	1	{"is_dummy": false, "fec_strategy": "B"}
+14.454383	-888	{"type": "FEC", "strategy": "B", "block_id": 85, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+14.473500	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.473600	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.474400	1	{"is_dummy": false, "fec_strategy": "B"}
+14.530500	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.530600	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.530600	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.530700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.530700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.530700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.530800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.554700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.554800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.554800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.554800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.554900	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.554900	1	{"is_dummy": false, "fec_strategy": "B"}
+14.555000	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.555000	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.555100	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.555200	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.555200	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.555300	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.555300	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.555300	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.555400	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.555400	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.555400	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.571154	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+14.582700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.582800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.582800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.582900	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.582900	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.583000	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.583000	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.583000	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.583100	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.583100	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.583100	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.583200	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.595600	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.595600	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.595700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.595700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.595700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.595800	1	{"is_dummy": false, "fec_strategy": "B"}
+14.595800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.595900	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.595900	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.611100	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.611200	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.611200	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.640048	-888	{"type": "FEC", "strategy": "B", "block_id": 90, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+14.667726	-888	{"type": "FEC", "strategy": "B", "block_id": 90, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+14.672700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.672800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.672900	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.672900	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.672900	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.673000	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.680400	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.680500	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.680500	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.680600	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.680600	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.680600	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.724700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.724700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.724800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.752700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.752800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.752800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.752800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.752900	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.752900	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.752900	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.756700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.756700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.758700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.758700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.758800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.758800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.758900	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.758900	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.758900	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.759000	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.759100	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.759100	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.759100	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.759100	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.759200	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.759200	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.759300	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.804800	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.804900	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.804900	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.805000	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.805000	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.805000	1	{"is_dummy": false, "fec_strategy": "B"}
+14.805100	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.805100	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.805100	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.805300	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.819500	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.819600	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.819600	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.819700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.819700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.819700	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.832945	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+14.891400	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.891500	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.891600	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.891600	-1	{"is_dummy": false, "fec_strategy": "B"}
+14.892200	1	{"is_dummy": false, "fec_strategy": "B"}
+14.912159	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+14.938700	1	{"is_dummy": false, "fec_strategy": "B"}
+15.070073	-888	{"type": "FEC", "strategy": "B", "block_id": 95, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+15.100900	-1	{"is_dummy": false, "fec_strategy": "B"}
+15.101000	-1	{"is_dummy": false, "fec_strategy": "B"}
+15.101000	-1	{"is_dummy": false, "fec_strategy": "B"}
+15.101100	-1	{"is_dummy": false, "fec_strategy": "B"}
+15.101100	-1	{"is_dummy": false, "fec_strategy": "B"}
+15.101200	-1	{"is_dummy": false, "fec_strategy": "B"}
+15.115000	1	{"is_dummy": false, "fec_strategy": "B"}
+15.189000	1	{"is_dummy": false, "fec_strategy": "B"}
+15.259962	-888	{"type": "FEC", "strategy": "B", "block_id": 96, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+15.353082	-888	{"type": "FEC", "strategy": "B", "block_id": 96, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+15.390755	-888	{"type": "FEC", "strategy": "B", "block_id": 96, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+15.555107	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+15.615072	-888	{"type": "FEC", "strategy": "B", "block_id": 96, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+15.628083	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+15.689020	-888	{"type": "FEC", "strategy": "B", "block_id": 96, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+15.697733	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+15.787056	-888	{"type": "FEC", "strategy": "B", "block_id": 96, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+15.810637	-888	{"type": "FEC", "strategy": "B", "block_id": 96, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+15.831479	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+15.863900	-1	{"is_dummy": false, "fec_strategy": "B"}
+15.867200	1	{"is_dummy": false, "fec_strategy": "B"}
+15.867400	1	{"is_dummy": false, "fec_strategy": "B"}
+15.892032	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+15.909363	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+15.984942	-888	{"type": "FEC", "strategy": "B", "block_id": 96, "protected_count": 6, "is_dummy": true, "fec_strategy": "B"}
+16.038293	888	{"type": "FEC", "strategy": "B", "block_id": 18, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+16.049245	-888	{"type": "FEC", "strategy": "B", "block_id": 96, "protected_count": 6, "is_dummy": true, "fec_strategy": "B"}
+16.080100	-1	{"is_dummy": false, "fec_strategy": "B"}
+16.080200	-1	{"is_dummy": false, "fec_strategy": "B"}
+16.080200	1	{"is_dummy": false, "fec_strategy": "B"}
+16.080300	-1	{"is_dummy": false, "fec_strategy": "B"}
+16.219934	-888	{"type": "FEC", "strategy": "B", "block_id": 96, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+16.230700	-1	{"is_dummy": false, "fec_strategy": "B"}
+16.234200	1	{"is_dummy": false, "fec_strategy": "B"}
+16.234300	1	{"is_dummy": false, "fec_strategy": "B"}
+16.282800	-1	{"is_dummy": false, "fec_strategy": "B"}
+16.282900	-1	{"is_dummy": false, "fec_strategy": "B"}
+16.283000	-1	{"is_dummy": false, "fec_strategy": "B"}
+16.410808	888	{"type": "FEC", "strategy": "B", "block_id": 19, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+16.485200	-1	{"is_dummy": false, "fec_strategy": "B"}
+16.485200	-1	{"is_dummy": false, "fec_strategy": "B"}
+16.485300	-1	{"is_dummy": false, "fec_strategy": "B"}
+16.485300	-1	{"is_dummy": false, "fec_strategy": "B"}
+16.485400	-1	{"is_dummy": false, "fec_strategy": "B"}
+16.485400	-1	{"is_dummy": false, "fec_strategy": "B"}
+16.488400	1	{"is_dummy": false, "fec_strategy": "B"}
+16.496600	1	{"is_dummy": false, "fec_strategy": "B"}
+16.577545	-888	{"type": "FEC", "strategy": "B", "block_id": 97, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+16.615325	-888	{"type": "FEC", "strategy": "B", "block_id": 97, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+16.664113	-888	{"type": "FEC", "strategy": "B", "block_id": 97, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+16.735028	-888	{"type": "FEC", "strategy": "B", "block_id": 97, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+16.816423	888	{"type": "FEC", "strategy": "B", "block_id": 19, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+16.904293	-888	{"type": "FEC", "strategy": "B", "block_id": 97, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+16.929223	-888	{"type": "FEC", "strategy": "B", "block_id": 97, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+16.950656	888	{"type": "FEC", "strategy": "B", "block_id": 19, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+16.955800	1	{"is_dummy": false, "fec_strategy": "B"}
+17.006000	-1	{"is_dummy": false, "fec_strategy": "B"}
+17.006100	-1	{"is_dummy": false, "fec_strategy": "B"}
+17.006100	-1	{"is_dummy": false, "fec_strategy": "B"}
+17.006200	-1	{"is_dummy": false, "fec_strategy": "B"}
+17.006200	-1	{"is_dummy": false, "fec_strategy": "B"}
+17.006200	-1	{"is_dummy": false, "fec_strategy": "B"}
+17.009600	1	{"is_dummy": false, "fec_strategy": "B"}
+17.010400	1	{"is_dummy": false, "fec_strategy": "B"}
+17.108522	-888	{"type": "FEC", "strategy": "B", "block_id": 98, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+17.206900	1	{"is_dummy": false, "fec_strategy": "B"}
+17.213600	-1	{"is_dummy": false, "fec_strategy": "B"}
+17.275777	-888	{"type": "FEC", "strategy": "B", "block_id": 98, "protected_count": 6, "is_dummy": true, "fec_strategy": "B"}
+17.389018	-888	{"type": "FEC", "strategy": "B", "block_id": 98, "protected_count": 6, "is_dummy": true, "fec_strategy": "B"}
+17.421800	-1	{"is_dummy": false, "fec_strategy": "B"}
+17.421900	-1	{"is_dummy": false, "fec_strategy": "B"}
+17.422000	-1	{"is_dummy": false, "fec_strategy": "B"}
+17.424600	1	{"is_dummy": false, "fec_strategy": "B"}
+17.424800	1	{"is_dummy": false, "fec_strategy": "B"}
+17.424900	1	{"is_dummy": false, "fec_strategy": "B"}
+17.457891	-888	{"type": "FEC", "strategy": "B", "block_id": 98, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+17.479551	888	{"type": "FEC", "strategy": "B", "block_id": 20, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+17.554402	-888	{"type": "FEC", "strategy": "B", "block_id": 98, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+17.641700	-1	{"is_dummy": false, "fec_strategy": "B"}
+17.645000	1	{"is_dummy": false, "fec_strategy": "B"}
+17.645100	1	{"is_dummy": false, "fec_strategy": "B"}
+17.758128	-888	{"type": "FEC", "strategy": "B", "block_id": 98, "protected_count": 10, "info": "Previous Block Repair", "is_dummy": true, "fec_strategy": "B"}
+17.822289	-888	{"type": "FEC", "strategy": "B", "block_id": 98, "protected_count": 10, "info": "Previous Block Repair", "is_dummy": true, "fec_strategy": "B"}
+17.826896	-888	{"type": "FEC", "strategy": "B", "block_id": 98, "protected_count": 10, "info": "Previous Block Repair", "is_dummy": true, "fec_strategy": "B"}
+17.838209	888	{"type": "FEC", "strategy": "B", "block_id": 20, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+17.850300	-1	{"is_dummy": false, "fec_strategy": "B"}
+17.850400	-1	{"is_dummy": false, "fec_strategy": "B"}
+17.883400	-1	{"is_dummy": false, "fec_strategy": "B"}
+17.883500	-1	{"is_dummy": false, "fec_strategy": "B"}
+17.883600	-1	{"is_dummy": false, "fec_strategy": "B"}
+17.887000	1	{"is_dummy": false, "fec_strategy": "B"}
+17.887100	1	{"is_dummy": false, "fec_strategy": "B"}
+17.887900	1	{"is_dummy": false, "fec_strategy": "B"}
+17.888000	1	{"is_dummy": false, "fec_strategy": "B"}
+17.888200	1	{"is_dummy": false, "fec_strategy": "B"}
+17.888300	1	{"is_dummy": false, "fec_strategy": "B"}
+17.910471	888	{"type": "FEC", "strategy": "B", "block_id": 20, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+18.126754	888	{"type": "FEC", "strategy": "B", "block_id": 20, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+18.134081	-888	{"type": "FEC", "strategy": "B", "block_id": 99, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+18.237799	-888	{"type": "FEC", "strategy": "B", "block_id": 99, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+18.337000	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.337100	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.337100	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.337200	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.337200	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.337200	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.337300	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.343800	1	{"is_dummy": false, "fec_strategy": "B"}
+18.344000	1	{"is_dummy": false, "fec_strategy": "B"}
+18.344000	1	{"is_dummy": false, "fec_strategy": "B"}
+18.500600	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.500700	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.500800	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.500800	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.500900	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.500900	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.500900	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.501600	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.501700	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.501700	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.501700	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.507400	1	{"is_dummy": false, "fec_strategy": "B"}
+18.533528	-888	{"type": "FEC", "strategy": "B", "block_id": 101, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+18.539800	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.539900	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.539900	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.540000	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.540000	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.540000	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.540100	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.546000	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.546000	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.546100	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.546100	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.546100	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.546200	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.546300	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.546300	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.546300	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.546400	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.546400	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.546400	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.575900	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.576000	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.576000	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.576100	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.576100	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.652300	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.652400	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.652400	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.652500	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.652500	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.652600	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.666093	-888	{"type": "FEC", "strategy": "B", "block_id": 104, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+18.712200	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.712300	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.712300	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.712300	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.712400	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.712400	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.712400	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.712500	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.712500	1	{"is_dummy": false, "fec_strategy": "B"}
+18.712500	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.712500	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.712600	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.712600	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.712700	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.712700	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.712700	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.712800	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.712800	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.712800	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.712800	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.716000	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.716000	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.716100	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.716100	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.716100	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.749147	-888	{"type": "FEC", "strategy": "B", "block_id": 106, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+18.754200	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.754200	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.754200	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.754300	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.754300	1	{"is_dummy": false, "fec_strategy": "B"}
+18.754300	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.754300	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.754300	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.754400	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.754400	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.754400	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.755900	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.755900	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.755900	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.756000	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.756000	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.756000	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.756000	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.756000	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.815400	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.815500	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.815600	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.815600	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.847639	-888	{"type": "FEC", "strategy": "B", "block_id": 108, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+18.859000	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.859100	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.859100	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.859100	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.859200	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.859200	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.859200	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.859300	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.859400	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.859400	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.859400	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.895056	888	{"type": "FEC", "strategy": "B", "block_id": 21, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+18.895622	888	{"type": "FEC", "strategy": "B", "block_id": 21, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+18.903344	888	{"type": "FEC", "strategy": "B", "block_id": 21, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+18.913919	-888	{"type": "FEC", "strategy": "B", "block_id": 109, "protected_count": 10, "info": "Previous Block Repair", "is_dummy": true, "fec_strategy": "B"}
+18.925100	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.925200	1	{"is_dummy": false, "fec_strategy": "B"}
+18.925300	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.925300	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.925400	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.925400	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.925400	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.925400	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.925600	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.925600	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.925700	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.925700	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.925700	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.925800	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.925900	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.926000	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.926000	-1	{"is_dummy": false, "fec_strategy": "B"}
+18.926700	1	{"is_dummy": false, "fec_strategy": "B"}
+18.966440	888	{"type": "FEC", "strategy": "B", "block_id": 21, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+18.985896	888	{"type": "FEC", "strategy": "B", "block_id": 21, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+19.003500	1	{"is_dummy": false, "fec_strategy": "B"}
+19.003700	1	{"is_dummy": false, "fec_strategy": "B"}
+19.005500	1	{"is_dummy": false, "fec_strategy": "B"}
+19.021129	-888	{"type": "FEC", "strategy": "B", "block_id": 111, "protected_count": 6, "is_dummy": true, "fec_strategy": "B"}
+19.066746	-888	{"type": "FEC", "strategy": "B", "block_id": 111, "protected_count": 6, "is_dummy": true, "fec_strategy": "B"}
+19.105900	1	{"is_dummy": false, "fec_strategy": "B"}
+19.133900	-1	{"is_dummy": false, "fec_strategy": "B"}
+19.134100	-1	{"is_dummy": false, "fec_strategy": "B"}
+19.169591	-888	{"type": "FEC", "strategy": "B", "block_id": 111, "protected_count": 8, "is_dummy": true, "fec_strategy": "B"}
+19.234325	888	{"type": "FEC", "strategy": "B", "block_id": 22, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+19.256300	1	{"is_dummy": false, "fec_strategy": "B"}
+19.394296	-888	{"type": "FEC", "strategy": "B", "block_id": 111, "protected_count": 8, "is_dummy": true, "fec_strategy": "B"}
+19.487096	-888	{"type": "FEC", "strategy": "B", "block_id": 111, "protected_count": 8, "is_dummy": true, "fec_strategy": "B"}
+19.535343	888	{"type": "FEC", "strategy": "B", "block_id": 22, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+19.732100	-1	{"is_dummy": false, "fec_strategy": "B"}
+19.735300	1	{"is_dummy": false, "fec_strategy": "B"}
+19.735500	1	{"is_dummy": false, "fec_strategy": "B"}
+19.883361	-888	{"type": "FEC", "strategy": "B", "block_id": 111, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+19.884300	-1	{"is_dummy": false, "fec_strategy": "B"}
+19.884400	-1	{"is_dummy": false, "fec_strategy": "B"}
+19.885200	1	{"is_dummy": false, "fec_strategy": "B"}
+19.927561	888	{"type": "FEC", "strategy": "B", "block_id": 22, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+19.928394	-888	{"type": "FEC", "strategy": "B", "block_id": 112, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+19.941900	-1	{"is_dummy": false, "fec_strategy": "B"}
+19.945200	1	{"is_dummy": false, "fec_strategy": "B"}
+19.945300	1	{"is_dummy": false, "fec_strategy": "B"}
+20.023477	-888	{"type": "FEC", "strategy": "B", "block_id": 112, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+20.035879	888	{"type": "FEC", "strategy": "B", "block_id": 22, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+20.089275	-888	{"type": "FEC", "strategy": "B", "block_id": 112, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+20.146100	-1	{"is_dummy": false, "fec_strategy": "B"}
+20.146200	-1	{"is_dummy": false, "fec_strategy": "B"}
+20.146300	-1	{"is_dummy": false, "fec_strategy": "B"}
+20.146300	-1	{"is_dummy": false, "fec_strategy": "B"}
+20.146400	-1	{"is_dummy": false, "fec_strategy": "B"}
+20.149062	-888	{"type": "FEC", "strategy": "B", "block_id": 112, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+20.153729	888	{"type": "FEC", "strategy": "B", "block_id": 22, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+20.175875	888	{"type": "FEC", "strategy": "B", "block_id": 22, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+20.247812	888	{"type": "FEC", "strategy": "B", "block_id": 22, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+20.315126	888	{"type": "FEC", "strategy": "B", "block_id": 22, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+20.352200	-1	{"is_dummy": false, "fec_strategy": "B"}
+20.352300	-1	{"is_dummy": false, "fec_strategy": "B"}
+20.352400	-1	{"is_dummy": false, "fec_strategy": "B"}
+20.352400	-1	{"is_dummy": false, "fec_strategy": "B"}
+20.352400	-1	{"is_dummy": false, "fec_strategy": "B"}
+20.352500	-1	{"is_dummy": false, "fec_strategy": "B"}
+20.383915	-888	{"type": "FEC", "strategy": "B", "block_id": 113, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+20.527692	-888	{"type": "FEC", "strategy": "B", "block_id": 113, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+20.560200	-1	{"is_dummy": false, "fec_strategy": "B"}
+20.560300	-1	{"is_dummy": false, "fec_strategy": "B"}
+20.565500	1	{"is_dummy": false, "fec_strategy": "B"}
+20.565700	1	{"is_dummy": false, "fec_strategy": "B"}
+20.565800	1	{"is_dummy": false, "fec_strategy": "B"}
+20.568391	-888	{"type": "FEC", "strategy": "B", "block_id": 113, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+20.582525	-888	{"type": "FEC", "strategy": "B", "block_id": 113, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+20.615432	-888	{"type": "FEC", "strategy": "B", "block_id": 113, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+20.642468	888	{"type": "FEC", "strategy": "B", "block_id": 22, "protected_count": 10, "info": "Previous Block Repair", "is_dummy": true, "fec_strategy": "B"}
+20.770100	-1	{"is_dummy": false, "fec_strategy": "B"}
+20.770200	-1	{"is_dummy": false, "fec_strategy": "B"}
+20.770200	-1	{"is_dummy": false, "fec_strategy": "B"}
+20.770300	-1	{"is_dummy": false, "fec_strategy": "B"}
+20.770300	-1	{"is_dummy": false, "fec_strategy": "B"}
+20.770300	-1	{"is_dummy": false, "fec_strategy": "B"}
+20.770400	-1	{"is_dummy": false, "fec_strategy": "B"}
+20.770400	-1	{"is_dummy": false, "fec_strategy": "B"}
+20.775800	1	{"is_dummy": false, "fec_strategy": "B"}
+20.776100	1	{"is_dummy": false, "fec_strategy": "B"}
+20.776400	1	{"is_dummy": false, "fec_strategy": "B"}
+20.776700	1	{"is_dummy": false, "fec_strategy": "B"}
+20.809970	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+20.881942	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+20.884094	888	{"type": "FEC", "strategy": "B", "block_id": 23, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+20.889697	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+20.894537	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+20.906888	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+20.909821	888	{"type": "FEC", "strategy": "B", "block_id": 23, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+20.934534	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+21.028731	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+21.047828	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+21.054280	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+21.088140	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+21.099472	888	{"type": "FEC", "strategy": "B", "block_id": 23, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+21.125250	888	{"type": "FEC", "strategy": "B", "block_id": 23, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+21.143400	-1	{"is_dummy": false, "fec_strategy": "B"}
+21.168931	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+21.173716	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+21.277284	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+21.311439	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+21.339309	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+21.339853	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+21.362211	888	{"type": "FEC", "strategy": "B", "block_id": 23, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+21.373500	-1	{"is_dummy": false, "fec_strategy": "B"}
+21.373900	1	{"is_dummy": false, "fec_strategy": "B"}
+21.387600	-1	{"is_dummy": false, "fec_strategy": "B"}
+21.387700	-1	{"is_dummy": false, "fec_strategy": "B"}
+21.387800	-1	{"is_dummy": false, "fec_strategy": "B"}
+21.387800	-1	{"is_dummy": false, "fec_strategy": "B"}
+21.388700	1	{"is_dummy": false, "fec_strategy": "B"}
+21.396200	1	{"is_dummy": false, "fec_strategy": "B"}
+21.546920	888	{"type": "FEC", "strategy": "B", "block_id": 23, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+21.646300	1	{"is_dummy": false, "fec_strategy": "B"}
+21.772925	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+21.995581	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+22.063276	888	{"type": "FEC", "strategy": "B", "block_id": 23, "protected_count": 8, "is_dummy": true, "fec_strategy": "B"}
+22.149570	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+22.164464	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+22.197600	-1	{"is_dummy": false, "fec_strategy": "B"}
+22.200900	1	{"is_dummy": false, "fec_strategy": "B"}
+22.201000	1	{"is_dummy": false, "fec_strategy": "B"}
+22.212831	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 10, "info": "Previous Block Repair", "is_dummy": true, "fec_strategy": "B"}
+22.328064	-888	{"type": "FEC", "strategy": "B", "block_id": 114, "protected_count": 10, "info": "Previous Block Repair", "is_dummy": true, "fec_strategy": "B"}
+22.415400	-1	{"is_dummy": false, "fec_strategy": "B"}
+22.418700	1	{"is_dummy": false, "fec_strategy": "B"}
+22.418800	1	{"is_dummy": false, "fec_strategy": "B"}
+22.439969	-888	{"type": "FEC", "strategy": "B", "block_id": 115, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+22.474879	-888	{"type": "FEC", "strategy": "B", "block_id": 115, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+22.542074	-888	{"type": "FEC", "strategy": "B", "block_id": 115, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+22.698912	-888	{"type": "FEC", "strategy": "B", "block_id": 115, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+22.711178	-888	{"type": "FEC", "strategy": "B", "block_id": 115, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+22.746622	-888	{"type": "FEC", "strategy": "B", "block_id": 115, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+22.756310	-888	{"type": "FEC", "strategy": "B", "block_id": 115, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+22.776460	-888	{"type": "FEC", "strategy": "B", "block_id": 115, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+22.777428	888	{"type": "FEC", "strategy": "B", "block_id": 24, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+22.784503	888	{"type": "FEC", "strategy": "B", "block_id": 24, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+22.806600	-1	{"is_dummy": false, "fec_strategy": "B"}
+22.806700	-1	{"is_dummy": false, "fec_strategy": "B"}
+22.806800	-1	{"is_dummy": false, "fec_strategy": "B"}
+22.806800	-1	{"is_dummy": false, "fec_strategy": "B"}
+22.806800	-1	{"is_dummy": false, "fec_strategy": "B"}
+22.806900	-1	{"is_dummy": false, "fec_strategy": "B"}
+22.812500	1	{"is_dummy": false, "fec_strategy": "B"}
+22.812700	1	{"is_dummy": false, "fec_strategy": "B"}
+23.013375	-888	{"type": "FEC", "strategy": "B", "block_id": 115, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+23.015919	888	{"type": "FEC", "strategy": "B", "block_id": 24, "protected_count": 4, "is_dummy": true, "fec_strategy": "B"}
+23.025900	-1	{"is_dummy": false, "fec_strategy": "B"}
+23.026000	-1	{"is_dummy": false, "fec_strategy": "B"}
+23.026000	-1	{"is_dummy": false, "fec_strategy": "B"}
+23.026000	-1	{"is_dummy": false, "fec_strategy": "B"}
+23.026100	-1	{"is_dummy": false, "fec_strategy": "B"}
+23.026100	-1	{"is_dummy": false, "fec_strategy": "B"}
+23.031800	1	{"is_dummy": false, "fec_strategy": "B"}
+23.031900	1	{"is_dummy": false, "fec_strategy": "B"}
+23.104711	-888	{"type": "FEC", "strategy": "B", "block_id": 116, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+23.158207	888	{"type": "FEC", "strategy": "B", "block_id": 24, "protected_count": 6, "is_dummy": true, "fec_strategy": "B"}
+23.219693	-888	{"type": "FEC", "strategy": "B", "block_id": 116, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+23.234525	888	{"type": "FEC", "strategy": "B", "block_id": 24, "protected_count": 6, "is_dummy": true, "fec_strategy": "B"}
+23.262787	-888	{"type": "FEC", "strategy": "B", "block_id": 116, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+23.382030	-888	{"type": "FEC", "strategy": "B", "block_id": 116, "protected_count": 3, "is_dummy": true, "fec_strategy": "B"}
+23.391600	-1	{"is_dummy": false, "fec_strategy": "B"}
+23.391700	-1	{"is_dummy": false, "fec_strategy": "B"}
+23.477525	-888	{"type": "FEC", "strategy": "B", "block_id": 116, "protected_count": 5, "is_dummy": true, "fec_strategy": "B"}
+23.675300	-1	{"is_dummy": false, "fec_strategy": "B"}
+23.675400	-1	{"is_dummy": false, "fec_strategy": "B"}
+23.678100	1	{"is_dummy": false, "fec_strategy": "B"}
+23.678200	1	{"is_dummy": false, "fec_strategy": "B"}
+23.678300	1	{"is_dummy": false, "fec_strategy": "B"}
+23.778800	1	{"is_dummy": false, "fec_strategy": "B"}
+23.779000	1	{"is_dummy": false, "fec_strategy": "B"}
+23.834746	888	{"type": "FEC", "strategy": "B", "block_id": 25, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+23.885600	-1	{"is_dummy": false, "fec_strategy": "B"}
+23.885600	-1	{"is_dummy": false, "fec_strategy": "B"}
+23.901428	-888	{"type": "FEC", "strategy": "B", "block_id": 116, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+23.943261	888	{"type": "FEC", "strategy": "B", "block_id": 25, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+23.967951	-888	{"type": "FEC", "strategy": "B", "block_id": 116, "protected_count": 9, "is_dummy": true, "fec_strategy": "B"}
+24.031100	1	{"is_dummy": false, "fec_strategy": "B"}
+24.031100	1	{"is_dummy": false, "fec_strategy": "B"}
+24.031200	1	{"is_dummy": false, "fec_strategy": "B"}
+24.045400	1	{"is_dummy": false, "fec_strategy": "B"}
+24.050700	1	{"is_dummy": false, "fec_strategy": "B"}
+24.056400	1	{"is_dummy": false, "fec_strategy": "B"}
+24.056400	1	{"is_dummy": false, "fec_strategy": "B"}
+24.056500	1	{"is_dummy": false, "fec_strategy": "B"}
+24.056600	1	{"is_dummy": false, "fec_strategy": "B"}
+24.056600	1	{"is_dummy": false, "fec_strategy": "B"}
+24.056600	1	{"is_dummy": false, "fec_strategy": "B"}
+24.056700	1	{"is_dummy": false, "fec_strategy": "B"}
+24.056700	1	{"is_dummy": false, "fec_strategy": "B"}
+24.056700	1	{"is_dummy": false, "fec_strategy": "B"}
+24.056800	1	{"is_dummy": false, "fec_strategy": "B"}
+24.056800	1	{"is_dummy": false, "fec_strategy": "B"}
+24.056800	1	{"is_dummy": false, "fec_strategy": "B"}
+24.056900	1	{"is_dummy": false, "fec_strategy": "B"}
+24.056900	1	{"is_dummy": false, "fec_strategy": "B"}
+24.056900	1	{"is_dummy": false, "fec_strategy": "B"}
+24.056900	1	{"is_dummy": false, "fec_strategy": "B"}
+24.057000	1	{"is_dummy": false, "fec_strategy": "B"}
+24.057100	1	{"is_dummy": false, "fec_strategy": "B"}
+24.057100	1	{"is_dummy": false, "fec_strategy": "B"}
+24.060100	1	{"is_dummy": false, "fec_strategy": "B"}
+24.060300	1	{"is_dummy": false, "fec_strategy": "B"}
+24.060400	1	{"is_dummy": false, "fec_strategy": "B"}
+24.060400	1	{"is_dummy": false, "fec_strategy": "B"}
+24.060500	1	{"is_dummy": false, "fec_strategy": "B"}
+24.060500	1	{"is_dummy": false, "fec_strategy": "B"}
+24.060700	1	{"is_dummy": false, "fec_strategy": "B"}
+24.060800	1	{"is_dummy": false, "fec_strategy": "B"}
+24.060800	1	{"is_dummy": false, "fec_strategy": "B"}
+24.060800	1	{"is_dummy": false, "fec_strategy": "B"}
+24.060900	1	{"is_dummy": false, "fec_strategy": "B"}
+24.060900	1	{"is_dummy": false, "fec_strategy": "B"}
+24.061000	1	{"is_dummy": false, "fec_strategy": "B"}
+24.061000	1	{"is_dummy": false, "fec_strategy": "B"}
+24.061100	1	{"is_dummy": false, "fec_strategy": "B"}
+24.061100	1	{"is_dummy": false, "fec_strategy": "B"}
+24.095400	-1	{"is_dummy": false, "fec_strategy": "B"}
+24.095500	-1	{"is_dummy": false, "fec_strategy": "B"}
+24.118888	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 1, "is_dummy": true, "fec_strategy": "B"}
+24.309100	-1	{"is_dummy": false, "fec_strategy": "B"}
+24.437645	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+24.559700	-1	{"is_dummy": false, "fec_strategy": "B"}
+24.559700	-1	{"is_dummy": false, "fec_strategy": "B"}
+24.559800	-1	{"is_dummy": false, "fec_strategy": "B"}
+24.559800	1	{"is_dummy": false, "fec_strategy": "B"}
+24.559800	-1	{"is_dummy": false, "fec_strategy": "B"}
+24.559900	-1	{"is_dummy": false, "fec_strategy": "B"}
+24.701817	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+24.862241	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+24.914955	888	{"type": "FEC", "strategy": "B", "block_id": 29, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+25.034438	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+25.286579	888	{"type": "FEC", "strategy": "B", "block_id": 29, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+25.384990	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+25.646156	888	{"type": "FEC", "strategy": "B", "block_id": 29, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+25.669057	888	{"type": "FEC", "strategy": "B", "block_id": 29, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+25.679938	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+25.705965	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+25.790389	888	{"type": "FEC", "strategy": "B", "block_id": 29, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+25.813524	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+25.854416	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+25.888741	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+26.188019	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+26.212443	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+26.322476	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+26.342685	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+26.528628	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+26.544132	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+26.569736	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+26.598211	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+26.739114	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+26.946450	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+27.084443	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+27.361589	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+27.486050	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+27.589107	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+27.614775	888	{"type": "FEC", "strategy": "B", "block_id": 29, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+27.728509	888	{"type": "FEC", "strategy": "B", "block_id": 29, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+27.890442	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+28.040110	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+28.048734	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+28.241552	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+28.379095	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+28.544428	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+28.650411	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+28.800983	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+28.836258	888	{"type": "FEC", "strategy": "B", "block_id": 29, "protected_count": 2, "is_dummy": true, "fec_strategy": "B"}
+28.908174	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+28.923750	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+28.978816	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+29.081151	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}
+29.156776	-888	{"type": "FEC", "strategy": "B", "block_id": 117, "protected_count": 7, "is_dummy": true, "fec_strategy": "B"}

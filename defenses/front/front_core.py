@@ -17,7 +17,70 @@ class FrontDefense:
         self.max_wnd = float(config.get('max_wnd', 10))
         self.min_wnd = float(config.get('min_wnd', 10))
         
+        self.dummies = []
+        self.dummy_idx = 0
+        self.is_initialized = False
+
+    def on_real_packet(self, pkt):
+        pass
+
+    def decide_next_dummy(self, current_time, next_real_arrival_time=float('inf')):
+        if not self.is_initialized:
+            # We assume current_time is session start if not initialized
+            # Estimate session duration: Front uses fixed count mostly, so duration matters less for count
+            # but matters for filtering. We'll generate full count.
+            start_time = current_time
+            self._init_schedule(start_time, next_real_arrival_time)
+            
+        if self.dummy_idx < len(self.dummies):
+            next_dummy = self.dummies[self.dummy_idx]
+            # If dummy is scheduled before next real packet, emit it
+            if next_dummy['time'] <= next_real_arrival_time:
+                self.dummy_idx += 1
+                return next_dummy
+        return None
+
+    def _init_schedule(self, start_time, end_time_estimate):
+        # Generate Timestamps based on Rayleigh
+        if self.client_min_dummy_pkt_num != self.client_dummy_pkt_num:
+            n_client_dummy = np.random.randint(self.client_min_dummy_pkt_num, self.client_dummy_pkt_num)
+        else:
+            n_client_dummy = self.client_dummy_pkt_num
+
+        if self.server_min_dummy_pkt_num != self.server_dummy_pkt_num:
+            n_server_dummy = np.random.randint(self.server_min_dummy_pkt_num, self.server_dummy_pkt_num)
+        else:
+            n_server_dummy = self.server_dummy_pkt_num
+
+        client_wnd = np.random.uniform(self.min_wnd, self.max_wnd)
+        server_wnd = np.random.uniform(self.min_wnd, self.max_wnd)
+
+        # Client Dummies
+        c_ts = self._get_timestamps(client_wnd, n_client_dummy)
+        # Shift relative to start_time
+        c_ts = [t + start_time + self.start_padding_time for t in c_ts]
+        
+        # Server Dummies
+        s_ts = self._get_timestamps(server_wnd, n_server_dummy)
+        s_ts = [t + start_time + self.start_padding_time for t in s_ts]
+
+        temp = []
+        for t in c_ts:
+            temp.append({'time': t, 'length': 888, 'is_dummy': True})
+        for t in s_ts:
+            temp.append({'time': t, 'length': -888, 'is_dummy': True})
+        
+        temp.sort(key=lambda x: x['time'])
+        self.dummies = temp
+        self.is_initialized = True
+
+    
+    
+    
+    
+    '''
     def get_schedule(self, trace):
+
         """
         Returns a list of packets: [time, length, is_dummy]
         This represents the 'Noisy Trace' with dummy packets inserted.
@@ -71,6 +134,7 @@ class FrontDefense:
         packets.sort(key=lambda x: x[0])
         
         return packets
+    '''
 
     def _get_timestamps(self, wnd, num):
         # Rayleigh distribution

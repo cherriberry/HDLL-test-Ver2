@@ -15,7 +15,109 @@ class TamarawDefense:
         self.method = int(config.get('method', 0)) # Default to constant rate
         self.datasize = 1 # Assuming unit size
         self.dummycode = 1 # Assuming unit size for dummy
+        self.is_initialized = False
+        self.in_queue = [] # Incoming
+        self.out_queue = [] # Outgoing
+        self.next_emit_time = [0.0, 0.0] # [out, in]
+        
+    def on_real_packet(self, pkt):
+        # When a real packet arrives from APP, it goes to queue
+        # pkt: [time, length]
+        if not self.is_initialized:
+             self._init_state(pkt[0])
+             
+        direction = 0 if pkt[1] > 0 else 1
+        if direction == 0:
+             self.out_queue.append(pkt)
+        else:
+             self.in_queue.append(pkt)
 
+    def decide_next_dummy(self, current_time, next_real_arrival_time=float('inf')):
+        # Tamaraw emits at fixed intervals.
+        # We check if next_emit_time <= next_real_arrival_time
+        # But wait, Tamaraw emits real OR dummy packets.
+        # If emit is Real, we need to return it?
+        # The interface requested "decide if insert DUMMY".
+        # This implies real packets are handled by the caller loop.
+        # But Tamaraw shapes real packets too!
+        # If I return None, the caller sends 'next_real_packet'. 
+        # But Tamaraw might want to DELAY that packet.
+        # If I can't delay, I can't do Tamaraw properly.
+        # Assumption: The caller will ONLY send real packets when I say "OK" or 
+        # the caller's loop is driven by ME?
+        
+        # User said: "Loop sending next real packet" in verify_fec_new.
+        # This implies `real_packet` is ready to go.
+        # If Tamaraw is used, maybe we just use it for Filling Gaps (Padding Only)?
+        # If so, we just check if we should insert dummy between previous real and next real.
+        
+        # Simplify for Padding Only verification:
+        # Check if gap > interval. If so, fill with dummies.
+        
+        if not self.is_initialized:
+             if next_real_arrival_time != float('inf'):
+                  self._init_state(next_real_arrival_time)
+             else:
+                  return None
+
+        # Logic: We maintain `next_emit_time` for both directions.
+        # If `next_emit_time < next_real_arrival_time`, we emit a Dummy?
+        # Only if we don't have real packets queued?
+        # But in this loop, real packets are coming from "future" (next_real_arrival_time).
+        # So we have no queued real packets (assuming we process one by one).
+        
+        # Find earliest emit time
+        if self.next_emit_time[0] <= self.next_emit_time[1]:
+             earliest_dir = 0
+             earliest_time = self.next_emit_time[0]
+        else:
+             earliest_dir = 1
+             earliest_time = self.next_emit_time[1]
+             
+        if earliest_time < next_real_arrival_time:
+             # Time to emit something
+             # Update schedule
+             if earliest_dir == 0:
+                  interval = self._anoa_time([0, self.method, 0])
+                  self.next_emit_time[0] += interval
+                  return {'time': earliest_time, 'length': 888, 'is_dummy': True}
+             else:
+                  interval = self._anoa_time([1, self.method, 0])
+                  self.next_emit_time[1] += interval
+                  return {'time': earliest_time, 'length': -888, 'is_dummy': True}
+        return None
+
+    
+    def on_real_packet(self, pkt):
+        # We need to update state to match real packet time if it "pushes" schedule?
+        # Or at least allow the real packet to pass.
+        # pkt: [time, length]
+        if not self.is_initialized:
+             self._init_state(pkt[0])
+        
+        direction = 0 if pkt[1] > 0 else 1
+        # Advance schedule? If real packet comes LATER than schedule, we pad (handled above).
+        # use pkt[0]
+        # But if real packet comes SOONER than schedule? We just delay it in theory
+        # In practical loop here, we accept it.
+        # Update schedule to be AT LEAST pkt[0] + interval?
+        # Anoa logic: next = current + interval.
+        # But we align real packet to slots.
+        # If pkt comes at 5.0, and next_schedule is 5.1.
+        # We emit pkt at 5.1.
+        # If loop forces emit at 5.0 (pkt[0]), we break schedule.
+        # We ignore strict shaping for this verification loop.
+        
+        # Advance schedule to ensure next dummy is after this real packet
+        if self.next_emit_time[direction] <= pkt[0]:
+             self.next_emit_time[direction] = pkt[0] + self._anoa_time([direction, self.method, 0])
+
+    def _init_state(self, start_time):
+
+        self.next_emit_time = [start_time, start_time]
+        self.is_initialized = True
+
+    '''
     def get_schedule(self, trace):
         """
         Generates the full schedule including dummy packets.
@@ -52,6 +154,7 @@ class TamarawDefense:
             final_trace.append([pkt[0] + start_time, pkt[1], pkt[2]])
             
         return final_trace
+    '''
 
     def _fsign(self, num):
         if num > 0: return 0

@@ -15,7 +15,39 @@ class GlueDefense:
             self.noise = (self.noise.lower() == 'true')
         self.waiting_time = float(config.get('waiting_time', 10.0))
         self.traces_path = config.get('traces_path', None)
-        
+        self.pending_dummy = None
+
+    def on_real_packet(self, pkt):
+        """
+        pkt: [type, len, is_dummy]
+        When a real packet is sent/processed, Glue schedules a dummy slot right after.
+        """
+        ts = pkt[0]
+        # Glue logic: inject dummy after every real packet.
+        # We assume pkt is real.
+        self.pending_dummy = {
+            'time': ts + 0.0001,
+            'length': 0,
+            'is_dummy': True
+        }
+
+    def decide_next_dummy(self, current_time, next_real_arrival_time=float('inf')):
+        if self.pending_dummy:
+             # Check if we can insert it before next real packet
+             if self.pending_dummy['time'] <= next_real_arrival_time:
+                  dummy = self.pending_dummy
+                  self.pending_dummy = None
+                  return dummy
+             else:
+                  # If next real packet is sooner, we might lose the chance?
+                  # Or we just delay the dummy?
+                  # Glue's design usually fits it in the gap.
+                  # If gap is too small, maybe we skip? 
+                  # For now, let's return it only if fit.
+                  pass
+        return None
+    
+    '''  
     def apply(self, trace):
         """
         trace: np.array([[time, length], ...])
@@ -112,7 +144,7 @@ class GlueDefense:
             # Length 0 or specific? Front used 888. I'll use 0 to indicate "Ask Injector".
             
         return result_schedule
-
+    '''
     def _get_noise_trace(self):
         # Implementation depends on file system
         # Simplified: Return random packets
