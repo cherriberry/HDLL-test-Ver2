@@ -2,7 +2,7 @@
 *.ini
 __pycache__/
 *.log
-/data
+data/
 *.csv
 *.json
 *.cell
