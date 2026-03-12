@@ -1,0 +1,2748 @@
+0.050000	1
+0.301600	1
+0.301601	1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 2}
+0.519500	-1
+0.521800	1
+0.621801	1
+0.777700	-1
+0.777701	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 2}
+0.781301	1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 5}
+0.781301	1
+0.781400	1
+1.025000	-1
+1.025100	-1
+1.025100	-1
+1.025100	-1
+1.025101	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 6}
+1.025101	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 6}
+1.025200	-1
+1.025200	-1
+1.025200	-1
+1.025201	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 9}
+1.025201	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 9}
+1.234900	-1
+1.234901	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 10}
+1.241500	1
+1.241501	1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 7}
+1.241700	1
+1.452600	-1
+1.452601	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 11}
+1.452700	-1
+1.452700	-1
+1.452701	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 13}
+1.452800	-1
+1.452800	-1
+1.452800	-1
+1.452801	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 17}
+1.452801	-1
+1.452801	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 17}
+1.457700	1
+1.457701	1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 9}
+1.462800	1
+1.602800	-1
+1.713200	1
+2.166101	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 18}
+2.166101	-1
+2.316100	-1
+2.364700	-1
+2.364701	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 19}
+2.364800	-1
+2.364800	-1
+2.364801	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 22}
+2.364801	-1
+2.364801	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 22}
+2.364801	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 22}
+2.364900	-1
+2.364901	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 23}
+2.376800	-1
+2.376801	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 24}
+2.377000	1
+2.514800	-1
+2.586700	-1
+2.586701	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 25}
+2.822800	1
+2.822801	1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 13}
+2.910400	-1
+2.910401	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 26}
+3.000300	1
+3.000301	1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 14}
+3.073701	1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 15}
+3.073701	1
+3.102600	1
+3.102601	1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 16}
+3.223700	1
+3.244800	-1
+3.244801	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 27}
+3.246100	1
+3.246101	1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 18}
+3.246200	1
+3.246201	1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 19}
+3.250700	1
+3.250701	1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 20}
+3.274900	1
+3.353100	1
+3.353101	1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 21}
+3.375300	1
+3.375301	1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 22}
+3.447400	-1
+3.447401	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 28}
+3.448000	1
+3.448001	1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 23}
+3.690200	-1
+3.690300	-1
+3.690301	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 30}
+3.693601	1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 24}
+3.693601	1
+3.693700	1
+3.693701	1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 25}
+3.696400	1
+3.696401	1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 27}
+3.696401	1
+4.289000	-1
+4.289001	-1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 31}
+4.289100	-1
+4.289100	-1
+4.289100	-1
+4.289101	-1	{"type": "FEC", "strategy": "D", "start_id": 3, "end_id": 34}
+4.289101	-1	{"type": "FEC", "strategy": "D", "start_id": 3, "end_id": 34}
+4.289101	-1	{"type": "FEC", "strategy": "D", "start_id": 3, "end_id": 34}
+4.289200	-1
+4.289200	-1
+4.289201	-1	{"type": "FEC", "strategy": "D", "start_id": 6, "end_id": 37}
+4.289201	-1
+4.289701	1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 28}
+4.289701	1
+4.296600	1
+4.303800	1
+4.339200	1
+4.339200	1
+4.339201	1	{"type": "FEC", "strategy": "D", "start_id": 1, "end_id": 32}
+4.389100	-1	{"type": "FEC", "strategy": "D", "start_id": 6, "end_id": 37}
+4.389100	-1	{"type": "FEC", "strategy": "D", "start_id": 6, "end_id": 37}
+4.389100	-1	{"type": "FEC", "strategy": "D", "start_id": 7, "end_id": 38}
+4.389100	-1
+4.389101	-1
+4.389101	-1
+4.389101	-1	{"type": "FEC", "strategy": "D", "start_id": 9, "end_id": 40}
+4.389101	-1	{"type": "FEC", "strategy": "D", "start_id": 9, "end_id": 40}
+4.389101	-1
+4.389101	-1
+4.389101	-1	{"type": "FEC", "strategy": "D", "start_id": 11, "end_id": 42}
+4.389101	-1	{"type": "FEC", "strategy": "D", "start_id": 11, "end_id": 42}
+4.389200	-1
+4.389200	-1
+4.389701	1
+4.389701	1	{"type": "FEC", "strategy": "D", "start_id": 2, "end_id": 33}
+4.389701	1
+4.389701	1	{"type": "FEC", "strategy": "D", "start_id": 3, "end_id": 34}
+4.389701	1
+4.389701	1	{"type": "FEC", "strategy": "D", "start_id": 4, "end_id": 35}
+4.396600	1	{"type": "FEC", "strategy": "D", "start_id": 5, "end_id": 36}
+4.396600	1
+4.396600	1
+4.396601	1	{"type": "FEC", "strategy": "D", "start_id": 6, "end_id": 37}
+4.403800	1
+4.439200	1	{"type": "FEC", "strategy": "D", "start_id": 7, "end_id": 38}
+4.439200	-1
+4.489100	-1
+4.489100	-1
+4.489101	-1	{"type": "FEC", "strategy": "D", "start_id": 16, "end_id": 47}
+4.489101	-1
+4.489101	-1	{"type": "FEC", "strategy": "D", "start_id": 16, "end_id": 47}
+4.489101	-1	{"type": "FEC", "strategy": "D", "start_id": 16, "end_id": 47}
+4.489101	-1
+4.489101	-1	{"type": "FEC", "strategy": "D", "start_id": 17, "end_id": 48}
+4.489101	-1
+4.489101	-1	{"type": "FEC", "strategy": "D", "start_id": 18, "end_id": 49}
+4.489101	-1
+4.489101	-1
+4.489200	-1	{"type": "FEC", "strategy": "D", "start_id": 20, "end_id": 51}
+4.489200	-1	{"type": "FEC", "strategy": "D", "start_id": 20, "end_id": 51}
+4.489201	-1
+4.489201	-1
+4.494600	1
+4.494601	1	{"type": "FEC", "strategy": "D", "start_id": 8, "end_id": 39}
+4.497500	1
+4.497501	1	{"type": "FEC", "strategy": "D", "start_id": 9, "end_id": 40}
+4.589101	-1	{"type": "FEC", "strategy": "D", "start_id": 23, "end_id": 54}
+4.589101	-1
+4.589101	-1	{"type": "FEC", "strategy": "D", "start_id": 23, "end_id": 54}
+4.589101	-1	{"type": "FEC", "strategy": "D", "start_id": 23, "end_id": 54}
+4.589101	-1
+4.589200	-1	{"type": "FEC", "strategy": "D", "start_id": 24, "end_id": 55}
+4.589200	-1
+4.589200	-1
+4.594600	1
+4.594600	1	{"type": "FEC", "strategy": "D", "start_id": 11, "end_id": 42}
+4.594600	1
+4.594600	1	{"type": "FEC", "strategy": "D", "start_id": 12, "end_id": 43}
+4.594600	1
+4.689101	-1	{"type": "FEC", "strategy": "D", "start_id": 26, "end_id": 57}
+4.689101	-1	{"type": "FEC", "strategy": "D", "start_id": 26, "end_id": 57}
+4.689101	-1
+4.689101	-1
+4.689101	-1	{"type": "FEC", "strategy": "D", "start_id": 28, "end_id": 59}
+4.689101	-1	{"type": "FEC", "strategy": "D", "start_id": 28, "end_id": 59}
+4.689101	-1
+4.689101	-1
+4.689101	-1	{"type": "FEC", "strategy": "D", "start_id": 30, "end_id": 61}
+4.689101	-1	{"type": "FEC", "strategy": "D", "start_id": 30, "end_id": 61}
+4.709900	1
+4.744600	1
+4.789101	-1	{"type": "FEC", "strategy": "D", "start_id": 31, "end_id": 62}
+4.789101	-1
+4.881500	-1
+4.881501	-1	{"type": "FEC", "strategy": "D", "start_id": 32, "end_id": 63}
+4.881600	-1
+4.881601	-1	{"type": "FEC", "strategy": "D", "start_id": 34, "end_id": 65}
+4.881601	-1
+4.881700	-1
+4.881700	-1
+4.881701	-1	{"type": "FEC", "strategy": "D", "start_id": 37, "end_id": 68}
+4.881701	-1
+4.881701	-1	{"type": "FEC", "strategy": "D", "start_id": 37, "end_id": 68}
+4.881800	-1
+4.881801	-1	{"type": "FEC", "strategy": "D", "start_id": 38, "end_id": 69}
+4.884500	1
+4.886600	1
+4.886601	1	{"type": "FEC", "strategy": "D", "start_id": 15, "end_id": 46}
+4.886601	1
+5.031600	-1
+5.031700	-1
+5.048300	1
+5.059801	-1	{"type": "FEC", "strategy": "D", "start_id": 39, "end_id": 70}
+5.059801	-1
+5.059900	-1
+5.059901	-1	{"type": "FEC", "strategy": "D", "start_id": 40, "end_id": 71}
+5.060000	-1
+5.060000	-1
+5.060001	-1	{"type": "FEC", "strategy": "D", "start_id": 42, "end_id": 73}
+5.060100	-1
+5.060100	-1
+5.060101	-1	{"type": "FEC", "strategy": "D", "start_id": 45, "end_id": 76}
+5.060101	-1
+5.060101	-1	{"type": "FEC", "strategy": "D", "start_id": 45, "end_id": 76}
+5.060200	-1
+5.060201	-1	{"type": "FEC", "strategy": "D", "start_id": 46, "end_id": 77}
+5.066900	1
+5.066901	1	{"type": "FEC", "strategy": "D", "start_id": 16, "end_id": 47}
+5.085700	1
+5.085701	1	{"type": "FEC", "strategy": "D", "start_id": 17, "end_id": 48}
+5.085800	1
+5.085801	1	{"type": "FEC", "strategy": "D", "start_id": 18, "end_id": 49}
+5.086001	1	{"type": "FEC", "strategy": "D", "start_id": 19, "end_id": 50}
+5.086001	1
+5.104900	1
+5.137300	1
+5.137301	1	{"type": "FEC", "strategy": "D", "start_id": 21, "end_id": 52}
+5.159801	-1	{"type": "FEC", "strategy": "D", "start_id": 47, "end_id": 78}
+5.159801	-1
+5.160100	-1	{"type": "FEC", "strategy": "D", "start_id": 48, "end_id": 79}
+5.160100	-1
+5.160100	-1
+5.160100	-1
+5.160101	-1	{"type": "FEC", "strategy": "D", "start_id": 50, "end_id": 81}
+5.160101	-1	{"type": "FEC", "strategy": "D", "start_id": 50, "end_id": 81}
+5.160101	-1
+5.160101	-1	{"type": "FEC", "strategy": "D", "start_id": 52, "end_id": 83}
+5.160101	-1
+5.160101	-1	{"type": "FEC", "strategy": "D", "start_id": 52, "end_id": 83}
+5.160101	-1
+5.160200	-1
+5.160200	-1	{"type": "FEC", "strategy": "D", "start_id": 54, "end_id": 85}
+5.160201	-1	{"type": "FEC", "strategy": "D", "start_id": 54, "end_id": 85}
+5.248300	1
+5.248301	1	{"type": "FEC", "strategy": "D", "start_id": 22, "end_id": 53}
+5.260101	-1
+5.260101	-1	{"type": "FEC", "strategy": "D", "start_id": 55, "end_id": 86}
+5.287000	-1
+5.287100	-1
+5.287200	-1
+5.287800	1
+5.287801	1	{"type": "FEC", "strategy": "D", "start_id": 23, "end_id": 54}
+5.295401	1	{"type": "FEC", "strategy": "D", "start_id": 24, "end_id": 55}
+5.295401	1
+5.295901	1	{"type": "FEC", "strategy": "D", "start_id": 25, "end_id": 56}
+5.295901	1
+5.297900	1
+5.302700	1
+5.302701	1	{"type": "FEC", "strategy": "D", "start_id": 27, "end_id": 58}
+5.387801	1
+5.387801	1	{"type": "FEC", "strategy": "D", "start_id": 28, "end_id": 59}
+5.395401	1
+5.395401	1	{"type": "FEC", "strategy": "D", "start_id": 29, "end_id": 60}
+5.395401	1
+5.395401	1	{"type": "FEC", "strategy": "D", "start_id": 30, "end_id": 61}
+5.445400	1
+5.445900	1
+5.474700	-1
+5.474701	-1	{"type": "FEC", "strategy": "D", "start_id": 59, "end_id": 90}
+5.474800	-1
+5.474801	-1	{"type": "FEC", "strategy": "D", "start_id": 60, "end_id": 91}
+5.489501	-1	{"type": "FEC", "strategy": "D", "start_id": 61, "end_id": 92}
+5.489501	-1
+5.495900	1
+5.495901	1	{"type": "FEC", "strategy": "D", "start_id": 31, "end_id": 62}
+5.496400	1
+5.496500	1
+5.496501	1	{"type": "FEC", "strategy": "D", "start_id": 33, "end_id": 64}
+5.496701	1	{"type": "FEC", "strategy": "D", "start_id": 34, "end_id": 65}
+5.496701	1
+5.639500	-1
+5.646700	1
+5.692701	-1	{"type": "FEC", "strategy": "D", "start_id": 62, "end_id": 93}
+5.692800	-1
+5.696700	-1
+5.788900	-1
+5.792701	-1	{"type": "FEC", "strategy": "D", "start_id": 64, "end_id": 95}
+5.792800	-1
+5.792800	-1	{"type": "FEC", "strategy": "D", "start_id": 65, "end_id": 96}
+5.850400	-1
+5.850401	-1	{"type": "FEC", "strategy": "D", "start_id": 66, "end_id": 97}
+5.850500	-1
+5.851100	1
+5.851101	1	{"type": "FEC", "strategy": "D", "start_id": 35, "end_id": 66}
+5.886300	1
+5.886301	1	{"type": "FEC", "strategy": "D", "start_id": 36, "end_id": 67}
+5.886500	1
+5.886501	1	{"type": "FEC", "strategy": "D", "start_id": 37, "end_id": 68}
+5.886601	1	{"type": "FEC", "strategy": "D", "start_id": 38, "end_id": 69}
+5.886601	1
+5.886700	1
+5.886701	1	{"type": "FEC", "strategy": "D", "start_id": 39, "end_id": 70}
+5.887100	1
+5.887101	1	{"type": "FEC", "strategy": "D", "start_id": 40, "end_id": 71}
+5.887201	1	{"type": "FEC", "strategy": "D", "start_id": 41, "end_id": 72}
+5.887201	1
+5.888900	-1
+5.888900	-1
+5.892701	-1	{"type": "FEC", "strategy": "D", "start_id": 69, "end_id": 100}
+5.892701	-1	{"type": "FEC", "strategy": "D", "start_id": 69, "end_id": 100}
+5.950400	-1
+5.950401	-1	{"type": "FEC", "strategy": "D", "start_id": 70, "end_id": 101}
+5.950401	-1
+5.950500	-1	{"type": "FEC", "strategy": "D", "start_id": 71, "end_id": 102}
+5.988900	-1	{"type": "FEC", "strategy": "D", "start_id": 72, "end_id": 103}
+5.988900	-1
+5.988900	-1
+5.988900	-1
+5.988900	-1
+5.992701	-1	{"type": "FEC", "strategy": "D", "start_id": 75, "end_id": 106}
+5.992701	-1	{"type": "FEC", "strategy": "D", "start_id": 75, "end_id": 106}
+5.992701	-1
+6.037200	1
+6.050400	-1	{"type": "FEC", "strategy": "D", "start_id": 76, "end_id": 107}
+6.088900	-1	{"type": "FEC", "strategy": "D", "start_id": 77, "end_id": 108}
+6.088900	-1
+6.092701	-1
+6.092701	-1	{"type": "FEC", "strategy": "D", "start_id": 79, "end_id": 110}
+6.092701	-1
+6.092701	-1	{"type": "FEC", "strategy": "D", "start_id": 79, "end_id": 110}
+6.100500	-1
+6.184300	-1
+6.184301	-1	{"type": "FEC", "strategy": "D", "start_id": 80, "end_id": 111}
+6.303601	-1	{"type": "FEC", "strategy": "D", "start_id": 81, "end_id": 112}
+6.303601	-1
+6.303700	-1
+6.336600	1
+6.430900	-1
+6.430901	-1	{"type": "FEC", "strategy": "D", "start_id": 84, "end_id": 115}
+6.430901	-1
+6.431400	1
+6.431401	1	{"type": "FEC", "strategy": "D", "start_id": 42, "end_id": 73}
+6.469700	1
+6.538900	-1
+6.580700	-1
+6.603600	-1
+6.634900	-1
+6.634901	-1	{"type": "FEC", "strategy": "D", "start_id": 85, "end_id": 116}
+6.635001	-1	{"type": "FEC", "strategy": "D", "start_id": 86, "end_id": 117}
+6.635001	-1
+6.666200	1
+6.666201	1	{"type": "FEC", "strategy": "D", "start_id": 44, "end_id": 75}
+7.165200	-1
+7.165200	-1
+7.165201	-1	{"type": "FEC", "strategy": "D", "start_id": 88, "end_id": 119}
+7.165300	-1
+7.217600	1
+7.265200	-1	{"type": "FEC", "strategy": "D", "start_id": 90, "end_id": 121}
+7.265200	-1
+7.265200	-1
+7.265201	-1
+7.265300	-1	{"type": "FEC", "strategy": "D", "start_id": 93, "end_id": 124}
+7.365200	-1
+7.365200	-1	{"type": "FEC", "strategy": "D", "start_id": 93, "end_id": 124}
+7.365200	-1
+7.365200	-1	{"type": "FEC", "strategy": "D", "start_id": 94, "end_id": 125}
+7.365200	-1
+7.365200	-1	{"type": "FEC", "strategy": "D", "start_id": 95, "end_id": 126}
+7.365200	-1
+7.365201	-1	{"type": "FEC", "strategy": "D", "start_id": 96, "end_id": 127}
+7.365201	-1
+7.365300	-1
+7.390100	1
+7.390101	1	{"type": "FEC", "strategy": "D", "start_id": 46, "end_id": 77}
+7.415200	-1
+7.465200	-1	{"type": "FEC", "strategy": "D", "start_id": 99, "end_id": 130}
+7.465200	-1
+7.465200	-1	{"type": "FEC", "strategy": "D", "start_id": 99, "end_id": 130}
+7.465200	-1
+7.465200	-1	{"type": "FEC", "strategy": "D", "start_id": 100, "end_id": 131}
+7.465200	-1
+7.465200	-1	{"type": "FEC", "strategy": "D", "start_id": 101, "end_id": 132}
+7.465200	-1
+7.465201	-1
+7.465201	-1	{"type": "FEC", "strategy": "D", "start_id": 103, "end_id": 134}
+7.465201	-1	{"type": "FEC", "strategy": "D", "start_id": 103, "end_id": 134}
+7.465201	-1
+7.515200	-1	{"type": "FEC", "strategy": "D", "start_id": 99, "end_id": 130}
+7.540300	1
+7.565200	-1	{"type": "FEC", "strategy": "D", "start_id": 106, "end_id": 137}
+7.565200	-1	{"type": "FEC", "strategy": "D", "start_id": 106, "end_id": 137}
+7.565200	-1
+7.565200	-1	{"type": "FEC", "strategy": "D", "start_id": 108, "end_id": 139}
+7.565200	-1
+7.565201	-1	{"type": "FEC", "strategy": "D", "start_id": 108, "end_id": 139}
+7.565201	-1
+7.565201	-1	{"type": "FEC", "strategy": "D", "start_id": 109, "end_id": 140}
+7.575100	1
+7.575101	1	{"type": "FEC", "strategy": "D", "start_id": 48, "end_id": 79}
+7.575300	1
+7.578200	1
+7.578201	1	{"type": "FEC", "strategy": "D", "start_id": 51, "end_id": 82}
+7.578201	1
+7.601400	1
+7.601401	1	{"type": "FEC", "strategy": "D", "start_id": 52, "end_id": 83}
+7.615200	-1
+7.615200	-1
+7.615200	-1	{"type": "FEC", "strategy": "D", "start_id": 110, "end_id": 141}
+7.615300	-1
+7.615300	-1
+7.665200	-1
+7.665200	-1	{"type": "FEC", "strategy": "D", "start_id": 111, "end_id": 142}
+7.665200	-1
+7.665200	-1
+7.665200	-1	{"type": "FEC", "strategy": "D", "start_id": 113, "end_id": 144}
+7.665200	-1	{"type": "FEC", "strategy": "D", "start_id": 113, "end_id": 144}
+7.665200	-1
+7.665200	-1
+7.665201	-1	{"type": "FEC", "strategy": "D", "start_id": 116, "end_id": 147}
+7.665201	-1
+7.715300	-1
+7.715300	-1	{"type": "FEC", "strategy": "D", "start_id": 117, "end_id": 148}
+7.715300	-1
+7.715300	-1
+7.728100	1
+7.765200	-1
+7.765200	-1	{"type": "FEC", "strategy": "D", "start_id": 120, "end_id": 151}
+7.765200	-1	{"type": "FEC", "strategy": "D", "start_id": 120, "end_id": 151}
+7.765200	-1	{"type": "FEC", "strategy": "D", "start_id": 120, "end_id": 151}
+7.765200	-1
+7.765200	-1
+7.765200	-1
+7.765200	-1	{"type": "FEC", "strategy": "D", "start_id": 123, "end_id": 154}
+7.765201	-1	{"type": "FEC", "strategy": "D", "start_id": 123, "end_id": 154}
+7.765201	-1	{"type": "FEC", "strategy": "D", "start_id": 123, "end_id": 154}
+7.765201	-1
+7.851700	1
+7.865200	-1	{"type": "FEC", "strategy": "D", "start_id": 124, "end_id": 155}
+7.865200	-1
+7.865200	-1
+7.865200	-1
+7.865200	-1	{"type": "FEC", "strategy": "D", "start_id": 128, "end_id": 159}
+7.865200	-1
+7.889200	1
+7.951701	1	{"type": "FEC", "strategy": "D", "start_id": 54, "end_id": 85}
+8.165200	-1
+8.180600	-1
+8.180601	-1	{"type": "FEC", "strategy": "D", "start_id": 129, "end_id": 160}
+8.180700	-1
+8.180701	-1	{"type": "FEC", "strategy": "D", "start_id": 131, "end_id": 162}
+8.180701	-1
+8.180800	-1
+8.180801	-1	{"type": "FEC", "strategy": "D", "start_id": 133, "end_id": 164}
+8.180801	-1
+8.180801	-1	{"type": "FEC", "strategy": "D", "start_id": 133, "end_id": 164}
+8.189000	1
+8.189001	1	{"type": "FEC", "strategy": "D", "start_id": 55, "end_id": 86}
+8.191800	1
+8.191801	1	{"type": "FEC", "strategy": "D", "start_id": 56, "end_id": 87}
+8.383100	-1
+8.383101	-1	{"type": "FEC", "strategy": "D", "start_id": 134, "end_id": 165}
+8.383200	-1
+8.383201	-1	{"type": "FEC", "strategy": "D", "start_id": 135, "end_id": 166}
+8.388801	1	{"type": "FEC", "strategy": "D", "start_id": 57, "end_id": 88}
+8.388801	1
+8.391800	1
+8.391800	1
+8.391801	1	{"type": "FEC", "strategy": "D", "start_id": 59, "end_id": 90}
+8.442700	1
+8.442701	1	{"type": "FEC", "strategy": "D", "start_id": 61, "end_id": 92}
+8.483100	-1
+8.483101	-1
+8.483101	-1	{"type": "FEC", "strategy": "D", "start_id": 138, "end_id": 169}
+8.483200	-1	{"type": "FEC", "strategy": "D", "start_id": 138, "end_id": 169}
+8.483200	-1	{"type": "FEC", "strategy": "D", "start_id": 138, "end_id": 169}
+8.483201	-1
+8.483201	-1	{"type": "FEC", "strategy": "D", "start_id": 139, "end_id": 170}
+8.491801	1	{"type": "FEC", "strategy": "D", "start_id": 60, "end_id": 91}
+8.491801	1
+8.538800	1
+8.543000	1
+8.605601	1	{"type": "FEC", "strategy": "D", "start_id": 62, "end_id": 93}
+8.605601	1
+8.605701	1	{"type": "FEC", "strategy": "D", "start_id": 63, "end_id": 94}
+8.605701	1
+8.644100	1
+8.683300	-1
+8.755600	1
+8.783300	-1
+8.783300	-1	{"type": "FEC", "strategy": "D", "start_id": 140, "end_id": 171}
+8.809100	-1
+8.809101	-1	{"type": "FEC", "strategy": "D", "start_id": 141, "end_id": 172}
+8.890300	1
+8.890301	1	{"type": "FEC", "strategy": "D", "start_id": 66, "end_id": 97}
+8.890301	1
+8.890400	1
+9.049300	-1
+9.049301	-1	{"type": "FEC", "strategy": "D", "start_id": 142, "end_id": 173}
+9.049500	-1
+9.049501	-1	{"type": "FEC", "strategy": "D", "start_id": 143, "end_id": 174}
+9.055700	1
+9.109800	1
+9.189100	1
+9.189101	1	{"type": "FEC", "strategy": "D", "start_id": 68, "end_id": 99}
+9.189600	1
+9.189900	1
+9.189901	1	{"type": "FEC", "strategy": "D", "start_id": 70, "end_id": 101}
+9.192500	-1
+9.192501	-1	{"type": "FEC", "strategy": "D", "start_id": 144, "end_id": 175}
+9.192600	-1
+9.192600	-1
+9.192601	-1	{"type": "FEC", "strategy": "D", "start_id": 147, "end_id": 178}
+9.192601	-1
+9.192601	-1	{"type": "FEC", "strategy": "D", "start_id": 147, "end_id": 178}
+9.192701	-1	{"type": "FEC", "strategy": "D", "start_id": 150, "end_id": 181}
+9.192701	-1	{"type": "FEC", "strategy": "D", "start_id": 150, "end_id": 181}
+9.192701	-1	{"type": "FEC", "strategy": "D", "start_id": 150, "end_id": 181}
+9.192800	-1
+9.192801	-1	{"type": "FEC", "strategy": "D", "start_id": 151, "end_id": 182}
+9.198500	1
+9.198501	1	{"type": "FEC", "strategy": "D", "start_id": 71, "end_id": 102}
+9.198600	1
+9.198600	1
+9.198601	1	{"type": "FEC", "strategy": "D", "start_id": 73, "end_id": 104}
+9.198601	1	{"type": "FEC", "strategy": "D", "start_id": 73, "end_id": 104}
+9.251800	-1
+9.292500	-1	{"type": "FEC", "strategy": "D", "start_id": 152, "end_id": 183}
+9.292601	-1
+9.342700	-1
+9.342700	-1
+9.388800	1
+9.389200	1
+9.389201	1	{"type": "FEC", "strategy": "D", "start_id": 75, "end_id": 106}
+9.389401	1	{"type": "FEC", "strategy": "D", "start_id": 76, "end_id": 107}
+9.389500	1
+9.459000	-1
+9.459100	-1
+9.459100	-1
+9.459100	-1
+9.459101	-1	{"type": "FEC", "strategy": "D", "start_id": 156, "end_id": 187}
+9.465900	1
+9.465901	1	{"type": "FEC", "strategy": "D", "start_id": 78, "end_id": 109}
+9.492600	-1
+9.559000	-1
+9.559000	-1	{"type": "FEC", "strategy": "D", "start_id": 158, "end_id": 189}
+9.559001	-1	{"type": "FEC", "strategy": "D", "start_id": 156, "end_id": 187}
+9.559100	-1	{"type": "FEC", "strategy": "D", "start_id": 158, "end_id": 189}
+9.559100	-1
+9.559100	-1
+9.559100	-1	{"type": "FEC", "strategy": "D", "start_id": 160, "end_id": 191}
+9.559100	-1	{"type": "FEC", "strategy": "D", "start_id": 160, "end_id": 191}
+9.692600	-1
+9.701300	-1
+9.701400	-1
+9.701401	-1	{"type": "FEC", "strategy": "D", "start_id": 162, "end_id": 193}
+9.788801	1
+9.878000	-1
+9.878001	-1	{"type": "FEC", "strategy": "D", "start_id": 163, "end_id": 194}
+9.890900	1
+9.890901	1	{"type": "FEC", "strategy": "D", "start_id": 79, "end_id": 110}
+9.891300	1
+9.891301	1	{"type": "FEC", "strategy": "D", "start_id": 80, "end_id": 111}
+9.891400	1
+9.891401	1	{"type": "FEC", "strategy": "D", "start_id": 81, "end_id": 112}
+9.904200	-1
+9.904300	-1
+9.904301	-1	{"type": "FEC", "strategy": "D", "start_id": 166, "end_id": 197}
+9.904400	-1
+9.904400	-1
+9.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 169, "end_id": 200}
+9.904401	-1
+9.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 169, "end_id": 200}
+9.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 169, "end_id": 200}
+9.904500	-1
+9.976400	-1
+9.978000	-1	{"type": "FEC", "strategy": "D", "start_id": 171, "end_id": 202}
+9.992900	1
+9.992901	1	{"type": "FEC", "strategy": "D", "start_id": 82, "end_id": 113}
+10.004200	-1
+10.004201	-1
+10.004301	-1	{"type": "FEC", "strategy": "D", "start_id": 173, "end_id": 204}
+10.004301	-1
+10.004301	-1
+10.004400	-1
+10.004400	-1
+10.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 176, "end_id": 207}
+10.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 176, "end_id": 207}
+10.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 176, "end_id": 207}
+10.004401	-1
+10.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 177, "end_id": 208}
+10.045200	-1
+10.045201	-1	{"type": "FEC", "strategy": "D", "start_id": 178, "end_id": 209}
+10.045800	1
+10.104301	-1
+10.104301	-1	{"type": "FEC", "strategy": "D", "start_id": 179, "end_id": 210}
+10.104301	-1
+10.104301	-1	{"type": "FEC", "strategy": "D", "start_id": 180, "end_id": 211}
+10.104400	-1
+10.104400	-1
+10.104400	-1	{"type": "FEC", "strategy": "D", "start_id": 182, "end_id": 213}
+10.104400	-1	{"type": "FEC", "strategy": "D", "start_id": 182, "end_id": 213}
+10.104401	-1
+10.104401	-1
+10.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 185, "end_id": 216}
+10.104401	-1
+10.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 185, "end_id": 216}
+10.204301	-1
+10.204400	-1
+10.204400	-1
+10.204400	-1	{"type": "FEC", "strategy": "D", "start_id": 188, "end_id": 219}
+10.204400	-1
+10.204400	-1	{"type": "FEC", "strategy": "D", "start_id": 190, "end_id": 221}
+10.204400	-1
+10.204401	-1
+10.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 191, "end_id": 222}
+10.204401	-1
+10.204401	-1
+10.204401	-1
+10.304400	-1
+10.304401	-1
+10.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 197, "end_id": 228}
+10.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 197, "end_id": 228}
+10.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 197, "end_id": 228}
+10.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 197, "end_id": 228}
+10.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 197, "end_id": 228}
+10.304401	-1
+10.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 198, "end_id": 229}
+10.304401	-1
+10.354400	-1
+10.354401	-1
+10.357201	1	{"type": "FEC", "strategy": "D", "start_id": 84, "end_id": 115}
+10.357201	1
+10.404400	-1
+10.404400	-1
+10.404401	-1
+10.404401	-1
+10.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 205, "end_id": 236}
+10.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 205, "end_id": 236}
+10.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 205, "end_id": 236}
+10.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 205, "end_id": 236}
+10.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 205, "end_id": 236}
+10.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 205, "end_id": 236}
+10.404401	-1
+10.451500	1
+10.451501	1	{"type": "FEC", "strategy": "D", "start_id": 85, "end_id": 116}
+10.453400	1
+10.453401	1	{"type": "FEC", "strategy": "D", "start_id": 86, "end_id": 117}
+10.454401	-1	{"type": "FEC", "strategy": "D", "start_id": 207, "end_id": 238}
+10.454401	-1
+10.471201	1	{"type": "FEC", "strategy": "D", "start_id": 87, "end_id": 118}
+10.471201	1
+10.504400	-1	{"type": "FEC", "strategy": "D", "start_id": 207, "end_id": 238}
+10.504401	-1
+10.504401	-1
+10.504401	-1
+10.504401	-1
+10.504401	-1
+10.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 214, "end_id": 245}
+10.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 214, "end_id": 245}
+10.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 214, "end_id": 245}
+10.507200	1
+10.544400	1
+10.544401	1	{"type": "FEC", "strategy": "D", "start_id": 88, "end_id": 119}
+10.554401	-1
+10.554401	-1
+10.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 214, "end_id": 245}
+10.604401	-1
+10.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 214, "end_id": 245}
+10.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 214, "end_id": 245}
+10.604401	-1
+10.604401	-1
+10.604401	-1
+10.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 217, "end_id": 248}
+10.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 217, "end_id": 248}
+10.604401	-1
+10.654401	-1
+10.704401	-1
+10.704401	-1
+10.704401	-1
+10.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 222, "end_id": 253}
+10.704401	-1
+10.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 222, "end_id": 253}
+10.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 222, "end_id": 253}
+10.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 224, "end_id": 255}
+10.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 224, "end_id": 255}
+10.704401	-1
+10.704401	-1
+10.707501	1	{"type": "FEC", "strategy": "D", "start_id": 89, "end_id": 120}
+10.722400	1
+10.722401	1	{"type": "FEC", "strategy": "D", "start_id": 90, "end_id": 121}
+10.754401	-1
+10.771200	1
+10.771200	1
+10.804400	-1
+10.804401	-1
+10.804401	-1
+10.804401	-1
+10.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 228, "end_id": 259}
+10.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 228, "end_id": 259}
+10.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 228, "end_id": 259}
+10.804401	-1
+10.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 229, "end_id": 260}
+10.804401	-1
+10.804401	-1
+10.804401	-1
+10.854401	-1
+10.854401	-1
+10.891500	1
+10.891501	1	{"type": "FEC", "strategy": "D", "start_id": 91, "end_id": 122}
+10.891800	1
+10.891801	1	{"type": "FEC", "strategy": "D", "start_id": 92, "end_id": 123}
+10.892001	1	{"type": "FEC", "strategy": "D", "start_id": 93, "end_id": 124}
+10.892001	1
+10.904401	-1
+10.904401	-1
+10.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 235, "end_id": 266}
+10.904401	-1
+10.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 235, "end_id": 266}
+10.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 235, "end_id": 266}
+10.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 235, "end_id": 266}
+10.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 235, "end_id": 266}
+10.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 236, "end_id": 267}
+10.904401	-1
+10.904401	-1
+10.904401	-1
+10.904401	-1
+10.954401	-1
+10.968700	1
+10.968701	1	{"type": "FEC", "strategy": "D", "start_id": 94, "end_id": 125}
+10.969700	1
+10.969701	1	{"type": "FEC", "strategy": "D", "start_id": 95, "end_id": 126}
+11.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 239, "end_id": 270}
+11.004401	-1
+11.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 240, "end_id": 271}
+11.004401	-1
+11.004401	-1
+11.004401	-1
+11.004401	-1
+11.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 246, "end_id": 277}
+11.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 246, "end_id": 277}
+11.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 246, "end_id": 277}
+11.031501	1	{"type": "FEC", "strategy": "D", "start_id": 96, "end_id": 127}
+11.031501	1
+11.042000	1
+11.054401	-1	{"type": "FEC", "strategy": "D", "start_id": 246, "end_id": 277}
+11.054401	-1
+11.072500	1
+11.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 247, "end_id": 278}
+11.104401	-1
+11.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 248, "end_id": 279}
+11.104401	-1
+11.104401	-1
+11.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 251, "end_id": 282}
+11.104401	-1
+11.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 251, "end_id": 282}
+11.104401	-1
+11.154401	-1	{"type": "FEC", "strategy": "D", "start_id": 253, "end_id": 284}
+11.154401	-1
+11.154401	-1	{"type": "FEC", "strategy": "D", "start_id": 253, "end_id": 284}
+11.154401	-1
+11.154401	-1
+11.154401	-1
+11.181500	1
+11.204401	-1
+11.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 255, "end_id": 286}
+11.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 255, "end_id": 286}
+11.204401	-1
+11.204401	-1
+11.204401	-1
+11.234900	1
+11.234901	1	{"type": "FEC", "strategy": "D", "start_id": 98, "end_id": 129}
+11.235000	1
+11.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 258, "end_id": 289}
+11.254401	-1
+11.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 259, "end_id": 290}
+11.254401	-1
+11.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 260, "end_id": 291}
+11.254401	-1
+11.257300	1
+11.257300	1
+11.257301	1	{"type": "FEC", "strategy": "D", "start_id": 101, "end_id": 132}
+11.257301	1	{"type": "FEC", "strategy": "D", "start_id": 101, "end_id": 132}
+11.269901	1	{"type": "FEC", "strategy": "D", "start_id": 102, "end_id": 133}
+11.269901	1
+11.304401	-1
+11.354401	-1	{"type": "FEC", "strategy": "D", "start_id": 264, "end_id": 295}
+11.354401	-1
+11.354401	-1	{"type": "FEC", "strategy": "D", "start_id": 265, "end_id": 296}
+11.354401	-1
+11.354401	-1
+11.354401	-1
+11.354401	-1	{"type": "FEC", "strategy": "D", "start_id": 268, "end_id": 299}
+11.354401	-1	{"type": "FEC", "strategy": "D", "start_id": 268, "end_id": 299}
+11.354401	-1	{"type": "FEC", "strategy": "D", "start_id": 268, "end_id": 299}
+11.354401	-1
+11.404401	-1
+11.404401	-1
+11.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 271, "end_id": 302}
+11.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 271, "end_id": 302}
+11.419900	1
+11.420600	1
+11.420601	1	{"type": "FEC", "strategy": "D", "start_id": 103, "end_id": 134}
+11.454401	-1	{"type": "FEC", "strategy": "D", "start_id": 271, "end_id": 302}
+11.454401	-1
+11.454401	-1	{"type": "FEC", "strategy": "D", "start_id": 272, "end_id": 303}
+11.454401	-1
+11.454401	-1	{"type": "FEC", "strategy": "D", "start_id": 274, "end_id": 305}
+11.454401	-1
+11.454401	-1
+11.454401	-1
+11.454401	-1
+11.483800	1
+11.483801	1	{"type": "FEC", "strategy": "D", "start_id": 104, "end_id": 135}
+11.504401	-1
+11.520900	1
+11.520901	1	{"type": "FEC", "strategy": "D", "start_id": 105, "end_id": 136}
+11.554401	-1	{"type": "FEC", "strategy": "D", "start_id": 277, "end_id": 308}
+11.554401	-1
+11.554401	-1	{"type": "FEC", "strategy": "D", "start_id": 277, "end_id": 308}
+11.554401	-1
+11.554401	-1
+11.554401	-1
+11.554401	-1	{"type": "FEC", "strategy": "D", "start_id": 280, "end_id": 311}
+11.554401	-1
+11.554401	-1	{"type": "FEC", "strategy": "D", "start_id": 281, "end_id": 312}
+11.554401	-1
+11.554401	-1	{"type": "FEC", "strategy": "D", "start_id": 282, "end_id": 313}
+11.554401	-1
+11.604401	-1
+11.654401	-1	{"type": "FEC", "strategy": "D", "start_id": 283, "end_id": 314}
+11.654401	-1
+11.654401	-1
+11.654401	-1	{"type": "FEC", "strategy": "D", "start_id": 286, "end_id": 317}
+11.654401	-1
+11.654401	-1	{"type": "FEC", "strategy": "D", "start_id": 286, "end_id": 317}
+11.654401	-1
+11.654401	-1
+11.654401	-1
+11.654401	-1	{"type": "FEC", "strategy": "D", "start_id": 289, "end_id": 320}
+11.654401	-1	{"type": "FEC", "strategy": "D", "start_id": 289, "end_id": 320}
+11.654401	-1
+11.654401	-1
+11.672300	1
+11.672301	1	{"type": "FEC", "strategy": "D", "start_id": 106, "end_id": 137}
+11.675700	1
+11.675701	1	{"type": "FEC", "strategy": "D", "start_id": 107, "end_id": 138}
+11.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 292, "end_id": 323}
+11.754401	-1
+11.754401	-1
+11.754401	-1
+11.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 294, "end_id": 325}
+11.754401	-1
+11.754401	-1
+11.754401	-1
+11.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 297, "end_id": 328}
+11.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 297, "end_id": 328}
+11.754401	-1
+11.754401	-1
+11.854401	-1	{"type": "FEC", "strategy": "D", "start_id": 299, "end_id": 330}
+11.854401	-1	{"type": "FEC", "strategy": "D", "start_id": 299, "end_id": 330}
+11.854401	-1
+11.854401	-1	{"type": "FEC", "strategy": "D", "start_id": 301, "end_id": 332}
+11.854401	-1
+11.854401	-1	{"type": "FEC", "strategy": "D", "start_id": 301, "end_id": 332}
+11.854401	-1
+11.854401	-1
+11.854401	-1
+11.854401	-1	{"type": "FEC", "strategy": "D", "start_id": 304, "end_id": 335}
+11.878700	1
+11.878701	1	{"type": "FEC", "strategy": "D", "start_id": 108, "end_id": 139}
+11.882600	1
+11.882601	1	{"type": "FEC", "strategy": "D", "start_id": 109, "end_id": 140}
+11.882900	1
+11.882901	1	{"type": "FEC", "strategy": "D", "start_id": 110, "end_id": 141}
+11.892101	1	{"type": "FEC", "strategy": "D", "start_id": 111, "end_id": 142}
+11.892101	1
+11.892300	1
+11.892301	1	{"type": "FEC", "strategy": "D", "start_id": 112, "end_id": 143}
+11.954401	-1	{"type": "FEC", "strategy": "D", "start_id": 304, "end_id": 335}
+11.954401	-1
+11.954401	-1
+11.954401	-1	{"type": "FEC", "strategy": "D", "start_id": 306, "end_id": 337}
+11.954401	-1
+11.954401	-1
+11.954401	-1
+11.954401	-1	{"type": "FEC", "strategy": "D", "start_id": 309, "end_id": 340}
+11.954401	-1	{"type": "FEC", "strategy": "D", "start_id": 309, "end_id": 340}
+11.954401	-1
+12.042100	1
+12.054401	-1	{"type": "FEC", "strategy": "D", "start_id": 312, "end_id": 343}
+12.054401	-1
+12.054401	-1	{"type": "FEC", "strategy": "D", "start_id": 313, "end_id": 344}
+12.054401	-1
+12.054401	-1
+12.054401	-1	{"type": "FEC", "strategy": "D", "start_id": 315, "end_id": 346}
+12.054401	-1
+12.054401	-1	{"type": "FEC", "strategy": "D", "start_id": 317, "end_id": 348}
+12.054401	-1
+12.054401	-1
+12.054401	-1	{"type": "FEC", "strategy": "D", "start_id": 318, "end_id": 349}
+12.082000	1
+12.082001	1	{"type": "FEC", "strategy": "D", "start_id": 113, "end_id": 144}
+12.104401	-1
+12.121600	1
+12.121601	1	{"type": "FEC", "strategy": "D", "start_id": 114, "end_id": 145}
+12.154401	-1
+12.154401	-1
+12.154401	-1
+12.154401	-1
+12.154401	-1	{"type": "FEC", "strategy": "D", "start_id": 322, "end_id": 353}
+12.154401	-1
+12.154401	-1
+12.154401	-1	{"type": "FEC", "strategy": "D", "start_id": 322, "end_id": 353}
+12.154401	-1	{"type": "FEC", "strategy": "D", "start_id": 322, "end_id": 353}
+12.154401	-1
+12.154401	-1
+12.154401	-1	{"type": "FEC", "strategy": "D", "start_id": 324, "end_id": 355}
+12.154401	-1
+12.154401	-1	{"type": "FEC", "strategy": "D", "start_id": 325, "end_id": 356}
+12.254401	-1
+12.254401	-1
+12.254401	-1
+12.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 329, "end_id": 360}
+12.254401	-1
+12.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 329, "end_id": 360}
+12.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 329, "end_id": 360}
+12.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 329, "end_id": 360}
+12.254401	-1
+12.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 332, "end_id": 363}
+12.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 332, "end_id": 363}
+12.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 332, "end_id": 363}
+12.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 333, "end_id": 364}
+12.254401	-1
+12.285401	1	{"type": "FEC", "strategy": "D", "start_id": 115, "end_id": 146}
+12.285401	1
+12.354401	-1
+12.354401	-1
+12.354401	-1	{"type": "FEC", "strategy": "D", "start_id": 335, "end_id": 366}
+12.354401	-1	{"type": "FEC", "strategy": "D", "start_id": 335, "end_id": 366}
+12.354401	-1	{"type": "FEC", "strategy": "D", "start_id": 337, "end_id": 368}
+12.354401	-1	{"type": "FEC", "strategy": "D", "start_id": 337, "end_id": 368}
+12.354401	-1
+12.354401	-1	{"type": "FEC", "strategy": "D", "start_id": 339, "end_id": 370}
+12.354401	-1
+12.354401	-1
+12.354401	-1	{"type": "FEC", "strategy": "D", "start_id": 340, "end_id": 371}
+12.404401	-1
+12.404401	-1
+12.435400	1
+12.454401	-1
+12.454401	-1
+12.454401	-1	{"type": "FEC", "strategy": "D", "start_id": 343, "end_id": 374}
+12.454401	-1
+12.454401	-1	{"type": "FEC", "strategy": "D", "start_id": 343, "end_id": 374}
+12.454401	-1	{"type": "FEC", "strategy": "D", "start_id": 343, "end_id": 374}
+12.454401	-1
+12.454401	-1
+12.454401	-1
+12.454401	-1
+12.454401	-1	{"type": "FEC", "strategy": "D", "start_id": 347, "end_id": 378}
+12.488100	1
+12.488101	1	{"type": "FEC", "strategy": "D", "start_id": 116, "end_id": 147}
+12.488500	1
+12.488501	1	{"type": "FEC", "strategy": "D", "start_id": 117, "end_id": 148}
+12.504401	-1
+12.504401	-1
+12.554401	-1	{"type": "FEC", "strategy": "D", "start_id": 347, "end_id": 378}
+12.554401	-1
+12.554401	-1
+12.554401	-1
+12.554401	-1
+12.554401	-1
+12.554401	-1	{"type": "FEC", "strategy": "D", "start_id": 352, "end_id": 383}
+12.554401	-1	{"type": "FEC", "strategy": "D", "start_id": 352, "end_id": 383}
+12.554401	-1	{"type": "FEC", "strategy": "D", "start_id": 352, "end_id": 383}
+12.554401	-1
+12.554401	-1
+12.604401	-1
+12.604401	-1
+12.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 355, "end_id": 386}
+12.654401	-1
+12.654401	-1	{"type": "FEC", "strategy": "D", "start_id": 356, "end_id": 387}
+12.654401	-1
+12.654401	-1	{"type": "FEC", "strategy": "D", "start_id": 358, "end_id": 389}
+12.654401	-1
+12.654401	-1	{"type": "FEC", "strategy": "D", "start_id": 358, "end_id": 389}
+12.654401	-1
+12.654401	-1
+12.654401	-1
+12.654401	-1
+12.654401	-1
+12.698701	1	{"type": "FEC", "strategy": "D", "start_id": 119, "end_id": 150}
+12.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 364, "end_id": 395}
+12.704401	-1
+12.707100	1
+12.707101	1	{"type": "FEC", "strategy": "D", "start_id": 120, "end_id": 151}
+12.707200	1
+12.707400	1
+12.707401	1	{"type": "FEC", "strategy": "D", "start_id": 122, "end_id": 153}
+12.710600	1
+12.710601	1	{"type": "FEC", "strategy": "D", "start_id": 123, "end_id": 154}
+12.710700	1
+12.734900	1
+12.734901	1	{"type": "FEC", "strategy": "D", "start_id": 125, "end_id": 156}
+12.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 364, "end_id": 395}
+12.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 364, "end_id": 395}
+12.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 364, "end_id": 395}
+12.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 364, "end_id": 395}
+12.754401	-1
+12.754401	-1
+12.754401	-1
+12.798701	1
+12.798701	1	{"type": "FEC", "strategy": "D", "start_id": 126, "end_id": 157}
+12.804401	-1
+12.804401	-1
+12.804401	-1
+12.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 368, "end_id": 399}
+12.812800	1
+12.825300	1
+12.825301	1	{"type": "FEC", "strategy": "D", "start_id": 127, "end_id": 158}
+12.848700	1
+12.854401	-1	{"type": "FEC", "strategy": "D", "start_id": 368, "end_id": 399}
+12.854401	-1	{"type": "FEC", "strategy": "D", "start_id": 368, "end_id": 399}
+12.854401	-1	{"type": "FEC", "strategy": "D", "start_id": 368, "end_id": 399}
+12.854401	-1	{"type": "FEC", "strategy": "D", "start_id": 369, "end_id": 400}
+12.854401	-1
+12.854401	-1
+12.854401	-1	{"type": "FEC", "strategy": "D", "start_id": 371, "end_id": 402}
+12.854401	-1
+12.854401	-1	{"type": "FEC", "strategy": "D", "start_id": 371, "end_id": 402}
+12.854401	-1
+12.904401	-1
+12.904401	-1
+12.904401	-1
+12.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 376, "end_id": 407}
+12.904401	-1
+12.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 376, "end_id": 407}
+12.946501	1	{"type": "FEC", "strategy": "D", "start_id": 128, "end_id": 159}
+12.946501	1
+12.948700	1	{"type": "FEC", "strategy": "D", "start_id": 129, "end_id": 160}
+12.948700	1
+12.954401	-1	{"type": "FEC", "strategy": "D", "start_id": 376, "end_id": 407}
+12.954401	-1	{"type": "FEC", "strategy": "D", "start_id": 376, "end_id": 407}
+12.954401	-1	{"type": "FEC", "strategy": "D", "start_id": 376, "end_id": 407}
+13.004401	-1
+13.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 377, "end_id": 408}
+13.004401	-1
+13.004401	-1
+13.004401	-1
+13.004401	-1
+13.004401	-1
+13.004401	-1
+13.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 381, "end_id": 412}
+13.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 381, "end_id": 412}
+13.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 381, "end_id": 412}
+13.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 381, "end_id": 412}
+13.004401	-1
+13.004401	-1
+13.054401	-1
+13.096500	1
+13.096700	1
+13.104401	-1
+13.104401	-1
+13.104401	-1
+13.104401	-1
+13.104401	-1
+13.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 389, "end_id": 420}
+13.104401	-1
+13.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 389, "end_id": 420}
+13.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 389, "end_id": 420}
+13.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 389, "end_id": 420}
+13.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 389, "end_id": 420}
+13.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 389, "end_id": 420}
+13.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 389, "end_id": 420}
+13.204401	-1
+13.204401	-1
+13.204401	-1
+13.204401	-1
+13.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 396, "end_id": 427}
+13.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 396, "end_id": 427}
+13.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 396, "end_id": 427}
+13.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 396, "end_id": 427}
+13.204401	-1
+13.304401	-1
+13.304401	-1
+13.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 399, "end_id": 430}
+13.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 399, "end_id": 430}
+13.304401	-1
+13.304401	-1
+13.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 403, "end_id": 434}
+13.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 403, "end_id": 434}
+13.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 403, "end_id": 434}
+13.321000	1
+13.321001	1	{"type": "FEC", "strategy": "D", "start_id": 130, "end_id": 161}
+13.321700	1
+13.321701	1	{"type": "FEC", "strategy": "D", "start_id": 131, "end_id": 162}
+13.354401	-1
+13.354401	-1
+13.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 403, "end_id": 434}
+13.404401	-1
+13.404401	-1
+13.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 404, "end_id": 435}
+13.404401	-1
+13.404401	-1
+13.404401	-1
+13.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 407, "end_id": 438}
+13.454401	-1
+13.454401	-1
+13.504401	-1
+13.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 408, "end_id": 439}
+13.504401	-1
+13.504401	-1
+13.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 410, "end_id": 441}
+13.504401	-1
+13.504401	-1
+13.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 412, "end_id": 443}
+13.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 412, "end_id": 443}
+13.504401	-1
+13.511100	1
+13.511101	1	{"type": "FEC", "strategy": "D", "start_id": 132, "end_id": 163}
+13.511300	1
+13.554401	-1
+13.554401	-1	{"type": "FEC", "strategy": "D", "start_id": 414, "end_id": 445}
+13.554401	-1	{"type": "FEC", "strategy": "D", "start_id": 414, "end_id": 445}
+13.554401	-1
+13.604401	-1
+13.604401	-1
+13.604401	-1
+13.604401	-1
+13.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 420, "end_id": 451}
+13.604401	-1
+13.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 420, "end_id": 451}
+13.604401	-1
+13.654401	-1
+13.654401	-1
+13.704401	-1
+13.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 424, "end_id": 455}
+13.704401	-1
+13.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 425, "end_id": 456}
+13.704401	-1
+13.704401	-1
+13.704401	-1
+13.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 428, "end_id": 459}
+13.704401	-1
+13.704401	-1
+13.713400	1
+13.713401	1	{"type": "FEC", "strategy": "D", "start_id": 135, "end_id": 166}
+13.713401	1
+13.719500	1
+13.719501	1	{"type": "FEC", "strategy": "D", "start_id": 136, "end_id": 167}
+13.720000	1
+13.720201	1	{"type": "FEC", "strategy": "D", "start_id": 139, "end_id": 170}
+13.720201	1
+13.749500	1
+13.749501	1	{"type": "FEC", "strategy": "D", "start_id": 140, "end_id": 171}
+13.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 430, "end_id": 461}
+13.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 430, "end_id": 461}
+13.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 431, "end_id": 462}
+13.804401	-1
+13.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 432, "end_id": 463}
+13.804401	-1
+13.804401	-1
+13.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 435, "end_id": 466}
+13.804401	-1
+13.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 435, "end_id": 466}
+13.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 435, "end_id": 466}
+13.804401	-1
+13.804401	-1
+13.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 437, "end_id": 468}
+13.819901	1
+13.854401	-1
+13.854401	-1
+13.854401	-1	{"type": "FEC", "strategy": "D", "start_id": 439, "end_id": 470}
+13.862700	1
+13.869900	1
+13.893200	1
+13.893201	1	{"type": "FEC", "strategy": "D", "start_id": 141, "end_id": 172}
+13.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 439, "end_id": 470}
+13.904401	-1
+13.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 440, "end_id": 471}
+13.904401	-1
+13.904401	-1
+13.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 443, "end_id": 474}
+13.904401	-1
+13.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 443, "end_id": 474}
+13.904401	-1
+13.904401	-1
+13.904401	-1
+13.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 446, "end_id": 477}
+13.914400	1
+13.914401	1	{"type": "FEC", "strategy": "D", "start_id": 143, "end_id": 174}
+13.914401	1
+13.914700	1
+13.914701	1	{"type": "FEC", "strategy": "D", "start_id": 145, "end_id": 176}
+13.914701	1
+13.914701	1	{"type": "FEC", "strategy": "D", "start_id": 145, "end_id": 176}
+13.914800	1
+14.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 446, "end_id": 477}
+14.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 446, "end_id": 477}
+14.004401	-1
+14.004401	-1
+14.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 448, "end_id": 479}
+14.004401	-1
+14.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 449, "end_id": 480}
+14.004401	-1
+14.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 451, "end_id": 482}
+14.004401	-1
+14.004401	-1
+14.004401	-1
+14.054401	-1
+14.064700	1
+14.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 453, "end_id": 484}
+14.104401	-1
+14.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 454, "end_id": 485}
+14.104401	-1
+14.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 456, "end_id": 487}
+14.104401	-1
+14.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 456, "end_id": 487}
+14.104401	-1
+14.104401	-1
+14.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 458, "end_id": 489}
+14.104401	-1
+14.104401	-1
+14.193300	1
+14.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 461, "end_id": 492}
+14.204401	-1
+14.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 464, "end_id": 495}
+14.204401	-1
+14.204401	-1
+14.204401	-1
+14.204401	-1
+14.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 468, "end_id": 499}
+14.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 468, "end_id": 499}
+14.254401	-1
+14.304401	-1
+14.304401	-1
+14.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 470, "end_id": 501}
+14.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 470, "end_id": 501}
+14.304401	-1
+14.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 472, "end_id": 503}
+14.304401	-1
+14.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 472, "end_id": 503}
+14.304401	-1
+14.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 473, "end_id": 504}
+14.304401	-1
+14.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 474, "end_id": 505}
+14.321500	1
+14.354401	-1
+14.404401	-1
+14.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 477, "end_id": 508}
+14.404401	-1
+14.404401	-1
+14.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 478, "end_id": 509}
+14.404401	-1
+14.404401	-1
+14.454401	-1
+14.504100	1
+14.504101	1	{"type": "FEC", "strategy": "D", "start_id": 148, "end_id": 179}
+14.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 482, "end_id": 513}
+14.504401	-1
+14.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 482, "end_id": 513}
+14.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 482, "end_id": 513}
+14.504401	-1
+14.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 485, "end_id": 516}
+14.524400	1
+14.524401	1	{"type": "FEC", "strategy": "D", "start_id": 149, "end_id": 180}
+14.554401	-1
+14.554401	-1
+14.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 485, "end_id": 516}
+14.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 485, "end_id": 516}
+14.604401	-1
+14.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 487, "end_id": 518}
+14.604401	-1
+14.604401	-1
+14.604900	1
+14.604901	1	{"type": "FEC", "strategy": "D", "start_id": 150, "end_id": 181}
+14.654401	-1
+14.654401	-1
+14.704401	-1
+14.704401	-1
+14.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 490, "end_id": 521}
+14.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 490, "end_id": 521}
+14.704401	-1
+14.704401	-1
+14.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 492, "end_id": 523}
+14.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 492, "end_id": 523}
+14.704401	-1
+14.795800	1
+14.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 493, "end_id": 524}
+14.804401	-1
+14.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 494, "end_id": 525}
+14.804401	-1
+14.804401	-1
+14.804401	-1
+14.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 497, "end_id": 528}
+14.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 497, "end_id": 528}
+14.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 497, "end_id": 528}
+14.804401	-1
+14.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 498, "end_id": 529}
+14.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 499, "end_id": 530}
+14.804401	-1
+14.804401	-1
+14.804401	-1
+14.855000	1
+14.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 501, "end_id": 532}
+14.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 501, "end_id": 532}
+14.904401	-1
+14.904401	-1
+14.904401	-1
+14.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 504, "end_id": 535}
+14.904401	-1
+14.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 505, "end_id": 536}
+14.904401	-1
+14.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 506, "end_id": 537}
+14.904401	-1
+14.904401	-1
+14.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 508, "end_id": 539}
+14.942200	1
+14.942201	1	{"type": "FEC", "strategy": "D", "start_id": 153, "end_id": 184}
+14.988700	1
+14.988701	1	{"type": "FEC", "strategy": "D", "start_id": 154, "end_id": 185}
+15.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 508, "end_id": 539}
+15.004401	-1
+15.004401	-1
+15.004401	-1
+15.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 514, "end_id": 545}
+15.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 514, "end_id": 545}
+15.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 514, "end_id": 545}
+15.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 514, "end_id": 545}
+15.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 514, "end_id": 545}
+15.104401	-1
+15.104401	-1
+15.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 516, "end_id": 547}
+15.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 516, "end_id": 547}
+15.104401	-1
+15.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 517, "end_id": 548}
+15.104401	-1
+15.104401	-1
+15.104401	-1
+15.104401	-1
+15.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 522, "end_id": 553}
+15.104401	-1
+15.154401	-1
+15.154401	-1
+15.154401	-1
+15.165001	1	{"type": "FEC", "strategy": "D", "start_id": 155, "end_id": 186}
+15.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 522, "end_id": 553}
+15.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 522, "end_id": 553}
+15.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 522, "end_id": 553}
+15.204401	-1
+15.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 523, "end_id": 554}
+15.204401	-1
+15.204401	-1
+15.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 527, "end_id": 558}
+15.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 527, "end_id": 558}
+15.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 527, "end_id": 558}
+15.239001	1	{"type": "FEC", "strategy": "D", "start_id": 156, "end_id": 187}
+15.239001	1
+15.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 527, "end_id": 558}
+15.304401	-1
+15.304401	-1
+15.304401	-1
+15.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 531, "end_id": 562}
+15.304401	-1
+15.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 531, "end_id": 562}
+15.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 531, "end_id": 562}
+15.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 531, "end_id": 562}
+15.304401	-1
+15.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 532, "end_id": 563}
+15.304401	-1
+15.304401	-1
+15.304401	-1
+15.315000	1
+15.354401	-1
+15.354401	-1
+15.389000	1
+15.404401	-1
+15.404401	-1
+15.404401	-1
+15.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 539, "end_id": 570}
+15.404401	-1
+15.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 539, "end_id": 570}
+15.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 539, "end_id": 570}
+15.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 539, "end_id": 570}
+15.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 539, "end_id": 570}
+15.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 539, "end_id": 570}
+15.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 539, "end_id": 570}
+15.404401	-1
+15.404401	-1
+15.404401	-1
+15.504401	-1
+15.504401	-1
+15.504401	-1
+15.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 545, "end_id": 576}
+15.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 545, "end_id": 576}
+15.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 545, "end_id": 576}
+15.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 545, "end_id": 576}
+15.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 545, "end_id": 576}
+15.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 545, "end_id": 576}
+15.504401	-1
+15.504401	-1
+15.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 547, "end_id": 578}
+15.504401	-1
+15.504401	-1
+15.504401	-1
+15.604401	-1
+15.604401	-1
+15.604401	-1
+15.604401	-1
+15.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 554, "end_id": 585}
+15.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 554, "end_id": 585}
+15.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 554, "end_id": 585}
+15.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 554, "end_id": 585}
+15.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 554, "end_id": 585}
+15.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 554, "end_id": 585}
+15.604401	-1
+15.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 556, "end_id": 587}
+15.604401	-1
+15.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 556, "end_id": 587}
+15.604401	-1
+15.704401	-1
+15.704401	-1
+15.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 558, "end_id": 589}
+15.704401	-1
+15.704401	-1
+15.704401	-1
+15.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 561, "end_id": 592}
+15.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 561, "end_id": 592}
+15.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 561, "end_id": 592}
+15.704401	-1
+15.704401	-1
+15.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 563, "end_id": 594}
+15.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 563, "end_id": 594}
+15.704401	-1
+15.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 565, "end_id": 596}
+15.704401	-1
+15.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 565, "end_id": 596}
+15.704401	-1
+15.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 566, "end_id": 597}
+15.804401	-1
+15.804401	-1
+15.804401	-1
+15.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 569, "end_id": 600}
+15.804401	-1
+15.804401	-1
+15.804401	-1
+15.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 572, "end_id": 603}
+15.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 572, "end_id": 603}
+15.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 572, "end_id": 603}
+15.804401	-1
+15.804401	-1
+15.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 574, "end_id": 605}
+15.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 575, "end_id": 606}
+15.904401	-1
+15.904401	-1
+15.904401	-1
+15.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 577, "end_id": 608}
+15.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 577, "end_id": 608}
+15.904401	-1
+15.904401	-1
+15.904401	-1
+15.904401	-1
+15.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 581, "end_id": 612}
+15.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 581, "end_id": 612}
+15.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 581, "end_id": 612}
+15.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 581, "end_id": 612}
+15.904401	-1
+15.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 582, "end_id": 613}
+15.917200	1
+15.917201	1	{"type": "FEC", "strategy": "D", "start_id": 157, "end_id": 188}
+15.917400	1
+16.004401	-1
+16.004401	-1
+16.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 585, "end_id": 616}
+16.004401	-1
+16.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 585, "end_id": 616}
+16.004401	-1
+16.004401	-1
+16.004401	-1
+16.004401	-1
+16.004401	-1
+16.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 591, "end_id": 622}
+16.004401	-1
+16.054401	-1
+16.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 591, "end_id": 622}
+16.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 591, "end_id": 622}
+16.104401	-1
+16.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 593, "end_id": 624}
+16.104401	-1
+16.104401	-1
+16.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 595, "end_id": 626}
+16.104401	-1
+16.130200	1
+16.154401	-1
+16.154401	-1
+16.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 596, "end_id": 627}
+16.204401	-1
+16.204401	-1
+16.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 598, "end_id": 629}
+16.204401	-1
+16.204401	-1
+16.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 600, "end_id": 631}
+16.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 600, "end_id": 631}
+16.204401	-1
+16.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 601, "end_id": 632}
+16.204401	-1
+16.204401	-1
+16.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 603, "end_id": 634}
+16.284300	1
+16.304401	-1
+16.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 606, "end_id": 637}
+16.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 606, "end_id": 637}
+16.304401	-1
+16.304401	-1
+16.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 608, "end_id": 639}
+16.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 608, "end_id": 639}
+16.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 609, "end_id": 640}
+16.304401	-1
+16.404401	-1
+16.404401	-1
+16.404401	-1
+16.404401	-1
+16.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 612, "end_id": 643}
+16.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 612, "end_id": 643}
+16.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 612, "end_id": 643}
+16.404401	-1
+16.404401	-1
+16.404401	-1
+16.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 615, "end_id": 646}
+16.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 615, "end_id": 646}
+16.404401	-1
+16.434200	1
+16.434200	1	{"type": "FEC", "strategy": "D", "start_id": 160, "end_id": 191}
+16.454401	-1
+16.454401	-1
+16.504401	-1
+16.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 617, "end_id": 648}
+16.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 617, "end_id": 648}
+16.504401	-1
+16.504401	-1
+16.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 619, "end_id": 650}
+16.504401	-1
+16.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 620, "end_id": 651}
+16.504401	-1
+16.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 621, "end_id": 652}
+16.504401	-1
+16.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 622, "end_id": 653}
+16.504401	-1
+16.546600	1
+16.554401	-1
+16.554401	-1
+16.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 625, "end_id": 656}
+16.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 625, "end_id": 656}
+16.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 625, "end_id": 656}
+16.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 626, "end_id": 657}
+16.604401	-1
+16.604401	-1
+16.604401	-1
+16.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 628, "end_id": 659}
+16.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 628, "end_id": 659}
+16.604401	-1
+16.604401	-1
+16.604401	-1
+16.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 631, "end_id": 662}
+16.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 631, "end_id": 662}
+16.654401	-1	{"type": "FEC", "strategy": "D", "start_id": 631, "end_id": 662}
+16.654401	-1
+16.654401	-1
+16.688400	1
+16.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 633, "end_id": 664}
+16.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 633, "end_id": 664}
+16.704401	-1
+16.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 634, "end_id": 665}
+16.704401	-1
+16.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 635, "end_id": 666}
+16.704401	-1
+16.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 637, "end_id": 668}
+16.704401	-1
+16.804401	-1
+16.804401	-1
+16.804401	-1
+16.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 640, "end_id": 671}
+16.804401	-1
+16.804401	-1
+16.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 642, "end_id": 673}
+16.854401	-1
+16.904401	-1
+16.904401	-1
+16.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 645, "end_id": 676}
+16.904401	-1
+16.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 645, "end_id": 676}
+16.904401	-1
+16.904401	-1
+16.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 648, "end_id": 679}
+16.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 648, "end_id": 679}
+16.954401	-1
+16.954401	-1
+17.004401	-1
+17.004401	-1
+17.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 651, "end_id": 682}
+17.004401	-1
+17.004401	-1
+17.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 653, "end_id": 684}
+17.004401	-1
+17.004401	-1
+17.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 655, "end_id": 686}
+17.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 655, "end_id": 686}
+17.004401	-1
+17.005800	1
+17.005801	1	{"type": "FEC", "strategy": "D", "start_id": 164, "end_id": 195}
+17.054401	-1
+17.054401	-1	{"type": "FEC", "strategy": "D", "start_id": 656, "end_id": 687}
+17.054401	-1
+17.054401	-1
+17.059600	1
+17.059601	1	{"type": "FEC", "strategy": "D", "start_id": 165, "end_id": 196}
+17.060400	1
+17.060401	1	{"type": "FEC", "strategy": "D", "start_id": 166, "end_id": 197}
+17.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 651, "end_id": 682}
+17.104401	-1
+17.104401	-1
+17.104401	-1
+17.104401	-1
+17.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 661, "end_id": 692}
+17.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 661, "end_id": 692}
+17.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 661, "end_id": 692}
+17.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 661, "end_id": 692}
+17.104401	-1
+17.204401	-1
+17.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 663, "end_id": 694}
+17.204401	-1
+17.204401	-1
+17.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 666, "end_id": 697}
+17.204401	-1
+17.204401	-1
+17.204401	-1
+17.204401	-1
+17.256900	1
+17.256901	1	{"type": "FEC", "strategy": "D", "start_id": 167, "end_id": 198}
+17.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 666, "end_id": 697}
+17.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 671, "end_id": 702}
+17.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 671, "end_id": 702}
+17.304401	-1
+17.304401	-1
+17.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 674, "end_id": 705}
+17.304401	-1
+17.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 674, "end_id": 705}
+17.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 674, "end_id": 705}
+17.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 675, "end_id": 706}
+17.304401	-1
+17.304401	-1
+17.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 676, "end_id": 707}
+17.404401	-1
+17.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 677, "end_id": 708}
+17.404401	-1
+17.404401	-1
+17.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 679, "end_id": 710}
+17.404401	-1
+17.404401	-1
+17.404401	-1
+17.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 682, "end_id": 713}
+17.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 682, "end_id": 713}
+17.404401	-1
+17.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 683, "end_id": 714}
+17.454401	-1
+17.474600	1
+17.474800	1
+17.474801	1	{"type": "FEC", "strategy": "D", "start_id": 169, "end_id": 200}
+17.504401	-1
+17.504401	-1
+17.504401	-1
+17.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 686, "end_id": 717}
+17.504401	-1
+17.504401	-1
+17.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 686, "end_id": 717}
+17.504401	-1
+17.504401	-1
+17.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 688, "end_id": 719}
+17.504401	-1
+17.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 690, "end_id": 721}
+17.504401	-1
+17.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 690, "end_id": 721}
+17.554401	-1
+17.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 691, "end_id": 722}
+17.604401	-1
+17.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 692, "end_id": 723}
+17.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 693, "end_id": 724}
+17.604401	-1
+17.604401	-1
+17.604401	-1
+17.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 695, "end_id": 726}
+17.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 695, "end_id": 726}
+17.604401	-1
+17.604401	-1
+17.604401	-1
+17.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 698, "end_id": 729}
+17.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 698, "end_id": 729}
+17.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 698, "end_id": 729}
+17.695000	1
+17.695001	1	{"type": "FEC", "strategy": "D", "start_id": 171, "end_id": 202}
+17.695100	1
+17.695101	1	{"type": "FEC", "strategy": "D", "start_id": 172, "end_id": 203}
+17.704401	-1
+17.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 699, "end_id": 730}
+17.704401	-1
+17.704401	-1
+17.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 701, "end_id": 732}
+17.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 701, "end_id": 732}
+17.704401	-1
+17.704401	-1
+17.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 704, "end_id": 735}
+17.704401	-1
+17.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 704, "end_id": 735}
+17.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 704, "end_id": 735}
+17.704401	-1
+17.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 705, "end_id": 736}
+17.704401	-1
+17.724601	1
+17.774601	-1
+17.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 706, "end_id": 737}
+17.804401	-1
+17.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 707, "end_id": 738}
+17.804401	-1
+17.804401	-1
+17.804401	-1
+17.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 710, "end_id": 741}
+17.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 710, "end_id": 741}
+17.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 710, "end_id": 741}
+17.804401	-1
+17.804401	-1
+17.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 713, "end_id": 744}
+17.804401	-1
+17.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 713, "end_id": 744}
+17.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 713, "end_id": 744}
+17.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 714, "end_id": 745}
+17.904401	-1
+17.904401	-1
+17.904401	-1
+17.904401	-1
+17.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 717, "end_id": 748}
+17.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 717, "end_id": 748}
+17.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 717, "end_id": 748}
+17.904401	-1
+17.904401	-1
+17.904401	-1
+17.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 720, "end_id": 751}
+17.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 720, "end_id": 751}
+17.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 720, "end_id": 751}
+17.904401	-1
+17.937000	1
+17.937001	1	{"type": "FEC", "strategy": "D", "start_id": 173, "end_id": 204}
+17.937100	1
+17.937900	1
+17.938000	1
+17.938001	1	{"type": "FEC", "strategy": "D", "start_id": 176, "end_id": 207}
+17.938200	1
+17.938201	1	{"type": "FEC", "strategy": "D", "start_id": 177, "end_id": 208}
+17.938300	1
+17.938301	1	{"type": "FEC", "strategy": "D", "start_id": 178, "end_id": 209}
+17.954401	-1
+17.954401	-1
+18.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 721, "end_id": 752}
+18.004401	-1
+18.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 722, "end_id": 753}
+18.004401	-1
+18.004401	-1
+18.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 724, "end_id": 755}
+18.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 724, "end_id": 755}
+18.004401	-1
+18.004401	-1
+18.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 726, "end_id": 757}
+18.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 726, "end_id": 757}
+18.004401	-1
+18.004401	-1
+18.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 728, "end_id": 759}
+18.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 728, "end_id": 759}
+18.004401	-1
+18.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 729, "end_id": 760}
+18.104401	-1
+18.104401	-1
+18.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 731, "end_id": 762}
+18.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 731, "end_id": 762}
+18.104401	-1
+18.104401	-1
+18.104401	-1
+18.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 734, "end_id": 765}
+18.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 734, "end_id": 765}
+18.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 736, "end_id": 767}
+18.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 736, "end_id": 767}
+18.104401	-1
+18.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 737, "end_id": 768}
+18.204401	-1
+18.204401	-1
+18.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 739, "end_id": 770}
+18.204401	-1
+18.204401	-1
+18.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 742, "end_id": 773}
+18.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 742, "end_id": 773}
+18.204401	-1
+18.204401	-1
+18.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 744, "end_id": 775}
+18.254401	-1
+18.254401	-1
+18.304401	-1
+18.304401	-1
+18.304401	-1
+18.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 747, "end_id": 778}
+18.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 747, "end_id": 778}
+18.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 747, "end_id": 778}
+18.304401	-1
+18.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 750, "end_id": 781}
+18.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 750, "end_id": 781}
+18.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 750, "end_id": 781}
+18.304401	-1
+18.304401	-1
+18.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 752, "end_id": 783}
+18.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 752, "end_id": 783}
+18.354401	-1
+18.354401	-1
+18.393800	1
+18.393801	1	{"type": "FEC", "strategy": "D", "start_id": 179, "end_id": 210}
+18.394000	1
+18.394000	1
+18.394001	1	{"type": "FEC", "strategy": "D", "start_id": 181, "end_id": 212}
+18.394001	1	{"type": "FEC", "strategy": "D", "start_id": 181, "end_id": 212}
+18.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 753, "end_id": 784}
+18.404401	-1
+18.404401	-1
+18.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 754, "end_id": 785}
+18.404401	-1
+18.404401	-1
+18.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 757, "end_id": 788}
+18.404401	-1
+18.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 757, "end_id": 788}
+18.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 757, "end_id": 788}
+18.404401	-1
+18.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 758, "end_id": 789}
+18.404401	-1
+18.404401	-1
+18.404401	-1
+18.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 761, "end_id": 792}
+18.444000	-1
+18.454401	-1	{"type": "FEC", "strategy": "D", "start_id": 761, "end_id": 792}
+18.454401	-1	{"type": "FEC", "strategy": "D", "start_id": 761, "end_id": 792}
+18.504401	-1
+18.504401	-1
+18.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 764, "end_id": 795}
+18.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 764, "end_id": 795}
+18.504401	-1
+18.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 765, "end_id": 796}
+18.504401	-1
+18.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 767, "end_id": 798}
+18.504401	-1
+18.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 767, "end_id": 798}
+18.504401	-1
+18.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 768, "end_id": 799}
+18.554401	-1
+18.554401	-1
+18.557400	1
+18.557401	1	{"type": "FEC", "strategy": "D", "start_id": 182, "end_id": 213}
+18.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 770, "end_id": 801}
+18.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 770, "end_id": 801}
+18.604401	-1
+18.604401	-1
+18.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 772, "end_id": 803}
+18.604401	-1
+18.604401	-1
+18.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 774, "end_id": 805}
+18.604401	-1
+18.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 775, "end_id": 806}
+18.654401	-1
+18.654401	-1	{"type": "FEC", "strategy": "D", "start_id": 776, "end_id": 807}
+18.654401	-1
+18.654401	-1
+18.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 777, "end_id": 808}
+18.704401	-1
+18.704401	-1
+18.704401	-1
+18.704401	-1
+18.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 781, "end_id": 812}
+18.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 781, "end_id": 812}
+18.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 781, "end_id": 812}
+18.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 781, "end_id": 812}
+18.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 782, "end_id": 813}
+18.704401	-1
+18.704401	-1
+18.754401	-1
+18.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 783, "end_id": 814}
+18.754401	-1
+18.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 784, "end_id": 815}
+18.754401	-1
+18.762500	1
+18.762501	1	{"type": "FEC", "strategy": "D", "start_id": 183, "end_id": 214}
+18.804300	1
+18.804301	1	{"type": "FEC", "strategy": "D", "start_id": 184, "end_id": 215}
+18.804401	-1
+18.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 786, "end_id": 817}
+18.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 786, "end_id": 817}
+18.804401	-1
+18.804401	-1
+18.804401	-1
+18.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 789, "end_id": 820}
+18.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 789, "end_id": 820}
+18.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 789, "end_id": 820}
+18.804401	-1
+18.854401	-1
+18.854401	-1
+18.854401	-1	{"type": "FEC", "strategy": "D", "start_id": 790, "end_id": 821}
+18.854401	-1
+18.854401	-1
+18.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 793, "end_id": 824}
+18.904401	-1
+18.904401	-1
+18.904401	-1
+18.904401	-1
+18.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 796, "end_id": 827}
+18.904401	-1
+18.954401	-1	{"type": "FEC", "strategy": "D", "start_id": 795, "end_id": 826}
+18.954401	-1	{"type": "FEC", "strategy": "D", "start_id": 795, "end_id": 826}
+18.954401	-1
+18.954401	-1	{"type": "FEC", "strategy": "D", "start_id": 798, "end_id": 829}
+18.954401	-1
+18.954401	-1	{"type": "FEC", "strategy": "D", "start_id": 799, "end_id": 830}
+18.975200	1
+18.975201	1	{"type": "FEC", "strategy": "D", "start_id": 185, "end_id": 216}
+18.976700	1
+19.004401	-1
+19.004401	-1
+19.004401	-1
+19.004401	-1
+19.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 803, "end_id": 834}
+19.004401	-1
+19.053500	1
+19.053501	1	{"type": "FEC", "strategy": "D", "start_id": 187, "end_id": 218}
+19.053700	1
+19.054401	-1	{"type": "FEC", "strategy": "D", "start_id": 803, "end_id": 834}
+19.054401	-1	{"type": "FEC", "strategy": "D", "start_id": 804, "end_id": 835}
+19.054401	-1
+19.054401	-1	{"type": "FEC", "strategy": "D", "start_id": 805, "end_id": 836}
+19.054401	-1
+19.055500	1
+19.055501	1	{"type": "FEC", "strategy": "D", "start_id": 189, "end_id": 220}
+19.076701	1	{"type": "FEC", "strategy": "D", "start_id": 188, "end_id": 219}
+19.104401	-1
+19.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 808, "end_id": 839}
+19.104401	-1
+19.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 808, "end_id": 839}
+19.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 808, "end_id": 839}
+19.104401	-1
+19.104401	-1
+19.104401	-1
+19.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 811, "end_id": 842}
+19.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 811, "end_id": 842}
+19.154401	-1	{"type": "FEC", "strategy": "D", "start_id": 811, "end_id": 842}
+19.154401	-1
+19.154401	-1	{"type": "FEC", "strategy": "D", "start_id": 812, "end_id": 843}
+19.154401	-1
+19.154401	-1	{"type": "FEC", "strategy": "D", "start_id": 813, "end_id": 844}
+19.155901	1	{"type": "FEC", "strategy": "D", "start_id": 190, "end_id": 221}
+19.155901	1
+19.204401	-1
+19.204401	-1
+19.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 814, "end_id": 845}
+19.204401	-1
+19.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 815, "end_id": 846}
+19.204401	-1
+19.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 816, "end_id": 847}
+19.204401	-1
+19.204401	-1
+19.254401	-1
+19.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 819, "end_id": 850}
+19.254401	-1
+19.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 819, "end_id": 850}
+19.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 819, "end_id": 850}
+19.254401	-1
+19.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 821, "end_id": 852}
+19.254401	-1
+19.304401	-1
+19.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 822, "end_id": 853}
+19.304401	-1
+19.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 823, "end_id": 854}
+19.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 824, "end_id": 855}
+19.304401	-1
+19.305900	1
+19.306300	1
+19.306301	1	{"type": "FEC", "strategy": "D", "start_id": 191, "end_id": 222}
+19.354401	-1
+19.354401	-1
+19.354401	-1	{"type": "FEC", "strategy": "D", "start_id": 825, "end_id": 856}
+19.354401	-1
+19.354401	-1
+19.354401	-1	{"type": "FEC", "strategy": "D", "start_id": 827, "end_id": 858}
+19.354401	-1	{"type": "FEC", "strategy": "D", "start_id": 827, "end_id": 858}
+19.354401	-1
+19.354401	-1
+19.354401	-1
+19.354401	-1	{"type": "FEC", "strategy": "D", "start_id": 830, "end_id": 861}
+19.404401	-1
+19.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 830, "end_id": 861}
+19.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 830, "end_id": 861}
+19.404401	-1
+19.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 832, "end_id": 863}
+19.404401	-1
+19.454401	-1
+19.454401	-1
+19.454401	-1	{"type": "FEC", "strategy": "D", "start_id": 835, "end_id": 866}
+19.454401	-1
+19.454401	-1	{"type": "FEC", "strategy": "D", "start_id": 835, "end_id": 866}
+19.454401	-1	{"type": "FEC", "strategy": "D", "start_id": 836, "end_id": 867}
+19.454401	-1
+19.454401	-1
+19.504401	-1
+19.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 839, "end_id": 870}
+19.504401	-1
+19.504401	-1
+19.504401	-1
+19.554401	-1	{"type": "FEC", "strategy": "D", "start_id": 841, "end_id": 872}
+19.554401	-1
+19.554401	-1
+19.554401	-1
+19.554401	-1	{"type": "FEC", "strategy": "D", "start_id": 844, "end_id": 875}
+19.554401	-1	{"type": "FEC", "strategy": "D", "start_id": 844, "end_id": 875}
+19.554401	-1	{"type": "FEC", "strategy": "D", "start_id": 844, "end_id": 875}
+19.604401	-1
+19.604401	-1
+19.604401	-1
+19.604401	-1
+19.604401	-1
+19.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 847, "end_id": 878}
+19.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 847, "end_id": 878}
+19.604401	-1
+19.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 848, "end_id": 879}
+19.654401	-1
+19.654401	-1
+19.654401	-1
+19.654401	-1	{"type": "FEC", "strategy": "D", "start_id": 850, "end_id": 881}
+19.654401	-1
+19.654401	-1	{"type": "FEC", "strategy": "D", "start_id": 852, "end_id": 883}
+19.654401	-1
+19.654401	-1	{"type": "FEC", "strategy": "D", "start_id": 852, "end_id": 883}
+19.704401	-1
+19.704401	-1
+19.704401	-1
+19.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 855, "end_id": 886}
+19.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 855, "end_id": 886}
+19.704401	-1
+19.754401	-1
+19.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 858, "end_id": 889}
+19.754401	-1
+19.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 858, "end_id": 889}
+19.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 858, "end_id": 889}
+19.785300	1
+19.785500	1
+19.785501	1	{"type": "FEC", "strategy": "D", "start_id": 193, "end_id": 224}
+19.804401	-1
+19.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 859, "end_id": 890}
+19.804401	-1
+19.804401	-1
+19.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 861, "end_id": 892}
+19.804401	-1
+19.804401	-1
+19.804401	-1
+19.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 864, "end_id": 895}
+19.854401	-1	{"type": "FEC", "strategy": "D", "start_id": 864, "end_id": 895}
+19.854401	-1	{"type": "FEC", "strategy": "D", "start_id": 864, "end_id": 895}
+19.854401	-1
+19.854401	-1
+19.854401	-1
+19.904401	-1
+19.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 867, "end_id": 898}
+19.904401	-1
+19.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 867, "end_id": 898}
+19.904401	-1
+19.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 868, "end_id": 899}
+19.904401	-1
+19.904401	-1
+19.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 870, "end_id": 901}
+19.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 870, "end_id": 901}
+19.904401	-1
+19.954401	-1
+19.954401	-1	{"type": "FEC", "strategy": "D", "start_id": 872, "end_id": 903}
+19.954401	-1
+19.954401	-1
+19.995200	1
+19.995201	1	{"type": "FEC", "strategy": "D", "start_id": 195, "end_id": 226}
+19.995201	1
+19.995300	1
+19.995301	1	{"type": "FEC", "strategy": "D", "start_id": 196, "end_id": 227}
+20.004401	-1
+20.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 875, "end_id": 906}
+20.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 875, "end_id": 906}
+20.004401	-1
+20.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 876, "end_id": 907}
+20.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 877, "end_id": 908}
+20.004401	-1
+20.004401	-1
+20.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 879, "end_id": 910}
+20.004401	-1
+20.054401	-1	{"type": "FEC", "strategy": "D", "start_id": 875, "end_id": 906}
+20.054401	-1
+20.054401	-1
+20.054401	-1
+20.054401	-1	{"type": "FEC", "strategy": "D", "start_id": 882, "end_id": 913}
+20.085200	1
+20.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 882, "end_id": 913}
+20.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 882, "end_id": 913}
+20.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 884, "end_id": 915}
+20.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 884, "end_id": 915}
+20.104401	-1
+20.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 885, "end_id": 916}
+20.104401	-1
+20.154401	-1
+20.154401	-1
+20.154401	-1
+20.154401	-1
+20.154401	-1	{"type": "FEC", "strategy": "D", "start_id": 889, "end_id": 920}
+20.154401	-1	{"type": "FEC", "strategy": "D", "start_id": 889, "end_id": 920}
+20.204401	-1
+20.204401	-1
+20.254401	-1
+20.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 892, "end_id": 923}
+20.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 894, "end_id": 925}
+20.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 894, "end_id": 925}
+20.254401	-1
+20.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 896, "end_id": 927}
+20.254401	-1
+20.304401	-1
+20.304401	-1
+20.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 896, "end_id": 927}
+20.304401	-1
+20.304401	-1
+20.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 898, "end_id": 929}
+20.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 898, "end_id": 929}
+20.354401	-1
+20.354401	-1
+20.404401	-1
+20.404401	-1
+20.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 901, "end_id": 932}
+20.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 901, "end_id": 932}
+20.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 902, "end_id": 933}
+20.404401	-1
+20.404401	-1
+20.404401	-1
+20.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 906, "end_id": 937}
+20.454401	-1
+20.454401	-1	{"type": "FEC", "strategy": "D", "start_id": 906, "end_id": 937}
+20.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 906, "end_id": 937}
+20.504401	-1
+20.504401	-1
+20.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 908, "end_id": 939}
+20.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 908, "end_id": 939}
+20.504401	-1
+20.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 909, "end_id": 940}
+20.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 910, "end_id": 941}
+20.504401	-1
+20.504401	-1
+20.554401	-1
+20.554401	-1
+20.554401	-1
+20.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 912, "end_id": 943}
+20.604401	-1
+20.604401	-1
+20.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 914, "end_id": 945}
+20.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 914, "end_id": 945}
+20.604401	-1
+20.604401	-1
+20.604401	-1
+20.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 917, "end_id": 948}
+20.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 917, "end_id": 948}
+20.604401	-1
+20.615500	1
+20.615700	1
+20.615701	1	{"type": "FEC", "strategy": "D", "start_id": 198, "end_id": 229}
+20.615800	1
+20.654401	-1
+20.654401	-1
+20.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 918, "end_id": 949}
+20.704401	-1
+20.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 919, "end_id": 950}
+20.704401	-1
+20.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 921, "end_id": 952}
+20.704401	-1
+20.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 921, "end_id": 952}
+20.704401	-1
+20.704401	-1
+20.704401	-1
+20.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 924, "end_id": 955}
+20.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 924, "end_id": 955}
+20.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 924, "end_id": 955}
+20.704401	-1
+20.704401	-1
+20.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 928, "end_id": 959}
+20.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 928, "end_id": 959}
+20.804401	-1
+20.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 929, "end_id": 960}
+20.804401	-1
+20.804401	-1
+20.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 931, "end_id": 962}
+20.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 933, "end_id": 964}
+20.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 933, "end_id": 964}
+20.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 926, "end_id": 957}
+20.804401	-1
+20.825800	1
+20.826100	1
+20.826701	1	{"type": "FEC", "strategy": "D", "start_id": 203, "end_id": 234}
+20.854401	-1
+20.854401	-1
+20.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 934, "end_id": 965}
+20.904401	-1
+20.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 935, "end_id": 966}
+20.904401	-1
+20.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 936, "end_id": 967}
+20.904401	-1
+20.904401	-1
+20.925801	1
+20.925801	1
+20.954401	-1
+20.954401	-1
+20.954401	-1
+20.954401	-1
+21.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 939, "end_id": 970}
+21.004401	-1
+21.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 940, "end_id": 971}
+21.004401	-1
+21.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 941, "end_id": 972}
+21.004401	-1
+21.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 942, "end_id": 973}
+21.054401	-1
+21.054401	-1
+21.054401	-1
+21.054401	-1	{"type": "FEC", "strategy": "D", "start_id": 944, "end_id": 975}
+21.054401	-1
+21.054401	-1
+21.054401	-1	{"type": "FEC", "strategy": "D", "start_id": 946, "end_id": 977}
+21.054401	-1	{"type": "FEC", "strategy": "D", "start_id": 946, "end_id": 977}
+21.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 948, "end_id": 979}
+21.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 948, "end_id": 979}
+21.104401	-1
+21.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 949, "end_id": 980}
+21.104401	-1
+21.104401	-1
+21.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 951, "end_id": 982}
+21.154401	-1
+21.154401	-1
+21.154401	-1
+21.154401	-1
+21.154401	-1
+21.154401	-1	{"type": "FEC", "strategy": "D", "start_id": 954, "end_id": 985}
+21.154401	-1	{"type": "FEC", "strategy": "D", "start_id": 954, "end_id": 985}
+21.204401	-1
+21.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 956, "end_id": 987}
+21.204401	-1
+21.204401	-1
+21.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 957, "end_id": 988}
+21.204401	-1
+21.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 958, "end_id": 989}
+21.254401	-1
+21.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 960, "end_id": 991}
+21.254401	-1
+21.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 961, "end_id": 992}
+21.254401	-1
+21.254401	-1
+21.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 962, "end_id": 993}
+21.304401	-1
+21.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 963, "end_id": 994}
+21.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 964, "end_id": 995}
+21.304401	-1
+21.304401	-1
+21.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 965, "end_id": 996}
+21.354401	-1
+21.354401	-1
+21.354401	-1
+21.354401	-1	{"type": "FEC", "strategy": "D", "start_id": 967, "end_id": 998}
+21.354401	-1	{"type": "FEC", "strategy": "D", "start_id": 967, "end_id": 998}
+21.354401	-1
+21.354401	-1
+21.354401	-1	{"type": "FEC", "strategy": "D", "start_id": 970, "end_id": 1001}
+21.354401	-1
+21.354401	-1	{"type": "FEC", "strategy": "D", "start_id": 970, "end_id": 1001}
+21.404401	-1
+21.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 970, "end_id": 1001}
+21.404401	-1
+21.404401	-1
+21.404401	-1
+21.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 973, "end_id": 1004}
+21.423900	1
+21.423901	1	{"type": "FEC", "strategy": "D", "start_id": 204, "end_id": 235}
+21.438700	1
+21.438701	1	{"type": "FEC", "strategy": "D", "start_id": 205, "end_id": 236}
+21.446200	1
+21.454401	-1
+21.454401	-1	{"type": "FEC", "strategy": "D", "start_id": 975, "end_id": 1006}
+21.454401	-1
+21.454401	-1
+21.454401	-1
+21.454401	-1	{"type": "FEC", "strategy": "D", "start_id": 978, "end_id": 1009}
+21.454401	-1
+21.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 978, "end_id": 1009}
+21.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 978, "end_id": 1009}
+21.504401	-1
+21.554401	-1
+21.554401	-1	{"type": "FEC", "strategy": "D", "start_id": 979, "end_id": 1010}
+21.554401	-1
+21.554401	-1
+21.554401	-1
+21.554401	-1	{"type": "FEC", "strategy": "D", "start_id": 982, "end_id": 1013}
+21.554401	-1	{"type": "FEC", "strategy": "D", "start_id": 982, "end_id": 1013}
+21.554401	-1
+21.554401	-1	{"type": "FEC", "strategy": "D", "start_id": 983, "end_id": 1014}
+21.554401	-1
+21.554401	-1
+21.554401	-1	{"type": "FEC", "strategy": "D", "start_id": 985, "end_id": 1016}
+21.554401	-1	{"type": "FEC", "strategy": "D", "start_id": 985, "end_id": 1016}
+21.654401	-1
+21.654401	-1
+21.654401	-1
+21.654401	-1	{"type": "FEC", "strategy": "D", "start_id": 988, "end_id": 1019}
+21.654401	-1	{"type": "FEC", "strategy": "D", "start_id": 989, "end_id": 1020}
+21.654401	-1
+21.654401	-1
+21.654401	-1
+21.654401	-1	{"type": "FEC", "strategy": "D", "start_id": 991, "end_id": 1022}
+21.654401	-1	{"type": "FEC", "strategy": "D", "start_id": 991, "end_id": 1022}
+21.654401	-1
+21.654401	-1
+21.654401	-1
+21.654401	-1	{"type": "FEC", "strategy": "D", "start_id": 994, "end_id": 1025}
+21.696300	1
+21.696301	1	{"type": "FEC", "strategy": "D", "start_id": 207, "end_id": 238}
+21.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 994, "end_id": 1025}
+21.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 994, "end_id": 1025}
+21.754401	-1
+21.754401	-1
+21.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 998, "end_id": 1029}
+21.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 998, "end_id": 1029}
+21.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 998, "end_id": 1029}
+21.754401	-1
+21.754401	-1
+21.754401	-1
+21.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 1001, "end_id": 1032}
+21.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 1001, "end_id": 1032}
+21.754401	-1
+21.854401	-1
+21.854401	-1
+21.854401	-1
+21.904401	-1
+21.954401	-1	{"type": "FEC", "strategy": "D", "start_id": 1006, "end_id": 1037}
+21.954401	-1
+21.954401	-1
+21.954401	-1
+21.954401	-1	{"type": "FEC", "strategy": "D", "start_id": 1007, "end_id": 1038}
+21.954401	-1
+22.004401	-1
+22.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 1009, "end_id": 1040}
+22.004401	-1
+22.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 1009, "end_id": 1040}
+22.054401	-1
+22.054401	-1
+22.054401	-1
+22.054401	-1	{"type": "FEC", "strategy": "D", "start_id": 1011, "end_id": 1042}
+22.054401	-1	{"type": "FEC", "strategy": "D", "start_id": 1011, "end_id": 1042}
+22.054401	-1
+22.054401	-1
+22.054401	-1	{"type": "FEC", "strategy": "D", "start_id": 1013, "end_id": 1044}
+22.054401	-1
+22.054401	-1	{"type": "FEC", "strategy": "D", "start_id": 1016, "end_id": 1047}
+22.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 1016, "end_id": 1047}
+22.154401	-1	{"type": "FEC", "strategy": "D", "start_id": 1016, "end_id": 1047}
+22.154401	-1
+22.154401	-1
+22.154401	-1
+22.154401	-1	{"type": "FEC", "strategy": "D", "start_id": 1019, "end_id": 1050}
+22.154401	-1	{"type": "FEC", "strategy": "D", "start_id": 1019, "end_id": 1050}
+22.204401	-1
+22.204401	-1
+22.204401	-1
+22.250900	1
+22.250901	1	{"type": "FEC", "strategy": "D", "start_id": 208, "end_id": 239}
+22.251001	1	{"type": "FEC", "strategy": "D", "start_id": 209, "end_id": 240}
+22.251001	1
+22.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 1022, "end_id": 1053}
+22.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 1022, "end_id": 1053}
+22.254401	-1
+22.254401	-1
+22.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 1024, "end_id": 1055}
+22.254401	-1
+22.254401	-1
+22.254401	-1
+22.254401	-1	{"type": "FEC", "strategy": "D", "start_id": 1027, "end_id": 1058}
+22.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 1027, "end_id": 1058}
+22.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 1027, "end_id": 1058}
+22.304401	-1
+22.354401	-1
+22.354401	-1
+22.354401	-1
+22.354401	-1	{"type": "FEC", "strategy": "D", "start_id": 1031, "end_id": 1062}
+22.354401	-1
+22.354401	-1	{"type": "FEC", "strategy": "D", "start_id": 1031, "end_id": 1062}
+22.354401	-1	{"type": "FEC", "strategy": "D", "start_id": 1031, "end_id": 1062}
+22.401000	1
+22.404401	-1
+22.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 1031, "end_id": 1062}
+22.404401	-1
+22.404401	-1
+22.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 1033, "end_id": 1064}
+22.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 1033, "end_id": 1064}
+22.454401	-1
+22.454401	-1
+22.454401	-1	{"type": "FEC", "strategy": "D", "start_id": 1036, "end_id": 1067}
+22.468700	1
+22.468701	1	{"type": "FEC", "strategy": "D", "start_id": 210, "end_id": 241}
+22.468800	1
+22.468801	1	{"type": "FEC", "strategy": "D", "start_id": 211, "end_id": 242}
+22.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 1036, "end_id": 1067}
+22.504401	-1
+22.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 1036, "end_id": 1067}
+22.504401	-1
+22.504401	-1
+22.504401	-1
+22.504401	-1
+22.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 1039, "end_id": 1070}
+22.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 1039, "end_id": 1070}
+22.504401	-1
+22.504401	-1
+22.554401	-1
+22.554401	-1	{"type": "FEC", "strategy": "D", "start_id": 1043, "end_id": 1074}
+22.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 1043, "end_id": 1074}
+22.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 1043, "end_id": 1074}
+22.604401	-1
+22.604401	-1
+22.604401	-1
+22.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 1046, "end_id": 1077}
+22.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 1046, "end_id": 1077}
+22.604401	-1
+22.604401	-1
+22.654401	-1
+22.654401	-1
+22.654401	-1	{"type": "FEC", "strategy": "D", "start_id": 1049, "end_id": 1080}
+22.654401	-1
+22.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 1049, "end_id": 1080}
+22.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 1049, "end_id": 1080}
+22.704401	-1
+22.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 1054, "end_id": 1085}
+22.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 1054, "end_id": 1085}
+22.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 1054, "end_id": 1085}
+22.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 1054, "end_id": 1085}
+22.754401	-1	{"type": "FEC", "strategy": "D", "start_id": 1054, "end_id": 1085}
+22.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 1055, "end_id": 1086}
+22.804401	-1
+22.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 1056, "end_id": 1087}
+22.804401	-1
+22.804401	-1
+22.804401	-1
+22.854401	-1
+22.854401	-1
+22.854401	-1
+22.854401	-1	{"type": "FEC", "strategy": "D", "start_id": 1058, "end_id": 1089}
+22.854401	-1
+22.854401	-1	{"type": "FEC", "strategy": "D", "start_id": 1058, "end_id": 1089}
+22.854401	-1
+22.854401	-1	{"type": "FEC", "strategy": "D", "start_id": 1059, "end_id": 1090}
+22.854401	-1
+22.862501	1	{"type": "FEC", "strategy": "D", "start_id": 212, "end_id": 243}
+22.862501	1
+22.862701	1	{"type": "FEC", "strategy": "D", "start_id": 213, "end_id": 244}
+22.862701	1
+22.904401	-1
+22.904401	-1
+22.954401	-1
+22.954401	-1
+22.954401	-1	{"type": "FEC", "strategy": "D", "start_id": 1062, "end_id": 1093}
+22.954401	-1	{"type": "FEC", "strategy": "D", "start_id": 1062, "end_id": 1093}
+22.954401	-1
+22.954401	-1	{"type": "FEC", "strategy": "D", "start_id": 1065, "end_id": 1096}
+22.954401	-1	{"type": "FEC", "strategy": "D", "start_id": 1065, "end_id": 1096}
+22.954401	-1	{"type": "FEC", "strategy": "D", "start_id": 1065, "end_id": 1096}
+22.954401	-1
+22.954401	-1	{"type": "FEC", "strategy": "D", "start_id": 1066, "end_id": 1097}
+22.954401	-1
+23.004401	-1
+23.004401	-1
+23.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 1069, "end_id": 1100}
+23.004401	-1
+23.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 1069, "end_id": 1100}
+23.004401	-1	{"type": "FEC", "strategy": "D", "start_id": 1069, "end_id": 1100}
+23.012500	1
+23.012700	1
+23.054401	-1
+23.054401	-1	{"type": "FEC", "strategy": "D", "start_id": 1070, "end_id": 1101}
+23.054401	-1
+23.054401	-1
+23.054401	-1	{"type": "FEC", "strategy": "D", "start_id": 1072, "end_id": 1103}
+23.081800	1
+23.081801	1	{"type": "FEC", "strategy": "D", "start_id": 214, "end_id": 245}
+23.081900	1
+23.104401	-1
+23.104401	-1
+23.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 1072, "end_id": 1103}
+23.104401	-1
+23.104401	-1
+23.104401	-1
+23.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 1076, "end_id": 1107}
+23.104401	-1
+23.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 1076, "end_id": 1107}
+23.104401	-1	{"type": "FEC", "strategy": "D", "start_id": 1076, "end_id": 1107}
+23.154401	-1
+23.204401	-1
+23.204401	-1
+23.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 1078, "end_id": 1109}
+23.204401	-1
+23.204401	-1
+23.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 1081, "end_id": 1112}
+23.204401	-1
+23.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 1081, "end_id": 1112}
+23.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 1081, "end_id": 1112}
+23.204401	-1
+23.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 1082, "end_id": 1113}
+23.204401	-1
+23.204401	-1	{"type": "FEC", "strategy": "D", "start_id": 1083, "end_id": 1114}
+23.204401	-1
+23.254401	-1
+23.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 1085, "end_id": 1116}
+23.304401	-1
+23.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 1086, "end_id": 1117}
+23.304401	-1
+23.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 1087, "end_id": 1118}
+23.304401	-1
+23.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 1088, "end_id": 1119}
+23.304401	-1
+23.304401	-1
+23.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 1089, "end_id": 1120}
+23.304401	-1
+23.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 1090, "end_id": 1121}
+23.304401	-1
+23.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 1091, "end_id": 1122}
+23.304401	-1	{"type": "FEC", "strategy": "D", "start_id": 1092, "end_id": 1123}
+23.304401	-1
+23.354401	-1
+23.404401	-1
+23.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 1093, "end_id": 1124}
+23.404401	-1
+23.404401	-1
+23.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 1095, "end_id": 1126}
+23.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 1095, "end_id": 1126}
+23.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 1096, "end_id": 1127}
+23.404401	-1
+23.404401	-1
+23.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 1097, "end_id": 1128}
+23.404401	-1
+23.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 1098, "end_id": 1129}
+23.404401	-1
+23.404401	-1
+23.404401	-1
+23.404401	-1	{"type": "FEC", "strategy": "D", "start_id": 1101, "end_id": 1132}
+23.454401	-1
+23.454401	-1
+23.454401	-1
+23.504401	-1
+23.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 1101, "end_id": 1132}
+23.504401	-1
+23.504401	-1
+23.504401	-1
+23.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 1104, "end_id": 1135}
+23.504401	-1
+23.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 1105, "end_id": 1136}
+23.504401	-1
+23.504401	-1
+23.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 1107, "end_id": 1138}
+23.504401	-1	{"type": "FEC", "strategy": "D", "start_id": 1107, "end_id": 1138}
+23.504401	-1
+23.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 1110, "end_id": 1141}
+23.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 1110, "end_id": 1141}
+23.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 1110, "end_id": 1141}
+23.604401	-1
+23.604401	-1
+23.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 1112, "end_id": 1143}
+23.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 1112, "end_id": 1143}
+23.604401	-1
+23.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 1113, "end_id": 1144}
+23.604401	-1
+23.604401	-1	{"type": "FEC", "strategy": "D", "start_id": 1114, "end_id": 1145}
+23.604401	-1
+23.604401	-1
+23.654401	-1
+23.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 1116, "end_id": 1147}
+23.704401	-1
+23.704401	-1
+23.704401	-1
+23.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 1118, "end_id": 1149}
+23.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 1118, "end_id": 1149}
+23.704401	-1
+23.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 1119, "end_id": 1150}
+23.704401	-1	{"type": "FEC", "strategy": "D", "start_id": 1120, "end_id": 1151}
+23.704401	-1
+23.704401	-1
+23.704401	-1
+23.728101	1	{"type": "FEC", "strategy": "D", "start_id": 216, "end_id": 247}
+23.728101	1
+23.728200	1
+23.728300	1
+23.754401	-1
+23.754401	-1
+23.804401	-1
+23.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 1125, "end_id": 1156}
+23.804401	-1
+23.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 1125, "end_id": 1156}
+23.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 1125, "end_id": 1156}
+23.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 1126, "end_id": 1157}
+23.804401	-1
+23.804401	-1
+23.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 1127, "end_id": 1158}
+23.804401	-1
+23.804401	-1
+23.804401	-1
+23.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 1130, "end_id": 1161}
+23.804401	-1	{"type": "FEC", "strategy": "D", "start_id": 1130, "end_id": 1161}
+23.828800	1
+23.828801	1	{"type": "FEC", "strategy": "D", "start_id": 219, "end_id": 250}
+23.829000	1
+23.829001	1	{"type": "FEC", "strategy": "D", "start_id": 220, "end_id": 251}
+23.854401	-1
+23.878100	1
+23.904401	-1
+23.904401	-1
+23.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 1132, "end_id": 1163}
+23.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 1132, "end_id": 1163}
+23.904401	-1
+23.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 1133, "end_id": 1164}
+23.904401	-1
+23.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 1134, "end_id": 1165}
+23.904401	-1
+23.904401	-1
+23.904401	-1	{"type": "FEC", "strategy": "D", "start_id": 1136, "end_id": 1167}
+23.935600	-1
+23.935600	-1
+23.935601	-1	{"type": "FEC", "strategy": "D", "start_id": 1138, "end_id": 1169}
+23.935601	-1	{"type": "FEC", "strategy": "D", "start_id": 1138, "end_id": 1169}
+23.954401	-1
+24.081100	1
+24.081101	1	{"type": "FEC", "strategy": "D", "start_id": 222, "end_id": 253}
+24.081101	1
+24.081101	1	{"type": "FEC", "strategy": "D", "start_id": 222, "end_id": 253}
+24.081200	1
+24.081201	1	{"type": "FEC", "strategy": "D", "start_id": 223, "end_id": 254}
+24.095401	1	{"type": "FEC", "strategy": "D", "start_id": 224, "end_id": 255}
+24.095401	1
+24.100700	1
+24.100701	1	{"type": "FEC", "strategy": "D", "start_id": 225, "end_id": 256}
+24.106400	1
+24.106400	1
+24.106401	1	{"type": "FEC", "strategy": "D", "start_id": 227, "end_id": 258}
+24.106401	1	{"type": "FEC", "strategy": "D", "start_id": 227, "end_id": 258}
+24.106501	1	{"type": "FEC", "strategy": "D", "start_id": 228, "end_id": 259}
+24.106501	1
+24.106600	1
+24.106600	1
+24.107100	1
+24.107101	1	{"type": "FEC", "strategy": "D", "start_id": 244, "end_id": 275}
+24.107101	1	{"type": "FEC", "strategy": "D", "start_id": 244, "end_id": 275}
+24.110300	1
+24.110301	1	{"type": "FEC", "strategy": "D", "start_id": 246, "end_id": 277}
+24.110301	1
+24.110400	1
+24.110401	1	{"type": "FEC", "strategy": "D", "start_id": 248, "end_id": 279}
+24.145400	-1
+24.145401	-1	{"type": "FEC", "strategy": "D", "start_id": 1139, "end_id": 1170}
+24.145501	-1	{"type": "FEC", "strategy": "D", "start_id": 1140, "end_id": 1171}
+24.145501	-1
+24.181101	1
+24.181101	1	{"type": "FEC", "strategy": "D", "start_id": 231, "end_id": 262}
+24.181200	1	{"type": "FEC", "strategy": "D", "start_id": 231, "end_id": 262}
+24.181201	1	{"type": "FEC", "strategy": "D", "start_id": 231, "end_id": 262}
+24.195401	1
+24.200700	1
+24.200701	1	{"type": "FEC", "strategy": "D", "start_id": 234, "end_id": 265}
+24.200701	1
+24.206400	1	{"type": "FEC", "strategy": "D", "start_id": 234, "end_id": 265}
+24.206401	1
+24.210400	1
+24.210400	1
+24.231100	1
+24.256500	1
+24.281101	1
+24.281101	1
+24.281101	1	{"type": "FEC", "strategy": "D", "start_id": 237, "end_id": 268}
+24.281101	1	{"type": "FEC", "strategy": "D", "start_id": 237, "end_id": 268}
+24.281200	1	{"type": "FEC", "strategy": "D", "start_id": 237, "end_id": 268}
+24.281200	1
+24.281201	1
+24.295401	1
+24.295401	1	{"type": "FEC", "strategy": "D", "start_id": 241, "end_id": 272}
+24.295401	1
+24.295500	-1
+24.300700	1	{"type": "FEC", "strategy": "D", "start_id": 241, "end_id": 272}
+24.300700	1	{"type": "FEC", "strategy": "D", "start_id": 241, "end_id": 272}
+24.300701	1	{"type": "FEC", "strategy": "D", "start_id": 241, "end_id": 272}
+24.300701	1
+24.306400	1	{"type": "FEC", "strategy": "D", "start_id": 242, "end_id": 273}
+24.306401	1
+24.310301	1
+24.310400	1
+24.310400	1
+24.310401	1	{"type": "FEC", "strategy": "D", "start_id": 251, "end_id": 282}
+24.310401	1
+24.345401	1
+24.359100	-1
+24.359101	-1	{"type": "FEC", "strategy": "D", "start_id": 1141, "end_id": 1172}
+24.395401	1	{"type": "FEC", "strategy": "D", "start_id": 245, "end_id": 276}
+24.395401	1
+24.400700	1
+24.400700	1
+24.400700	1	{"type": "FEC", "strategy": "D", "start_id": 254, "end_id": 285}
+24.400700	1	{"type": "FEC", "strategy": "D", "start_id": 254, "end_id": 285}
+24.400701	1	{"type": "FEC", "strategy": "D", "start_id": 254, "end_id": 285}
+24.400701	1
+24.400701	1
+24.406400	1	{"type": "FEC", "strategy": "D", "start_id": 256, "end_id": 287}
+24.410100	1
+24.410301	1	{"type": "FEC", "strategy": "D", "start_id": 260, "end_id": 291}
+24.410401	1	{"type": "FEC", "strategy": "D", "start_id": 260, "end_id": 291}
+24.431201	1
+24.481201	-1
+24.495401	1
+24.495401	1
+24.506401	1	{"type": "FEC", "strategy": "D", "start_id": 258, "end_id": 289}
+24.531201	1	{"type": "FEC", "strategy": "D", "start_id": 258, "end_id": 289}
+24.609700	-1
+24.609700	-1
+24.609701	-1	{"type": "FEC", "strategy": "D", "start_id": 1143, "end_id": 1174}
+24.609701	-1	{"type": "FEC", "strategy": "D", "start_id": 1143, "end_id": 1174}
+24.609800	1
+24.609800	-1
+24.609800	-1
+24.609801	1	{"type": "FEC", "strategy": "D", "start_id": 261, "end_id": 292}
+24.609801	-1	{"type": "FEC", "strategy": "D", "start_id": 1145, "end_id": 1176}
+24.659801	-1
+24.759900	-1
+24.845400	1
