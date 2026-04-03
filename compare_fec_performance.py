@@ -44,13 +44,33 @@ def parse_stats(output):
         'total_fec': 0,
         'total_dummy': 0,
         'lost_real': 0,
+        'total_lost': 0,
         'recovered_real': 0,
         'retransmitted_real': 0,
         'fct': 0.0,
-        'avg_latency': 0.0
+        'avg_latency': 0.0,
+        'unrecovered': 0,
+        'residual_loss_rate': 0.0,
+        'recovery_rate': 0.0,
+        'recover_latency_p50': 0.0,
+        'recover_latency_p95': 0.0,
+        'recover_latency_p99': 0.0,
+        'overhead_ratio': 0.0,
+        'cost_per_recovered': 0.0,
+        'goodput': 0.0,
+        'recovery_efficiency': 0.0,
+        'recovered_by_retrans': 0,
+        'lost_but_delivered': 0
     }
     
-    pattern = r"\[TransportSimulator\] Stats: Total Real=(\d+), FEC=(\d+), Dummy=(\d+), Lost=(\d+), Recovered=(\d+), Retransmitted=(\d+), FCT=([\d\.]+), AvgLatency=([\d\.]+)"
+    pattern = (
+        r"\[TransportSimulator\] Stats: "
+        r"Total Real=(\d+), FEC=(\d+), Dummy=(\d+), Lost=(\d+), Recovered=(\d+), Retransmitted=(\d+), "
+        r"FCT=([\d\.]+), AvgLatency=([\d\.]+), Unrecovered=(\d+), ResidualLossRate=([\d\.]+), "
+        r"RecoveryRate=([\d\.]+), RecoverLatencyP50=([\d\.]+), RecoverLatencyP95=([\d\.]+), RecoverLatencyP99=([\d\.]+), "
+        r"OverheadRatio=([\d\.]+), CostPerRecovered=([\d\.]+), Goodput=([\d\.]+), RecoveryEfficiency=([\d\.]+), "
+        r"RecoveredByRetrans=(\d+), LostButDelivered=(\d+)"
+    )
     matches = re.findall(pattern, output)
     
     for match in matches:
@@ -62,6 +82,35 @@ def parse_stats(output):
         stats['retransmitted_real'] += int(match[5])
         stats['fct'] = float(match[6])
         stats['avg_latency'] = float(match[7])
+        stats['unrecovered'] += int(match[8])
+        stats['residual_loss_rate'] += float(match[9])
+        stats['recovery_rate'] += float(match[10])
+        stats['recover_latency_p50'] += float(match[11])
+        stats['recover_latency_p95'] += float(match[12])
+        stats['recover_latency_p99'] += float(match[13])
+        stats['overhead_ratio'] += float(match[14])
+        stats['cost_per_recovered'] += float(match[15])
+        stats['goodput'] += float(match[16])
+        stats['recovery_efficiency'] += float(match[17])
+        stats['recovered_by_retrans'] += int(match[18])
+        stats['lost_but_delivered'] += int(match[19])
+
+    # Backfill total_lost using equivalent relation in this model.
+    stats['total_lost'] = stats['lost_real']
+
+    if not matches:
+        fallback_pattern = r"\[TransportSimulator\] Stats: Total Real=(\d+), FEC=(\d+), Dummy=(\d+), Lost=(\d+), Recovered=(\d+), Retransmitted=(\d+), FCT=([\d\.]+), AvgLatency=([\d\.]+)"
+        fallback_matches = re.findall(fallback_pattern, output)
+        for match in fallback_matches:
+            stats['total_real'] += int(match[0])
+            stats['total_fec'] += int(match[1])
+            stats['total_dummy'] += int(match[2])
+            stats['lost_real'] += int(match[3])
+            stats['recovered_real'] += int(match[4])
+            stats['retransmitted_real'] += int(match[5])
+            stats['fct'] = float(match[6])
+            stats['avg_latency'] = float(match[7])
+            stats['total_lost'] = stats['lost_real']
         
     return stats
 
@@ -96,7 +145,13 @@ def run_comparison():
         print("\nRuns completed.")
 
     # Process and Print Results for each Config
-    metrics = ['total_real', 'total_fec', 'total_dummy', 'lost_real', 'recovered_real', 'retransmitted_real', 'fct', 'avg_latency']
+    metrics = [
+        'total_real', 'total_fec', 'total_dummy', 'lost_real', 'total_lost', 'recovered_real',
+        'retransmitted_real', 'fct', 'avg_latency', 'unrecovered', 'residual_loss_rate',
+        'recovery_rate', 'recover_latency_p50', 'recover_latency_p95', 'recover_latency_p99',
+        'overhead_ratio', 'cost_per_recovered', 'goodput', 'recovery_efficiency',
+        'recovered_by_retrans', 'lost_but_delivered'
+    ]
     
     for cfg in CONFIGS:
         print("\n" + "="*130)
@@ -122,11 +177,24 @@ def run_comparison():
             ('Total Real', 'total_real'),
             ('FEC Packets', 'total_fec'),
             ('Dummy Packets', 'total_dummy'),
-            ('Lost Real', 'lost_real'),
+            #('Lost Real', 'lost_real'),
+            ('total Lost', 'total_lost'),
             ('Recovered', 'recovered_real'),
             ('Retransmitted', 'retransmitted_real'),
             ('Flow Completion Time (s)', 'fct'),
-            ('Avg Packet Latency (s)', 'avg_latency')
+            ('Avg Packet Latency (s)', 'avg_latency'),
+            #('Unrecovered', 'unrecovered'),
+            #('Residual Loss Rate', 'residual_loss_rate'),
+            #('Recovery Rate', 'recovery_rate'),
+            ('Recover Latency P50 (s)', 'recover_latency_p50'),
+            ('Recover Latency P95 (s)', 'recover_latency_p95'),
+            ('Recover Latency P99 (s)', 'recover_latency_p99'),
+            ('Overhead Ratio', 'overhead_ratio'),
+            ('Cost Per Recovered', 'cost_per_recovered'),
+            ('Goodput', 'goodput'),
+            ('Recovery Efficiency', 'recovery_efficiency'),
+            ('Recovered by Retrans', 'recovered_by_retrans'),
+            ('Lost but Delivered', 'lost_but_delivered')
         ]
         
         for label, key in display_metrics:

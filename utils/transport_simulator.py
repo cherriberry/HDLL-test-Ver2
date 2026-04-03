@@ -7,6 +7,8 @@ import math
 import threading
 import queue as queue_module
 
+# 版本：简化TCP拥塞控制逻辑。
+
 logger = logging.getLogger('transport_sim')
 logging.basicConfig(level=logging.INFO)
 
@@ -133,8 +135,12 @@ class TransportSimulator:
         # ---------- Pre-process & split trace ----------
         stats = {
             'total_real': 0, 'total_fec': 0, 'total_dummy': 0,
-            'lost_real': 0, 'recovered_real': 0, 'retransmitted_real': 0,
-            'total_latency': 0.0, 'acks_received' : 0
+            'lost_real': 0, 'total_lost': 0, 'recovered_real': 0, 'retransmitted_real': 0,
+            'total_latency': 0.0, 'acks_received' : 0,
+            'lost_but_delivered': 0, 'recovered_by_retrans': 0,
+            'total_real_bytes': 0.0, 'total_fec_bytes': 0.0, 'total_dummy_bytes': 0.0,
+            'total_retrans_bytes': 0.0, 'delivered_real_bytes': 0.0,
+            'recovery_latencies': []
         }
 
         client_trace = []   # packets with direction = 1  (Client → Server)
@@ -149,16 +155,24 @@ class TransportSimulator:
                 'sim_id': None,
                 'retrans_count': 0,
                 'delivered': False,
-                'acked': False
+                'acked': False,
+                'last_send_ts': None,
+                'rtt_sample_ok': True,
+                'rto_backoff': 0,
+                'first_loss_ts': None,
+                'counted_lost_but_delivered': False
             }
             if pkt_info['is_real']:
                 stats['total_real'] += 1
+                stats['total_real_bytes'] += abs(pkt_info['length'])
             else:
                 meta = pkt_info['metadata']
                 if meta.get('type') == 'FEC':
                     stats['total_fec'] += 1
+                    stats['total_fec_bytes'] += abs(pkt_info['length'])
                 else:
                     stats['total_dummy'] += 1
+                    stats['total_dummy_bytes'] += abs(pkt_info['length'])
 
             if pkt_info['length'] > 0:
                 client_trace.append(pkt_info)
@@ -214,6 +228,33 @@ class TransportSimulator:
         avg_latency = (stats['total_latency'] / stats['total_real']
                        if stats['total_real'] > 0 else 0.0)
 
+        def _percentile(values, p):
+            if not values:
+                return 0.0
+            sorted_vals = sorted(values)
+            if len(sorted_vals) == 1:
+                return sorted_vals[0]
+            rank = (len(sorted_vals) - 1) * p
+            low = int(math.floor(rank))
+            high = int(math.ceil(rank))
+            if low == high:
+                return sorted_vals[low]
+            weight = rank - low
+            return sorted_vals[low] * (1.0 - weight) + sorted_vals[high] * weight
+
+        unrecovered = max(stats['lost_real'] - stats['lost_but_delivered'], 0)
+        residual_lost_rate = (unrecovered / stats['total_real']) if stats['total_real'] > 0 else 0.0
+        recovered_rate = (stats['lost_but_delivered'] / stats['lost_real']) if stats['lost_real'] > 0 else 0.0
+        recover_latency_p50 = _percentile(stats['recovery_latencies'], 0.50)
+        recover_latency_p95 = _percentile(stats['recovery_latencies'], 0.95)
+        recover_latency_p99 = _percentile(stats['recovery_latencies'], 0.99)
+        overhead_bytes = stats['total_fec_bytes'] + stats['total_retrans_bytes'] + stats['total_dummy_bytes']
+        overhead_ratio = (overhead_bytes / stats['total_real_bytes']) if stats['total_real_bytes'] > 0 else 0.0
+        cost_per_recovered = (overhead_bytes / stats['lost_but_delivered']) if stats['lost_but_delivered'] > 0 else 0.0
+        goodput = (stats['delivered_real_bytes'] / fct) if fct > 0 else 0.0
+        baseline_residual = (stats['lost_real'] / stats['total_real']) if stats['total_real'] > 0 else 0.0
+        residual_reduction = max(baseline_residual - residual_lost_rate, 0.0)
+        recovery_efficiency = (residual_reduction / overhead_ratio) if overhead_ratio > 0 else 0.0
         # Log final stats
         stats_line = (
             f"[TransportSimulator] Stats: "
@@ -221,8 +262,38 @@ class TransportSimulator:
             f"Dummy={stats['total_dummy']}, Lost={stats['lost_real']}, "
             f"Recovered={stats['recovered_real']}, "
             f"Retransmitted={stats['retransmitted_real']}, "
-            f"FCT={fct:.4f}, AvgLatency={avg_latency:.4f}")
+            f"FCT={fct:.4f}, AvgLatency={avg_latency:.4f}, "
+            f"Unrecovered={unrecovered}, ResidualLossRate={residual_lost_rate:.6f}, "
+            f"RecoveryRate={recovered_rate:.6f}, RecoverLatencyP50={recover_latency_p50:.6f}, "
+            f"RecoverLatencyP95={recover_latency_p95:.6f}, RecoverLatencyP99={recover_latency_p99:.6f}, "
+            f"OverheadRatio={overhead_ratio:.6f}, CostPerRecovered={cost_per_recovered:.6f}, "
+            f"Goodput={goodput:.6f}, RecoveryEfficiency={recovery_efficiency:.6f}, "
+            f"RecoveredByRetrans={stats['recovered_by_retrans']}, LostButDelivered={stats['lost_but_delivered']}")
         print(stats_line, flush=True)
+
+        self.last_stats = {
+            'total_real': stats['total_real'],
+            'total_fec': stats['total_fec'],
+            'total_dummy': stats['total_dummy'],
+            'lost_real': stats['lost_real'],
+            'total_lost': stats['total_lost'],
+            'recovered_real': stats['recovered_real'],
+            'retransmitted_real': stats['retransmitted_real'],
+            'fct': fct,
+            'avg_latency': avg_latency,
+            'unrecovered': unrecovered,
+            'residual_loss_rate': residual_lost_rate,
+            'recovery_rate': recovered_rate,
+            'recover_latency_p50': recover_latency_p50,
+            'recover_latency_p95': recover_latency_p95,
+            'recover_latency_p99': recover_latency_p99,
+            'overhead_ratio': overhead_ratio,
+            'cost_per_recovered': cost_per_recovered,
+            'goodput': goodput,
+            'recovery_efficiency': recovery_efficiency,
+            'recovered_by_retrans': stats['recovered_by_retrans'],
+            'lost_but_delivered': stats['lost_but_delivered']
+        }
 
         if self.debug_log_path:
             with open(self.debug_log_path, 'a') as f:
@@ -259,6 +330,20 @@ class TransportSimulator:
         ti = 0                  # trace index
         current_wd = float(self.origin_wd)
         ssthresh = float(self.initial_ssthresh)
+
+        # Adaptive RTO (Jacobson/Karels + Karn)
+        srtt = None
+        rttvar = None
+        rtt_alpha = 1.0 / 8.0
+        rtt_beta = 1.0 / 4.0
+        min_rto = max(self.rtt, 0.05)
+        max_rto = max(self.rtt * 60.0, min_rto)
+        base_rto = max(self.rtt * 1.5, min_rto)
+
+        def current_rto():
+            if srtt is None or rttvar is None:
+                return base_rto
+            return min(max(srtt + 4.0 * rttvar, min_rto), max_rto)
 
         # 线程结束信号
         other_done = False
@@ -336,10 +421,17 @@ class TransportSimulator:
                     f"endpoint={name}, type={pkt_type}, dir={send_dir}, "
                     f"ts={ct:.4f}, sim_id={pkt_info.get('sim_id','')}")
 
+                pkt_info['last_send_ts'] = ct
+
                 is_lost = rng.random() < self.loss_rate
 
                 if is_lost:
                     if pkt_info['is_real']:
+                        with lock:
+                            stats['total_lost'] += 1
+                        if pkt_info.get('first_loss_ts') is None:
+                            pkt_info['first_loss_ts'] = ct
+                            
                         if pkt_info['retrans_count'] == 0: # 没有重传过才算丢包，重传的丢包不再统计丢包数（但会统计重传次数）
                             with lock: # 更新丢包统计，因为是在访问共同的统计数据所以需要lock
                                 stats['lost_real'] += 1
@@ -348,8 +440,9 @@ class TransportSimulator:
                         with lock:
                             lost_real_packets[send_dir][pkt_info['sim_id']] = pkt_info
                         # Schedule retransmission timeout
+                        timeout_delay = current_rto() * (2 ** pkt_info.get('rto_backoff', 0))
                         heapq.heappush(local_events,
-                            (ct + self.rtt * 3, event_counter, 'TIMEOUT', pkt_info)) # 修改了Tmeout时间
+                            (ct + timeout_delay, event_counter, 'TIMEOUT', pkt_info))
                         event_counter += 1
                         # inflight stays +1 until ACK or recovery
                     else:
@@ -382,27 +475,45 @@ class TransportSimulator:
 
                     if p['is_real']:
                         # Check if this was a retransmission of a previously lost pkt
+                        was_lost_and_pending = False
                         with lock:
                             if p['sim_id'] in lost_real_packets[recv_dir]: # 是重传
+                                was_lost_and_pending = True
                                 del lost_real_packets[recv_dir][p['sim_id']]
                                 self._remove_recovered_id_from_equations(recv_dir, p['sim_id'])
                                 self._log_event("RETRANS_ARRIVED",
                                     f"endpoint={name}, sim_id={p['sim_id']}, ts={ct:.4f}")
+
+                        if was_lost_and_pending and (not p['counted_lost_but_delivered']):
+                            recover_latency = (ct - p['first_loss_ts']) if p.get('first_loss_ts') is not None else 0.0
+                            with lock:
+                                stats['lost_but_delivered'] += 1
+                                stats['recovered_by_retrans'] += 1
+                                stats['recovery_latencies'].append(recover_latency)
+                            p['counted_lost_but_delivered'] = True
 
                         if not p['delivered']:
                             p['delivered'] = True
                             latency = ct - p['original_ts']
                             with lock:
                                 stats['total_latency'] += latency
+                                stats['delivered_real_bytes'] += abs(p['length'])
                     else:
                         # FEC / Dummy arrived — attempt recovery
                         with lock:
                             recovered_pkts = self._process_fec(p, lost_real_packets)
                         for rec_p in recovered_pkts:
+                            if not rec_p['counted_lost_but_delivered']:
+                                recover_latency = (ct - rec_p['first_loss_ts']) if rec_p.get('first_loss_ts') is not None else 0.0
+                                with lock:
+                                    stats['lost_but_delivered'] += 1
+                                    stats['recovery_latencies'].append(recover_latency)
+                                rec_p['counted_lost_but_delivered'] = True
                             with lock:
                                 final_trace.append([ct, rec_p['length'], rec_p['metadata']])
                                 stats['recovered_real'] += 1
                                 stats['total_latency'] += ct - rec_p['original_ts']
+                                stats['delivered_real_bytes'] += abs(rec_p['length'])
                             self._log_event("RECOVERED",
                                 f"endpoint={name}, sim_id={rec_p['sim_id']}, ts={ct:.4f}")
                             # Send ACK for recovered packet back to sender
@@ -418,6 +529,19 @@ class TransportSimulator:
                     if p and not p['acked']:
                         p['acked'] = True
                         inflight -= 1
+                        p['rto_backoff'] = 0
+
+                        if p['is_real'] and p.get('rtt_sample_ok') and p.get('last_send_ts') is not None:
+                            sample_rtt = max(ct - p['last_send_ts'], 1e-6)
+                            if srtt is None:
+                                srtt = sample_rtt
+                                rttvar = sample_rtt / 2.0
+                            else:
+                                rttvar = (1.0 - rtt_beta) * rttvar + rtt_beta * abs(srtt - sample_rtt)
+                                srtt = (1.0 - rtt_alpha) * srtt + rtt_alpha * sample_rtt
+                            self._log_event(
+                                "RTO_UPDATE",
+                                f"endpoint={name}, srtt={srtt:.4f}, rttvar={rttvar:.4f}, rto={current_rto():.4f}, sample={sample_rtt:.4f}")
                         
                     # --- 拥塞控制逻辑开始 ---
                     if current_wd >= self.max_inflight:
@@ -436,22 +560,25 @@ class TransportSimulator:
                     inflight -= 1
 
                 elif etype == 'TIMEOUT':
+                    if p['delivered'] or p['acked']:
+                        continue
+
                     # 拥塞控制
-                    
                     old_cwnd = current_wd
                     ssthresh = max(current_wd / 2, 15)
                     current_wd = float(self.origin_wd)
-                    
+
                     self._log_event("CONGESTION_EVENT", 
                         f"endpoint={name}, timeout, cwnd {old_cwnd:.2f} -> {current_wd:.2f}, ssthresh -> {ssthresh:.2f}")
-                    
+
                     # 重传逻辑
-                    if p['delivered'] or p['acked']:
-                        continue
                     if p['is_real']:
                         p['retrans_count'] += 1
+                        p['rtt_sample_ok'] = False
+                        p['rto_backoff'] = min(p.get('rto_backoff', 0) + 1, 6)
                         with lock:
                             stats['retransmitted_real'] += 1
+                            stats['total_retrans_bytes'] += abs(p['length'])
                         self._log_event("TIMEOUT_RETRANS",
                             f"endpoint={name}, sim_id={p['sim_id']}, "
                             f"count={p['retrans_count']}, ts={ct:.4f}")
@@ -460,11 +587,13 @@ class TransportSimulator:
                         if is_lost:
                             self._log_event("LOST_RETRANS",
                                 f"endpoint={name}, sim_id={p['sim_id']}, ts={ct:.4f}")
+                            timeout_delay = current_rto() * (2 ** p.get('rto_backoff', 0))
                             heapq.heappush(local_events,
-                                (ct + self.rtt * 3, event_counter, 'TIMEOUT', p)) # 这里也修改了
+                                (ct + timeout_delay, event_counter, 'TIMEOUT', p))
                             event_counter += 1
                         else:
                             arrival_ts = ct + self.rtt / 2
+                            p['last_send_ts'] = ct
                             out_channel.put((arrival_ts, 'DATA', p))
                             # Retransmission doesn't add new inflight
                             # (original inflight still held from initial send)
