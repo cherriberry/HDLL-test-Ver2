@@ -12,13 +12,13 @@ logging.basicConfig(level=logging.INFO)
 
 class TransportSimulator:
     #def __init__(self, loss_rate=0.0, rtt=0.1, max_inflight=20, ssthresh = 64, seed=None, debug_log_path=None, external_fec_rate=0.0):
-    def __init__(self, loss_rate=0.0, rtt=0.1, max_inflight=25, origin_wd = 5, ssthresh = 15, seed=None, debug_log_path=None, external_fec_rate=0.0):
+    def __init__(self, loss_rate=0.0, rtt=0.1, max_inflight=20, seed=None, debug_log_path=None, external_fec_rate=0.0, origin_wd = 5, ssthresh = 15):
 
         self.loss_rate = loss_rate
         self.rtt = rtt
         self.max_inflight = max_inflight 
-        self.current_wd = origin_wd # 初始窗口大小
-        self.ssthresh = ssthresh # 慢启动阈值
+        self.origin_wd = origin_wd
+        self.initial_ssthresh = ssthresh
         self.seed = seed
         self.debug_log_path = debug_log_path
         self.external_fec_rate = external_fec_rate
@@ -257,6 +257,8 @@ class TransportSimulator:
         sid_counter = 0
         ct = 0.0                # current logical time
         ti = 0                  # trace index
+        current_wd = float(self.origin_wd)
+        ssthresh = float(self.initial_ssthresh)
 
         # 线程结束信号
         other_done = False
@@ -312,7 +314,7 @@ class TransportSimulator:
             next_event_ts = local_events[0][0] if has_events else float('inf')
             # 时间戳较小的优先处理，但前提是发送要满足inflight限制和时序要求
             
-            can_send = has_trace and inflight < self.current_wd
+            can_send = has_trace and inflight < current_wd
             if can_send:
                 if max(ct, next_trace_ts) > next_event_ts:
                     can_send = False
@@ -347,7 +349,7 @@ class TransportSimulator:
                             lost_real_packets[send_dir][pkt_info['sim_id']] = pkt_info
                         # Schedule retransmission timeout
                         heapq.heappush(local_events,
-                            (ct + self.rtt * 1.5, event_counter, 'TIMEOUT', pkt_info))
+                            (ct + self.rtt * 3, event_counter, 'TIMEOUT', pkt_info)) # 修改了Tmeout时间
                         event_counter += 1
                         # inflight stays +1 until ACK or recovery
                     else:
@@ -418,19 +420,17 @@ class TransportSimulator:
                         inflight -= 1
                         
                     # --- 拥塞控制逻辑开始 ---
-                    if self.current_wd >= self.max_inflight:
-                        self._log_event("GOT_ACK", f"Reach Max_Inflight:{self.max_inflight}")
-                    elif self.current_wd < self.ssthresh:
-                    # 1. 慢启动：每个 ACK 窗口加 1 (指数增长)
-                        self.current_wd += 1
+                    if current_wd >= self.max_inflight:
+                        self._log_event("GOT_ACK", f"endpoint={name}, reach_max_inflight={self.max_inflight}, cwnd={current_wd:.2f}")
+                    elif current_wd < ssthresh:
+                    # 1. 慢启动：每个 ACK 窗口加 3 (指数增长)
+                        current_wd += 3
                     else:
                         # 2. 拥塞避免：每个 ACK 窗口加 1/cwnd (线性增长)
-                        # 在模拟中，为了简化浮点运算，可以每收到 N 个 ACK 加 1，
-                        # 或者直接用浮点数，因为模拟器是离散事件的，这没问题。
-                        self.current_wd += 1.0 / self.max_inflight #保证线性
+                        current_wd += 1.0 / current_wd
                     # --- 拥塞控制逻辑结束 ---
                     self._log_event("GOT_ACK",
-                        f"endpoint={name}, sim_id={p.get('sim_id','')}, ts={ct:.4f}")
+                        f"endpoint={name}, sim_id={p.get('sim_id','')}, ts={ct:.4f}, cwnd={current_wd:.2f}, ssthresh={ssthresh:.2f}")
 
                 elif etype == 'INFLIGHT_RELEASE':
                     inflight -= 1
@@ -438,17 +438,12 @@ class TransportSimulator:
                 elif etype == 'TIMEOUT':
                     # 拥塞控制
                     
-                    # 1. 记录旧窗口
-                    old_cwnd = self.current_wd
-    
-                    # 2. 更新阈值 (乘法减)
-                    self.ssthresh = max(self.current_wd / 2, 15) # 至少保留 20，减半
-    
-                    # 3. 重置窗口 (Tahoe 风格：直接重置到初始值)
-                    self.current_wd = 5 
+                    old_cwnd = current_wd
+                    ssthresh = max(current_wd / 2, 15)
+                    current_wd = float(self.origin_wd)
                     
                     self._log_event("CONGESTION_EVENT", 
-                        f"Timeout! cwnd {old_cwnd:.2f} -> {self.current_wd}, ssthresh -> {self.ssthresh}")
+                        f"endpoint={name}, timeout, cwnd {old_cwnd:.2f} -> {current_wd:.2f}, ssthresh -> {ssthresh:.2f}")
                     
                     # 重传逻辑
                     if p['delivered'] or p['acked']:
@@ -466,7 +461,7 @@ class TransportSimulator:
                             self._log_event("LOST_RETRANS",
                                 f"endpoint={name}, sim_id={p['sim_id']}, ts={ct:.4f}")
                             heapq.heappush(local_events,
-                                (ct + self.rtt * 1.5, event_counter, 'TIMEOUT', p))
+                                (ct + self.rtt * 3, event_counter, 'TIMEOUT', p)) # 这里也修改了
                             event_counter += 1
                         else:
                             arrival_ts = ct + self.rtt / 2

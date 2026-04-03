@@ -67,7 +67,7 @@ def parse_stats(output):
 
 def run_comparison():
     base_dir = os.path.dirname(os.path.abspath(__file__))
-    data_dir = os.path.join(base_dir, 'data/20000')
+    data_dir = "/data/fuyuhan/AI-HDLL-Test/WebsiteFingerprinting/data/20000"
     
     test_trace_path = os.path.join(data_dir, '0-0.cell')
     if not os.path.exists(test_trace_path):
