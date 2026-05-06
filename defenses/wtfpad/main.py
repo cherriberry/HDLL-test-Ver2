@@ -3,6 +3,7 @@ import configparser
 import logging
 import sys
 import os
+from os.path import join, abspath, dirname, pardir
 import multiprocessing
 import json
 
@@ -153,7 +154,7 @@ def main():
     logger.info(f"Configuration: {config}")
 
     # Output directory
-    base_dir = os.path.dirname(os.path.abspath(__file__))
+    base_dir = abspath(join(dirname(__file__), pardir))
     results_dir = os.path.join(base_dir, 'results')
     if not os.path.exists(results_dir):
         os.makedirs(results_dir)

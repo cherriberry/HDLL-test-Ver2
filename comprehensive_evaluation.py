@@ -8,10 +8,10 @@ import multiprocessing
 import random
 
 # Configuration
-# Configuration
-DATA_DIR = "data/walkiebatch_sample_100"
-RESULTS_FILE = "comprehensive_results.csv"
-LOG_DIR = "evaluation_logs"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))  # WebsiteFingerprinting/
+DATA_DIR = os.path.join(BASE_DIR, "data", "20000_sample_100")
+RESULTS_FILE = os.path.join(BASE_DIR, "comprehensive_results.csv")
+LOG_DIR = os.path.join(BASE_DIR, "evaluation_logs")
 
 # Dimensions
 DEFENSES = [
@@ -75,7 +75,7 @@ def run_simulation(params):
     try:
         # Run command
         # We use a timeout to prevent hangs
-        result = subprocess.run(cmd, capture_output=True, text=True, timeout=600)
+        result = subprocess.run(cmd, capture_output=True, text=True, timeout=600, cwd=BASE_DIR)
         
         # Parse output
         # Since they process multiple files, we'll get multiple stats lines.
@@ -245,7 +245,7 @@ def main():
         os.makedirs(LOG_DIR)
         
     # Ensure sample data exists
-    SOURCE_DATA_DIR = "data/walkiebatch"
+    SOURCE_DATA_DIR = os.path.join(BASE_DIR, "data", "20000")
     prepare_sample_data(SOURCE_DATA_DIR, DATA_DIR, 100)
 
     # Generate all combinations

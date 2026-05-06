@@ -21,7 +21,7 @@ sys.path.append(os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.
 from fec_injector import FECInjector
 from transport_simulator import TransportSimulator
 
-logger = logging.getLogger('ranpad2')
+logger = logging.getLogger('ranpad2') # 初始化logger
 def init_directories():
     # Create a results dir if it doesn't exist yet
     if not os.path.exists(ct.RESULTS_DIR):
@@ -33,7 +33,7 @@ def init_directories():
     makedirs(output_dir, exist_ok=True)
 
     return output_dir
-def config_logger(args):
+def config_logger(args): # 配置日志记录器，看是输出到哪里
     # Set file
     log_file = sys.stdout
     if args.log != 'stdout':
@@ -125,13 +125,13 @@ def parse_arguments():
     config_logger(args)
     return args,config
 
-def load_trace(fdir):
+def load_trace(fdir): # 加载流量轨迹
     with open(fdir,'r') as f:
         tmp = f.readlines()
     t = pd.Series(tmp).str.slice(0,-1).str.split('\t',expand = True).astype('float')
     return np.array(t)
 
-def dump(trace, fname, metadata_list=None):
+def dump(trace, fname, metadata_list=None): # 将处理后的流量轨迹写入文件
     global output_dir
     with open(join(output_dir,fname), 'w') as fo:
         for i, packet in enumerate(trace):
