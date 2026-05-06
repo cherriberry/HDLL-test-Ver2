@@ -7,9 +7,12 @@ import statistics
 import random
 
 NUM_RUNS = 20
-CONFIGS = ['default', 't1'] # default=Low Overhead, t1=High Overhead
+CONFIGS = ['default']#, 't1'] # default=Low Overhead, t1=High Overhead
+LOSS_RATES = [0.005, 0.01, 0.02, 0.05]
+FEC_RATES = [0.1, 0.2, 0.3, 0.4] # We can also vary this if needed, but for now we keep it fixed in run_strategy args.
+BASE_SEED = 424242
 
-def run_strategy(strategy, input_dir, base_dir, log_file, seed, config):
+def run_strategy(strategy, input_dir, base_dir, log_file, seed, config, loss_rate):
     # Determine defense-specific args based on config
     # For simplicity, assume all use 'front' for comparison here
     # or pass defense type in config
@@ -24,7 +27,7 @@ def run_strategy(strategy, input_dir, base_dir, log_file, seed, config):
         os.path.join(input_dir, "0-0.cell"), 
         "--defense", defense_type,
         "--fec", strategy,
-        "--loss", "0.05",
+        "--loss", str(loss_rate),
         "--rtt", "0.1",
         "--seed", str(seed),
         "--out", os.path.join(base_dir, "results_compare") # Dump results somewhere
@@ -123,28 +126,28 @@ def run_comparison():
         print(f"Error: Test trace not found at {test_trace_path}")
         return
 
-    print(f"Running comparison over {NUM_RUNS} runs with Configs={CONFIGS} and Fixed Seeds...")
+    print(f"Running comparison over {NUM_RUNS} runs with Configs={CONFIGS}, LossRates={LOSS_RATES} and Fixed Seeds...")
     
     strategies = ['A', 'B', 'C', 'D']
-    # Structure: results[config][strategy] = [run1_stats, run2_stats, ...]
-    all_results = {cfg: {s: [] for s in strategies} for cfg in CONFIGS}
+    # Structure: results[loss_rate][strategy] = [run1_stats, run2_stats, ...]
+    all_results = {loss_rate: {s: [] for s in strategies} for loss_rate in LOSS_RATES}
 
     with tempfile.TemporaryDirectory() as temp_input_dir:
         shutil.copy(test_trace_path, temp_input_dir)
         
         for i in range(NUM_RUNS):
             print(f"Run {i+1}/{NUM_RUNS}...", end='\r', flush=True)
-            # Generate a random seed for this run
-            run_seed = random.randint(0, 1000000)
+            # Use a deterministic seed sequence so repeated executions are reproducible.
+            run_seed = BASE_SEED + i
             
-            for cfg in CONFIGS:
+            for loss_rate in LOSS_RATES:
                 for s in strategies:
-                    res = run_strategy(s, temp_input_dir, base_dir, f"front_{s.lower()}_{cfg}.log", run_seed, cfg)
+                    res = run_strategy(s, temp_input_dir, base_dir, f"front_{s.lower()}_loss{str(loss_rate).replace('.', '_')}.log", run_seed, 'default', loss_rate)
                     if res:
-                        all_results[cfg][s].append(res)
+                        all_results[loss_rate][s].append(res)
         print("\nRuns completed.")
 
-    # Process and Print Results for each Config
+    # Process and Print Results for each Loss Rate
     metrics = [
         'total_real', 'total_fec', 'total_dummy', 'lost_real', 'total_lost', 'recovered_real',
         'retransmitted_real', 'fct', 'avg_latency', 'unrecovered', 'residual_loss_rate',
@@ -153,16 +156,16 @@ def run_comparison():
         'recovered_by_retrans', 'lost_but_delivered'
     ]
     
-    for cfg in CONFIGS:
+    for loss_rate in LOSS_RATES:
         print("\n" + "="*130)
-        print(f"RESULTS FOR CONFIG = {cfg}")
+        print(f"RESULTS FOR LOSS_RATE = {loss_rate}")
         print("="*130)
         print(f"{'Metric (Avg over ' + str(NUM_RUNS) + ' runs)':<30} | {'Strategy A':<15} | {'Strategy B':<15} | {'Strategy C':<15} | {'Strategy D':<15}")
         print("-" * 130)
         
         final_stats = {}
         for s in strategies:
-            results_list = all_results[cfg][s]
+            results_list = all_results[loss_rate][s]
             if not results_list:
                 final_stats[s] = {k: 'N/A' for k in metrics}
                 continue
@@ -180,6 +183,7 @@ def run_comparison():
             #('Lost Real', 'lost_real'),
             ('total Lost', 'total_lost'),
             ('Recovered', 'recovered_real'),
+            ('Recovered by Retrans', 'recovered_by_retrans'),
             ('Retransmitted', 'retransmitted_real'),
             ('Flow Completion Time (s)', 'fct'),
             ('Avg Packet Latency (s)', 'avg_latency'),
@@ -189,12 +193,11 @@ def run_comparison():
             ('Recover Latency P50 (s)', 'recover_latency_p50'),
             ('Recover Latency P95 (s)', 'recover_latency_p95'),
             ('Recover Latency P99 (s)', 'recover_latency_p99'),
-            ('Overhead Ratio', 'overhead_ratio'),
-            ('Cost Per Recovered', 'cost_per_recovered'),
-            ('Goodput', 'goodput'),
-            ('Recovery Efficiency', 'recovery_efficiency'),
-            ('Recovered by Retrans', 'recovered_by_retrans'),
-            ('Lost but Delivered', 'lost_but_delivered')
+            #('Overhead Ratio', 'overhead_ratio'),
+            #('Cost Per Recovered', 'cost_per_recovered'),
+            #('Goodput', 'goodput'),
+            #('Recovery Efficiency', 'recovery_efficiency'),
+            #('Lost but Delivered', 'lost_but_delivered')
         ]
         
         for label, key in display_metrics:

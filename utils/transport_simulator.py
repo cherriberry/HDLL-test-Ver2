@@ -331,6 +331,14 @@ class TransportSimulator:
         current_wd = float(self.origin_wd)
         ssthresh = float(self.initial_ssthresh)
 
+        # CUBIC congestion control state
+        cubic_c = 0.4
+        cubic_beta = 0.7
+        cubic_w_max = max(current_wd, 1.0)
+        cubic_epoch_start = None
+        cubic_origin_point = current_wd
+        cubic_k = 0.0
+
         # Adaptive RTO (Jacobson/Karels + Karn)
         srtt = None
         rttvar = None
@@ -344,6 +352,29 @@ class TransportSimulator:
             if srtt is None or rttvar is None:
                 return base_rto
             return min(max(srtt + 4.0 * rttvar, min_rto), max_rto)
+
+        def cubic_on_ack(now_ts):
+            nonlocal current_wd, cubic_epoch_start, cubic_origin_point, cubic_k
+
+            if cubic_epoch_start is None:
+                cubic_epoch_start = now_ts
+                cubic_origin_point = current_wd
+                if cubic_w_max > current_wd:
+                    cubic_k = ((cubic_w_max - current_wd) / cubic_c) ** (1.0 / 3.0)
+                else:
+                    cubic_k = 0.0
+
+            t = now_ts - cubic_epoch_start
+            target_w = cubic_origin_point + cubic_c * ((t - cubic_k) ** 3)
+
+            if target_w > current_wd:
+                increment = (target_w - current_wd) / max(current_wd, 1.0)
+                current_wd += max(increment, 1.0 / max(current_wd, 1.0))
+            else:
+                # TCP-friendly minimum increase when CUBIC target is below current window.
+                current_wd += 1.0 / max(current_wd, 1.0)
+
+            current_wd = min(current_wd, float(self.max_inflight))
 
         # 线程结束信号
         other_done = False
@@ -542,17 +573,10 @@ class TransportSimulator:
                             self._log_event(
                                 "RTO_UPDATE",
                                 f"endpoint={name}, srtt={srtt:.4f}, rttvar={rttvar:.4f}, rto={current_rto():.4f}, sample={sample_rtt:.4f}")
-                        
-                    # --- 拥塞控制逻辑开始 ---
-                    if current_wd >= self.max_inflight:
-                        self._log_event("GOT_ACK", f"endpoint={name}, reach_max_inflight={self.max_inflight}, cwnd={current_wd:.2f}")
-                    elif current_wd < ssthresh:
-                    # 1. 慢启动：每个 ACK 窗口加 3 (指数增长)
-                        current_wd += 3
-                    else:
-                        # 2. 拥塞避免：每个 ACK 窗口加 1/cwnd (线性增长)
-                        current_wd += 1.0 / current_wd
-                    # --- 拥塞控制逻辑结束 ---
+
+                        # CUBIC window growth on each newly acked packet.
+                        cubic_on_ack(ct)
+
                     self._log_event("GOT_ACK",
                         f"endpoint={name}, sim_id={p.get('sim_id','')}, ts={ct:.4f}, cwnd={current_wd:.2f}, ssthresh={ssthresh:.2f}")
 
@@ -563,10 +587,14 @@ class TransportSimulator:
                     if p['delivered'] or p['acked']:
                         continue
 
-                    # 拥塞控制
+                    # CUBIC loss reaction (timeout): multiplicative decrease and epoch reset.
                     old_cwnd = current_wd
-                    ssthresh = max(current_wd / 2, 15)
-                    current_wd = float(self.origin_wd)
+                    cubic_w_max = max(current_wd, 1.0)
+                    ssthresh = max(cubic_w_max * cubic_beta, 2.0)
+                    current_wd = max(float(self.origin_wd), 1.0)
+                    cubic_epoch_start = None
+                    cubic_origin_point = current_wd
+                    cubic_k = 0.0
 
                     self._log_event("CONGESTION_EVENT", 
                         f"endpoint={name}, timeout, cwnd {old_cwnd:.2f} -> {current_wd:.2f}, ssthresh -> {ssthresh:.2f}")
